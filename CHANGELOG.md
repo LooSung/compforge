@@ -5,6 +5,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.12.2] - 2026-12-01
+
+### Changed
+
+- Review comments now explain the impact in a short paragraph and highlight one concrete, respectfully phrased request on its own line.
+
 ## [1.12.1] — 2026-11-25
 
 Next.js 서버 코드를 더 이상 OOPforge로 안내하지 않는다.
