@@ -12,6 +12,9 @@ Each release record includes:
 
 Records, newest first:
 
+- [`long-run-gates-2026-12-02.md`](long-run-gates-2026-12-02.md) — live runs
+  behind the Branch step, the standing-order resume, and Craft routing to the
+  shared-core playbook, plus the eval that shows the added branch question.
 - [`marketplace-2026-11-19.md`](marketplace-2026-11-19.md) — Claude Code
   plugin marketplace install, update, and removal, plus live root and
   activation probes on the installed copies.

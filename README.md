@@ -135,6 +135,7 @@ Project switches, one line each in your project's `AGENTS.md`:
 | `Compforge continuity: off` | Stop keeping `.craft/` work notes. By default, execution tasks keep them and resume unfinished work before editing. |
 | `Compforge work dir: <path>` | Keep work notes somewhere other than `.craft/` |
 | `Compforge live run: on` | Let Craft and Refactor launch the app to check it |
+| `Compforge branch check: off` | Do not stop to ask before editing on `main`, `develop`, or the default branch |
 | `Compforge cleanup pass: on` | Let Refactor run `/simplify` after verification |
 
 ## Learn more

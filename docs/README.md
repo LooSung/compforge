@@ -31,6 +31,7 @@ do not rewrite them to match the current pack.
 
 - [Cart walkthrough](guides/cart/README.md) ·
   [한국어 개요](guides/cart/README.ko.md)
+- [Harness guardrails for long or parallel runs](guides/harness-guardrails.md)
 
 ## Evidence
 

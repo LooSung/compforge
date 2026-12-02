@@ -134,6 +134,7 @@ import 경계 린트와 PR 차단 체크를 설치합니다. 저장소만 clone�
 | `Compforge continuity: off` | `.craft/` 작업 노트를 끕니다. 기본값은 실행 작업마다 노트를 남기고, 편집 전에 미완료 작업을 이어갑니다. |
 | `Compforge work dir: <path>` | 작업 노트를 `.craft/`가 아닌 곳에 저장 |
 | `Compforge live run: on` | Craft·Refactor가 앱을 직접 띄워 확인 |
+| `Compforge branch check: off` | `main`, `develop`, 기본 브랜치에서 수정하기 전에 묻지 않습니다 |
 | `Compforge cleanup pass: on` | 검증 후 Refactor가 `/simplify` 실행 |
 
 ## 더 보기

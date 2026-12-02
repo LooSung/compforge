@@ -58,6 +58,7 @@ requires it. Components render; hooks decide; every piece of state has one home.
 | Add a behavior or screen slice to an existing feature | `skills/playbooks/feature.md` |
 | Fix a UI bug, wrong state, regression, or broken interaction | `skills/playbooks/bug-fix.md` |
 | God component, moving responsibility, behavior-preserving cleanup | `skills/workflow/refactor.md` |
+| Move logic duplicated across apps into a shared library without changing results | `skills/playbooks/extract-to-shared-core.md` |
 | Derived state in useEffect, fetch chains in effects | `skills/antipatterns/useeffect-abuse.md` |
 | Props passed through 3+ levels | `skills/antipatterns/prop-drilling.md` |
 | New feature area or large screen | the full workflow starting at `skills/workflow/discovery.md` |
@@ -164,7 +165,8 @@ workflow adds only its own steps; none repeats them.
 3. **Branch**: on `main`, `develop`, or the default branch, **stop before the
    first edit and ask** whether to work there. With no work branch, ask whether
    you create one (`feature/…`, `refactor/…`, `bugfix/…`) or the user does. A
-   delegated run does not ask; it uses the branch its prompt names.
+   delegated run does not ask; it uses the branch its prompt names. Skip when
+   `AGENTS.md` contains `Compforge branch check: off`.
 4. Resolve a path the user gives (`@…`, absolute, or relative) against the work
    target, never under `{pack}/docs/…` or `~/.compforge/…`. If it is missing,
    confirm the absolute path or project root with the user.

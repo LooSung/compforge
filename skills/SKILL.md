@@ -100,6 +100,7 @@ Stack and skeleton:
 Playbooks:
 - Feature: `playbooks/feature.md`
 - Bug fix: `playbooks/bug-fix.md`
+- Extract to a shared core (experimental): `playbooks/extract-to-shared-core.md`
 
 Anti-patterns:
 - God component: `antipatterns/god-component.md`
