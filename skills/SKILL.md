@@ -110,5 +110,6 @@ Consultation (experimental): `workflow/consult.md`
 Review (experimental): `workflow/review.md`
 Jira card (experimental): `workflow/jira-card.md`
 Jira children (experimental): `workflow/jira-children.md`
+Standing order and parallel sessions (experimental): `workflow/long-run.md`
 
 1.x direction and non-goals: `{pack}/docs/project/direction.md`

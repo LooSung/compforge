@@ -60,7 +60,10 @@ Compforge is not intended for:
 
 - backend, mobile-native, data science, or ML development;
 - generic code search, indexing, memory, or context compression;
-- multi-agent orchestration, worktree management, or session scheduling;
+- multi-agent orchestration, worktree management, or session scheduling —
+  Compforge starts no agents or sessions and creates no worktrees;
+  `skills/workflow/long-run.md` only says how a workflow behaves when you
+  run it long or in several sessions yourself;
 - automatic application generation;
 - teams optimizing primarily for token or model cost;
 - projects that intentionally prefer god pages or fetch-in-`useEffect` as the model.
