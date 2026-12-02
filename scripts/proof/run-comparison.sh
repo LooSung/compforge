@@ -140,6 +140,8 @@ prepare_workspace() {
     -c user.name=Compforge \
     -c user.email=proof@compforge.local \
     commit -q -m "Proof baseline"
+  # The Startup gate stops before the first edit on a default branch.
+  git -C "$workspace" checkout -q -b proof-run
 }
 
 run_agent() {
