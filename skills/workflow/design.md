@@ -17,6 +17,7 @@ After Discovery is approved. Before any folders or files are created.
 - [ ] Query/mutation list with request/response types
 - [ ] Custom hook candidates (logic that exists independent of UI)
 - [ ] Error/loading/empty states named per screen
+- [ ] UI pattern per interaction, chosen from user behavior with `skills/ux/ui-patterns.md`, with the guide conditions to verify
 
 ## Output
 
@@ -47,6 +48,10 @@ Save to `docs/design.md` in this format:
 
 ## UI States
 - CartList: loading skeleton / empty ("cart is empty") / error retry
+
+## UI Patterns
+- Quantity: Number Stepper (atlas: number-stepper; compared: number-stepper-slider) — people set an exact count, one step at a time
+  - verify: value has role="spinbutton" with aria-valuenow/min/max; buttons are named "Decrease/Increase quantity"; at the maximum the button turns off and says why
 ```
 
 ## Prohibited

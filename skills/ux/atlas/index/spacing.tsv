@@ -1,0 +1,8 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+container-width	concept	Container Width	컨테이너 폭	The widest space that content may take.	내용이 차지하는 최대 너비	max width, measure, content width, line length, 본문 폭, 최대 너비	
+gutter	concept	Gutter	거터	The gap between columns in a grid.	격자에서 열과 열 사이의 간격	column gap, grid gap, grid spacing, 열 간격, 그리드 간격	
+letter-spacing	concept	Letter Spacing	자간	The space between letters.	글자와 글자 사이의 간격	tracking, character spacing, 글자 간격, 트래킹	
+line-height	concept	Line Height	줄 간격	The distance between lines of text.	글의 줄과 줄 사이 간격	leading, line spacing, 행간, 줄 높이	
+margin	concept	Margin	마진	The space outside a box, between it and others.	상자와 상자 사이의 바깥 여백	outer spacing, outside space, 바깥 여백, 외부 여백	
+padding	concept	Padding	패딩	The space between a box's edge and its content.	테두리와 내용 사이의 안쪽 여백	inner spacing, inset, internal space, 안쪽 여백, 내부 여백	
+section-spacing	concept	Section Spacing	섹션 간격	The gap between large groups of content.	큰 묶음과 묶음 사이의 간격	section gap, block spacing, 영역 간격, 묶음 간격	

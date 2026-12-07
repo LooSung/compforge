@@ -1,0 +1,10 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+achievement-badge	component	Achievement Badge	업적 배지	Locked before earning, the moment of earning, and a shelf of badges.	달성 전 잠금, 획득 순간, 배지 진열	badges, achievements, badge collection, 배지, 도전 과제	
+completed-task-strikethrough	component	Completed Task Strikethrough	할 일 줄긋기	Striking through a checked task.	체크한 할 일에 줄을 긋기	strikethrough, check off, todo done, 취소선, 할 일 완료, todo strikethrough	
+completion-stamp	component	Completion Stamp	완료 스탬프	Stamping a finished card.	끝낸 카드에 도장 찍기	stamp, done stamp, mission complete, 도장, 미션 완료	
+confetti	component	Confetti	축하 효과	Paper pieces at the moment a goal is reached.	목표 달성 순간의 종이 조각	celebration, party popper, confetti burst, 컨페티, 폭죽 효과	
+receipt-summary	component	Receipt Summary	영수증 요약	An order at a glance.	주문 내역을 한눈에 정리	order summary, receipt, payment details, 주문 요약, 결제 내역	
+send-animation	component	Send Animation	보냄 애니메이션	Marking the moment of sending with a short motion.	보낸 순간을 짧은 움직임으로 표시	message sent, paper plane, send button, 전송 애니메이션, 종이비행기	
+streak	component	Streak	연속 기록	A count of how many days in a row.	며칠째 이어 가는 기록	daily streak, habit tracker, consecutive days, 스트릭, 연속 일수	
+success-checkmark	component	Success Checkmark	체크 애니메이션	A checkmark that draws itself.	그려지는 체크 표시	animated check, success tick, done check, 체크 표시, 완료 체크	
+success-screen	component	Success Screen	완료 화면	The result and next steps after payment or sign-up.	결제·가입 뒤 결과와 다음 단계	confirmation page, thank you page, order complete, payment complete, 결제 완료, 주문 완료, 완료 페이지	

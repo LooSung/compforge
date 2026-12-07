@@ -190,7 +190,7 @@ cyan "==> Compforge lint"
 cyan "--- Skill files"
 while IFS= read -r -d '' file; do
   check_skill_file "$file"
-done < <(find "$PACK_DIR/skills" -name '*.md' -print0)
+done < <(find "$PACK_DIR/skills" -path "$PACK_DIR/skills/ux/atlas" -prune -o -name '*.md' -print0)
 
 cyan "--- Plugin manifests"
 check_json_file "$PACK_DIR/.claude-plugin/plugin.json"

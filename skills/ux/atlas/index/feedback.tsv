@@ -1,0 +1,12 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+alert-banner	component	Alert Banner	배너 알림	A message at the top of the page that stays until dismissed.	사용자가 닫기 전까지 남아 있는 페이지 상단 안내	banner, notice, announcement, callout, alert, 배너, 알림 배너, 공지	alert-banner-push-notification
+callout	component	Callout	콜아웃	A note or warning box inside body text.	본문 속 참고·주의 상자	admonition, note box, tip box, warning box, info box, 안내 상자, 참고 상자, 주의 상자	
+confirmation-message	component	Confirmation Message	제출 완료 안내	What happens next, shown after a form is sent.	폼을 보낸 뒤 다음 단계 안내	success page, thank you page, submission received, done screen, 완료 화면, 제출 완료, 접수 완료	
+error-summary	component	Error Summary	오류 요약	A list of errors above the form, with links to each field.	폼 위에 모은 오류 목록과 바로가기	validation summary, form error summary, error list, 오류 목록, 에러 요약, 검증 요약	
+inline-validation	component	Inline Validation	인라인 오류	A message right below a field that says what's wrong.	입력 필드 바로 아래에서 무엇이 잘못됐는지 알려주는 메시지	form validation, field error, error message, input error, text field, show the error under the field, 입력 오류, 폼 검증, 에러 메시지, 입력칸 바로 아래에 오류 표시, 잘못 입력한 곳에 이유 보여주기	helper-text-error-message
+notification-center	component	Notification Center	알림 센터	A panel that collects past notifications.	쌓인 알림을 모아 보는 패널	inbox, activity feed, notifications panel, bell menu, 알림함, 알림 목록, 벨 알림	
+progress-toast	component	Progress Toast	진행 알림	A progress notice for a long-running task.	오래 걸리는 작업의 진행 알림	upload progress, upload toast, download notification, progress notification, 업로드 진행, 진행률 토스트, 다운로드 알림	
+push-notification	component	Push Notification	푸시 알림	A system notification that reaches people outside the app.	앱 밖에서도 소식을 전하는 시스템 알림	system notification, web push, browser notification, Notification API, 시스템 알림, 웹 푸시, 브라우저 알림	alert-banner-push-notification
+snackbar	component	Snackbar	스낵바	A result with one action to go on with.	결과와 이어서 할 동작 하나를 함께 알림	snack bar, message with action, bottom notification bar, action toast, 스넥바, 동작이 있는 알림, 하단 알림 바	toast-snackbar
+toast	component	Toast	토스트	A short result message that appears and then disappears.	잠깐 나타났다 사라지는 처리 결과 메시지	notification, status message, success message, show a message that disappears, 알림 메시지, 완료 메시지, 잠깐 떴다가 사라지는 알림, 저장됐다고 잠깐 알려주기	alert-dialog-toast, toast-snackbar
+undo	component	Undo	되돌리기	A notice that reverses an action such as delete.	삭제 등 작업을 되돌리는 알림	undo snackbar, undo toast, revert, bring back an item I just deleted, 실행 취소, 되돌리기 스낵바, 방금 삭제한 항목 되살리기, 삭제 직후 되돌리기	refresh-undo

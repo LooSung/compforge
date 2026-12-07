@@ -1,0 +1,28 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+acid-graphic	concept	Acid Graphic	애시드 그래픽	Near-neon colors and roughly distorted forms.	형광에 가까운 색과 거칠게 변형한 형태	acid design, acid type, 애시드, 애시드 타이포	
+art-deco	concept	Art Deco	아르데코	Symmetry and decorative geometric lines.	대칭과 장식적인 기하학 선을 강조	Art Deco type, deco lettering, 아르 데코, 데코 타이포	
+bauhaus	concept	Bauhaus	바우하우스	Lettering built from geometric forms such as circles and straight lines.	원과 직선 등 기하학 형태를 활용한 글자	Bauhaus type, geometric type, 바우하우스 타이포, 기하학 타이포	
+blackletter	concept	Blackletter	블랙레터	A typeface with angular, ornamented strokes.	각진 획과 장식이 들어간 서체	Fraktur, gothic script, old English, 고딕체, 프락투어, blackletter	
+brutalist-typography	concept	Brutalist Typography	브루털리즘 타이포그래피	Huge, rough letters with hard cuts and overlaps.	크고 거친 글자와 강한 절단·겹침	brutalist type, rough type, 브루탈 타이포, 거친 타이포	
+chrome-typography	concept	Y2K Chrome	Y2K 크롬	Letters with metallic reflections and shine.	금속 반사와 광택을 활용한 글자	Y2K, metallic type, chrome text, 크롬 글자, Y2K chrome	
+chunky	concept	Chunky	청키	Heavy, thick strokes that read as a single mass.	묵직하고 두꺼운 획으로 덩어리감 강조	chunky type, block type, heavy type, 두꺼운 글자, 블록 타이포	
+comic-pop-art	concept	Comic Pop Art	코믹 팝아트	Bold outlines, halftone dots, and comic action lines.	굵은 외곽선과 망점, 만화 효과선	comic type, pop art, comic lettering, 팝아트 글자, 만화 글자	
+cutout-collage	concept	Cutout Collage	콜라주	Mismatched letter pieces and paper textures in one phrase.	다른 글자 조각과 종이 질감을 한 문구로 조합	ransom note, cutout type, collage letters, 콜라주 글자, 오려 붙인 글자	
+editorial-typography	concept	Editorial Typography	에디토리얼	Reading order built from title and body contrast and white space.	제목·본문 대비와 여백으로 지면의 읽는 순서 구성	editorial type, magazine type, editorial design, 에디토리얼 디자인, 매거진 타이포	
+emboss	concept	Emboss	엠보싱	Letters raised from the surface with light and shadow.	빛과 그림자로 표면에 글자가 솟아오른 느낌	embossed text, raised letters, 양각 글자, 엠보스, emboss	
+glitch	concept	Glitch	글리치	Shifted channels and broken strokes that suggest a digital error.	채널 어긋남과 끊긴 획으로 디지털 오류를 표현	glitch text, RGB split, glitch effect, 글리치 효과, RGB 분리	
+gradient-typography	concept	Gradient Typography	그라데이션	Color or brightness that shifts gradually within the letters.	글자 안에서 색이나 밝기가 점진적으로 변화	gradient text, gradient type, 그라데이션 글자, 그라디언트 텍스트	
+graffiti	concept	Graffiti	그래피티	The free strokes of handwriting and spray-painted murals.	손글씨와 스프레이 벽화의 자유로운 획	graffiti type, street type, 낙서 글자, 스트리트 타이포	
+hand-lettering	concept	Hand Lettering	핸드레터링	Hand-drawn strokes and lettering.	손으로 그린 획이나 글자 배치를 활용	handwritten, lettering, script, 손글씨, 레터링, hand lettering	
+inflated-three-d	concept	Inflated 3D	인플레이트 3D	Puffy, rounded 3D letters, as if filled with air.	공기를 넣은 듯 부풀고 둥근 입체 글자	puffy letters, inflated type, balloon letters, 풍선 글자, 부푼 3D	
+kinetic-typography	concept	Kinetic Typography	키네틱	Stressing a sentence's meaning or rhythm with motion and speed.	움직임과 속도로 문장의 의미나 리듬 강조	kinetic type, animated type, motion type, 키네틱 타이포, 모션 타이포	
+minimal-typography	concept	Minimal Typography	미니멀 타이포그래피	Bringing out the key phrase with space and type contrast.	여백과 글자 대비로 핵심 문구를 드러냄	minimal type, white space type, 미니멀 타이포, 여백 타이포	
+monospace	concept	Monospace	모노스페이스	Letters set at an equal width.	글자의 폭을 일정하게 배치	monospace type, fixed-width, mono, 고정폭 글꼴, 모노 타이포	
+neo-brutalist-typography	concept	Neo-brutalist Typography	네오 브루털리즘 타이포그래피	Thick borders and strong contrast on headings and labels.	두꺼운 테두리와 강한 대비를 제목과 라벨에 적용	neo-brutalist type, label type, 네오브루탈 타이포, 라벨 타이포	
+neon-sign	concept	Neon Sign	네온 사인	Glowing tube outlines and spreading light.	발광하는 튜브와 같은 외곽과 번짐	neon text, glow text, neon, 네온, 네온 글자	
+outline	concept	Outline	아웃라인	Shapes defined by letter outlines rather than fill.	내부보다 글자 외곽선으로 형태를 강조	outline text, stroke text, hollow letters, 윤곽선 글자, 외곽선 타이포	
+pixel-typography	concept	Pixel Typography	픽셀	Stepped strokes aligned to a pixel grid.	픽셀 격자에 맞춘 계단 모양의 획	pixel font, 8-bit type, bitmap type, 도트 글자, 비트맵 글자	
+retro-groovy	concept	Retro Groovy	레트로 그루비	Thick, wavy strokes and soft curves.	두껍고 물결치는 획과 부드러운 곡선	groovy type, 70s type, retro type, 그루비 타이포, 70년대 글자, retro groovy	
+stencil	concept	Stencil	스텐실	Strokes broken in places as if sprayed through a plate.	판으로 찍어 낸 듯 획을 일부 끊어서 표현	stencil type, military type, 스텐실 글자, 군용 글자	
+swiss-style	concept	Swiss Style	스위스 스타일	Hierarchy built with a regular grid and alignment.	규칙적인 그리드와 정렬로 정보 위계를 구성	International Typographic Style, Swiss type, grid type, 스위스 타이포, 국제 타이포그래피 양식, Swiss style	
+three-d-extrude	concept	3D Extrude	3D 돌출	Letters extended backward to show depth and sides.	글자를 뒤로 연장해 깊이와 옆면 표시	extruded text, 3D text, 3D extrude, 입체 글자, 돌출 글자	

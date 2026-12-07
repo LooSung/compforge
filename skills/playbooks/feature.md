@@ -20,6 +20,7 @@ Follow `skills/workflow/craft.md` for the Component Contract format and `skills/
 - [ ] Read the relevant page, feature folder, hook, and query. → verify: owners and call path named
 - [ ] Review the existing state-placement table and tests. → verify: homes and UI states the feature must preserve listed
 - [ ] Decide which hook or pure function will own the new behavior. → verify: owner is a hook/pure function, not JSX
+- [ ] If people see or do something new, choose the pattern with `skills/ux/ui-patterns.md`. → verify: `UI Pattern:` line recorded, guide conditions in Test Targets
 - [ ] Minimize the scope of component and query changes. → verify: only the nodes the behavior needs
 - [ ] Follow the single-feature procedure in `skills/workflow/implement.md`. → verify: one behavior + tests green
 - [ ] Follow the verification and completion report in `skills/workflow/gates.md`. → verify: Scope drift is `none` (or justified)

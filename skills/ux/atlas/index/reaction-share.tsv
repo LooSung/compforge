@@ -1,0 +1,24 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+comment-thread	component	Comment Thread	댓글 스레드	A conversation with replies.	답글이 달리는 대화	replies, threaded comments, nested comments, 답글, 대댓글	
+copy-link	component	Copy Link	링크 복사	Copying an address and confirming it.	주소를 복사하고 알려 주기	copy URL, share link, invite link, 주소 복사, 초대 링크	share-copy-link
+emoji-rating	component	Emoji Rating	이모지 평가	Rating satisfaction with ordered faces.	만족도를 순서 있는 얼굴로 입력	smiley rating, CSAT faces, face rating, 표정 평가, 만족도 얼굴	
+emoji-reaction	component	Emoji Reaction	이모지 반응	Reacting with one of several feelings.	여러 감정으로 반응	reactions, emoji reactions, reaction chips, 리액션, 반응 달기	like-reaction
+export	component	Export	내보내기	Turning content into a file of a chosen format.	내용을 골라 둔 형식의 파일로 만들기	export data, export to CSV, save as file, 파일로 내보내기, 엑셀로 받기, CSV 내보내기	share-export
+follow	component	Follow	팔로우	Getting an account's new posts in the feed.	계정의 새 글을 피드에서 받기	following, subscribe, follow account, 팔로잉, 구독, 팔로우 버튼, follow button	follow-subscribe-to-notifications
+invite-dialog	component	Invite Dialog	초대하기	Inviting people to work together by email.	이메일로 함께 쓸 사람 초대	invite members, email invite, team invite, 팀원 초대, 멤버 초대	
+like-button	component	Like Button	좋아요	Pressing to leave a reaction.	눌러서 반응 남기기	heart button, favorite, heart, 하트, 좋아요 버튼	bookmark-like, like-reaction, like-wishlist
+mention	component	Mention	멘션	Calling someone with @.	@로 사람 부르기	at mention, user mention, @mention, tag people, @ 언급, 사람 태그	
+nearby-share	component	Nearby Share	근처 공유	Sending straight to a nearby device.	가까운 기기로 바로 보내기	nearby devices, local share, AirDrop, 주변 기기 공유, 에어드롭	
+nps-scale	component	NPS Scale	NPS 점수	Asking how likely people are to recommend, from 0 to 10.	0~10점 추천 의향 묻기	net promoter score, 0-10 scale, likelihood to recommend, 추천 의향, 순추천지수	
+qr-sharing	component	QR Sharing	QR 공유	Passing a link through a code read by a camera.	카메라로 읽는 코드로 링크 전달	QR code, QR code share, scan to join, QR 코드, 큐알 초대	
+rating-badge	component	Rating Badge	평점 배지	A rating and review count summed up on a card.	카드에서 평점과 평가 개수 요약	rating label, review count, star summary, 평점 표시, 별점 요약	
+rating-slider	component	Rating Slider	평점 슬라이더	Entering a satisfaction score within a range.	범위 안에서 만족도 점수 입력	rating range, score slider, satisfaction slider, 만족도 슬라이더, 점수 슬라이더	
+rating-summary	component	Rating Summary	평점 요약	An average and distribution bars by score.	평균과 점수별 분포 막대	rating histogram, review breakdown, review summary, 리뷰 요약, 점수 분포	
+rating-tags	component	Rating Tags	평가 태그	Choosing reasons along with a star rating.	별점과 함께 평가 이유를 고르기	feedback chips, review tags, praise tags, 평가 이유, 칭찬 태그	
+repost	component	Repost	리포스트	Sharing an existing post again in your feed.	기존 게시물을 내 피드에 다시 공유	retweet, quote post, reshare, 리트윗, 재공유	
+send-forward	component	Send / Forward	보내기와 전달	Passing an existing item to someone else.	기존 항목을 다른 사람에게 전달	forward message, send to, forward, 전달하기, 다른 사람에게 보내기	
+share-sheet	component	Share Sheet	공유 시트	Opening the device's share window.	기기의 공유 창 열기	Web Share, navigator.share, share button, share, 공유하기, 공유 버튼	share-copy-link, share-export
+star-rating	component	Star Rating	별점	Rating with whole or half stars.	정수·반 단위 별로 평가	rating stars, 5 star rating, rating input, 별점 주기, 평점 입력	rating-review
+thumbs-feedback	component	Thumbs Feedback	도움이 됐나요	Rating whether it helped with yes or no.	도움 여부를 네·아니요로 평가	was this helpful, thumbs up down, helpful feedback, 도움 됐나요, 좋아요 싫어요	
+wishlist-bookmark	component	Wishlist / Bookmark	찜과 북마크	Saving items to your own list to see later.	나중에 볼 항목을 내 목록에 저장	wishlist, bookmark, save for later, save, 찜하기, 북마크, 저장	bookmark-like, like-wishlist, recently-viewed-wishlist, save-download, wishlist-cart
+written-review	component	Written Review	리뷰	Writing about an experience along with a star rating.	별점과 함께 경험을 글로 남기기	write a review, review form, leave a review, 후기 쓰기, 리뷰 작성	rating-review

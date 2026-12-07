@@ -92,6 +92,11 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/s
 
 3. **검사.** 완료 보고 전에 [하드 룰](skills/principles/hard-rules.md)
    (MUST / SHOULD / NEVER)로 결과를 검증합니다.
+4. **행동으로 고르는 패턴.** 사람이 보거나 하는 것이 바뀌면 팩에 들어 있는
+   [UI Pattern Atlas](skills/ux/atlas/README.md) 카탈로그에서 사용자
+   행동에 맞는 패턴과 그 이유를 기록하고(예: 즉시 적용되는 설정은 스위치, 저장
+   버튼으로 적용되면 체크박스), 그 가이드의 동작·접근성 조건을 확인합니다.
+   인터넷 없이 동작하고 따로 요청하지 않아도 됩니다.
 
 스택은 메뉴가 아니라 사다리입니다. 기본은 `react-vite-feature`, SSR이 필요하면
 `react-next-app`, 기능 영역이 대략 다섯 개를 넘거나 여러 팀일 때만
@@ -151,4 +156,6 @@ import 경계 린트와 PR 차단 체크를 설치합니다. 저장소만 clone�
 
 ## 라이선스
 
-MIT
+MIT. `skills/ux/atlas/`에 들어 있는 UI Pattern Atlas 카탈로그는
+© 2026 ydj515, MIT이며 [LICENSE](skills/ux/atlas/LICENSE)와 고정한
+원본 커밋을 함께 둡니다.

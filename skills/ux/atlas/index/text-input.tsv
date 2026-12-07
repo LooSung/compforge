@@ -1,0 +1,26 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+character-counter	component	Character Counter	글자 수 표시	The current length beside the limit.	지금 쓴 길이와 한도를 함께 표시	character count, letter count, remaining characters, 글자 수, 글자 수 세기, 남은 글자 수	character-counter-max-length
+clear-button	component	Clear Button	지우기 버튼	Emptying a field in one press.	입력한 값을 한 번에 비우기	clear input, reset field, clear icon, 입력 지우기, 엑스 버튼, 값 비우기	clear-show-password
+emoji-picker	component	Emoji Picker	이모지 선택기	A panel for picking emoji by category or search.	분류와 검색으로 이모지를 고르는 판	emoji keyboard, emoji panel, emoticon picker, emoji selector, 이모티콘 선택, 이모지 패널, 이모지 키보드	
+floating-label	component	Floating Label	플로팅 라벨	A label that moves up once you type.	입력하면 위로 올라가는 라벨	float label, material input, animated label, 떠오르는 라벨, 머티리얼 입력, floating label	
+formatting-toolbar	component	Floating Formatting Toolbar	서식 툴바	A floating toolbar that appears beside selected text for quick styling.	텍스트를 선택할 때 바로 위에 나타나 굵게·기울임·코드 서식을 적용하는 툴바	bubble menu, rich text toolbar, selection toolbar, 버블 메뉴, 플로팅 툴바, 텍스트 서식 바, 글자 선택하면 뜨는 서식 메뉴	
+helper-text	component	Helper Text	안내 문구	A note that stays under the field.	입력칸 아래에 남아 있는 설명	hint text, field hint, input help, 도움말 문구, 입력 안내, 힌트	helper-text-error-message
+inline-edit	component	Inline Edit	인라인 편집	Clicking text to edit and save it right in place.	텍스트를 눌러 별도 화면 없이 그 자리에서 바로 수정하고 저장하는 입력	click to edit, edit in place, inline title edit, 클릭해서 수정, 제자리 편집, 직접 수정, 제목 눌러서 바로 고치기	edit-compose
+input-group	component	Input Group	단위 붙은 입력	An input with a unit or a button attached, such as won or kg.	원, kg 같은 단위나 앞뒤 버튼이 붙은 입력	input addon, input adornment, affix input, unit input, prefix suffix input, 인풋 그룹, 단위 입력, 입력 애드온	
+input-mask	component	Input Mask	입력 마스크	Automatic dashes for phone and card numbers.	전화번호, 카드번호 자동 하이픈	masked input, formatter, phone number format, card number input, 자동 하이픈, 전화번호 형식, 카드번호 입력	
+label	component	Label	라벨	The name that says what a field is for.	입력칸이 무엇인지 알리는 이름	form label, field label, input label, 입력칸 이름, 레이블, 필드 라벨	placeholder-label
+max-length	component	Max Length	입력 제한	Input that stops at the limit.	한도에 닿으면 입력을 멈춤	maxlength, length limit, character limit, 글자 수 제한, 최대 길이, 길이 제한	character-counter-max-length
+multi-step-form	component	Multi-step Form	단계형 폼	Splitting a long form into steps.	긴 폼을 여러 단계로 나누기	wizard, stepper form, step form, checkout steps, 마법사, 스텝 폼	
+number-stepper	component	Number Stepper	숫자 입력	Adjusting a quantity with − and + buttons.	+/- 버튼으로 수량 조절	quantity input, stepper, counter, spin button, 수량 선택, 스테퍼, 카운터	number-stepper-slider
+numeric-keypad	component	Numeric Keypad	숫자 키패드	Big number buttons on the screen.	화면 안에 둔 큰 숫자 버튼	number pad, PIN pad, amount keypad, 숫자판, 키패드, 금액 입력	numeric-keypad-keyboard
+otp-input	component	OTP Input	인증번호 입력	A code input split into boxes.	칸이 나뉜 코드 입력	one-time code, verification code, PIN input, OTP, 인증 코드, PIN 입력	password-otp
+password-field	component	Password Field	비밀번호 입력	Show and hide, with rule checks.	보기/숨기기와 규칙 확인	password input, show password, password rules, password requirements, show the password I typed, 비밀번호 보기, 비밀번호 규칙, 눈 아이콘으로 비밀번호 보기, 입력한 비번 보이게 하기	clear-show-password, password-otp
+phone-input	component	Phone Input	전화번호 입력	Pick a country code, then type the number in its format.	국가 번호를 고르고 형식에 맞춰 입력	phone number input, tel input, country code, international phone, mobile number, 국가 번호 선택, 휴대폰 번호 입력, 국제 전화번호	
+placeholder	component	Placeholder	플레이스홀더	A short example inside an empty field.	빈 입력칸에 보이는 짧은 예시	placeholder text, input hint, example text, 입력 예시, 자리 표시 글, 힌트 글자	placeholder-label
+repeatable-fields	component	Repeatable Fields	반복 입력 그룹	Adding and removing a group of fields entered together, one row at a time.	함께 입력하는 필드 묶음을 한 행씩 추가하고 지우기	repeater, dynamic form fields, line items, field array, add another row, 행 추가, 품목 추가, 입력 행 반복, 동적 폼 필드, repeatable fields	
+required-mark	component	Required and Optional Marks	필수·선택 표시	Telling must-fill fields from skippable ones.	꼭 채울 칸과 비워도 될 칸을 구분	required field, optional field, mandatory mark, required asterisk, 필수 입력 표시, 선택 입력	required-optional
+search-field	component	Search Field	검색창	A search input with a clear button and a shortcut.	지우기 버튼과 단축키가 있는 검색 입력	search input, search box, search bar, 검색 입력, 검색 박스	search-zoom-in
+slash-command-menu	component	Slash Command Menu	슬래시 명령 메뉴	Typing / in the text to pick a block, replacing what was typed with it.	본문에서 /를 입력해 블록을 고르고, 입력한 글자는 명령으로 바꾸기	slash menu, block insert menu, inline command menu, 슬래시 메뉴, 블록 명령, / 명령, slash command, block menu	
+tag-input	component	Tag Input	태그 입력	A field where typed words stack up as chips.	입력하면 칩으로 쌓이는 필드	tags, chips input, token field, keyword input, 칩 입력, 키워드 입력	
+text-field	component	Text Field	텍스트 필드	A basic input with a label, a hint, an error, and a required mark.	라벨, 안내, 오류, 필수 여부를 갖춘 기본 입력	input, text input, form field, input field, 입력 필드, 인풋	text-field-textarea
+textarea	component	Textarea	텍스트 영역	Grows with its content and shows a character count.	높이 자동 조절과 글자 수 표시	multi-line input, auto-resize, character count, text area, 여러 줄 입력, 자동 높이, 글자 수, textarea	text-field-textarea

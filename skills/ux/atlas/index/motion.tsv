@@ -1,0 +1,16 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+bounce	component	Bounce	바운스	Hitting the ground and bouncing back up.	바닥에 닿아 튀어 오르는 움직임	bounce animation, hop, 튀기, 통통	
+ease-in-out	component	Ease In / Ease Out	이즈 인·아웃	Easing that shapes the speed at the start and end.	시작과 끝의 속도를 조절하는 이징	easing, timing function, cubic-bezier, acceleration, 이징, 타이밍 함수, 가속 감속	
+expand-collapse-motion	component	Expand/Collapse Motion	펼침 동작	A card that grows in place to reveal more.	카드가 제자리에서 커지며 내용을 펼침	expand animation, height animation, grid-template-rows, 카드 펼치기, 높이 애니메이션	
+fade	component	Fade	페이드	Appearing and disappearing with opacity.	투명도로 나타나고 사라지기	fade in, fade out, opacity transition, 페이드 인, 페이드 아웃	
+micro-interaction	component	Micro-interaction	마이크로 인터랙션	A small, quick response at the moment of a press.	누른 순간의 작고 빠른 반응	micro interaction, tap feedback, button feedback, 작은 반응, 버튼 반응	
+page-transition	component	Page Transition	페이지 전환	A transition that shows where the new screen came from.	새 화면이 어디서 왔는지 보여 주는 전환	screen transition, navigation transition, push transition, fade through, 화면 전환, 푸시 전환, 페이드 스루	
+parallax	component	Parallax	패럴랙스	A background that moves at a different speed.	배경이 다른 속도로 움직이기	parallax scrolling, depth scroll, 시차 스크롤, 패럴렉스	
+reduced-motion	component	Reduced Motion	동작 줄이기 대응	An alternative for people who reduce motion.	움직임을 줄인 사용자를 위한 대안	prefers-reduced-motion, reduce motion, motion sensitivity, 움직임 줄이기, 모션 감소, 멀미	
+scroll-reveal	component	Scroll Reveal	스크롤 등장	Appearing as it scrolls into view.	스크롤해 보일 때 나타나기	reveal on scroll, scroll animation, fade up on scroll, 스크롤 애니메이션, 페이드 업	
+shake-on-error	component	Shake on Error	흔들림 오류	Shaking a wrong input side to side.	틀린 입력을 좌우로 흔들어 알리기	shake animation, error shake, head shake, 흔들기, 고개 젓기	
+shared-element-transition	component	Shared Element Transition	공유 요소 전환	A thumbnail that grows into the detail screen.	썸네일이 상세 화면으로 커지기	View Transitions, hero animation, morph, hero transition, 뷰 전환, 히어로 전환	
+slide	component	Slide	슬라이드	Sliding in from one edge.	한쪽 가장자리에서 밀려 들어오기	slide in, slide out, slide transition, 슬라이드 인, 밀려 들어오기	
+spring	component	Spring	스프링	Overshooting the target, coming back, and settling.	목표를 지나쳤다 돌아와 멈추기	spring animation, spring physics, damping, elastic, 스프링 애니메이션, 탄성	
+stagger	component	Stagger	순차 등장	Showing several elements one after another at short intervals.	여러 요소를 짧은 간격으로 차례로 보여 주기	staggered animation, cascade, sequential animation, 순차 애니메이션, 스태거	
+zoom-transition	component	Zoom Transition	줌 전환	A screen growing out of its icon.	아이콘에서 화면이 커져 나오기	zoom in transition, scale transition, app launch animation, 확대 전환, 스케일 전환	

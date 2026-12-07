@@ -1,0 +1,19 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+activity-feed	component	Activity Feed	활동 피드	A record of who did what and when, newest first.	누가 언제 무엇을 했는지 시간순으로 쌓은 기록	activity stream, audit log, change log, team activity, recent activity, 활동 기록, 활동 로그, 변경 기록	
+column-mapping	component	Column Mapping	CSV 열 매핑	Connecting an uploaded file's columns to your fields, checked against the first row.	업로드한 파일의 열을 서비스 필드에 연결하고 첫 행으로 확인	field mapping, import mapping, CSV import, spreadsheet import, match columns to fields, 열 매핑, 필드 매핑, 가져오기 필드 연결, CSV 가져오기, 엑셀 가져오기, column mapping	
+comparison-table	component	Comparison Table	상품 비교 표	The specs of chosen products side by side in columns.	고른 상품들의 사양을 열로 나란히 비교	product comparison, spec comparison, compare products, spec sheet, side-by-side comparison, 상품 비교, 사양 비교, 스펙 비교 표	
+data-table	component	Data Table	데이터 테이블	Comparing and sorting data by column.	열 기준으로 데이터를 비교하고 정렬	table, sortable table, data grid, 표, 정렬 표	
+description-list	component	Description List	정의 목록	Pairs of labels and values.	항목명과 값의 짝	key value list, dl, details list, 키 값 목록, 상세 정보	
+diff-viewer	component	Diff Viewer	변경 비교 뷰	Comparing removed and added text or code line by line.	이전 내용과 바뀐 내용을 삭제(-)·추가(+) 줄 단위로 대조해 보여 주는 뷰	text diff, code diff, change comparison, line diff, 디프 뷰어, 수정 내역 비교, 코드 비교, 변경 전후 줄 비교	
+expandable-row	component	Expandable Row	행 펼치기	Open a table row to show its details below it.	표의 한 행을 펼쳐 세부 내용을 아래에 표시	row expansion, expandable table, nested row, detail row, collapsible row, 펼치는 행, 행 확장, 상세 행	
+fill-handle	component	Fill Handle	채우기 핸들	Dragging the corner of a selection to continue its values.	선택 범위 모서리를 끌어 이어지는 값을 채우기	autofill, fill series, fill right, drag to fill cells, 자동 채우기, 연속 데이터 채우기, 드래그 채우기, fill handle, fill down	
+grid-list-toggle	component	Grid / List Toggle	보기 전환	Switch the same items between a grid and a list.	같은 목록을 격자와 줄 목록으로 바꿔 보기	view switcher, layout toggle, view toggle, grid view, list view, 격자 목록 전환, 그리드 리스트 전환, 보기 방식	
+grouped-list	component	Grouped List	그룹 목록	A grouped list whose headers stick as you scroll.	머리말이 따라붙는 묶음 목록	sectioned list, sticky header list, section headers, 섹션 목록, 고정 머리말	
+kanban-board	component	Kanban Board	칸반 보드	Cards in columns by status.	상태별 열로 나눈 카드	task board, status columns, kanban, 작업 보드, 칸반	
+list	component	List	리스트	Rows with an icon, a title, and extra details.	아이콘, 제목, 부가 정보가 있는 행	list item, row list, list rows, 목록, 리스트 행	
+marquee-selection	component	Marquee Selection	영역 드래그 선택	Dragging a box from empty space to select everything it touches.	빈 곳에서 사각형을 끌어 그 안의 항목을 한 번에 선택	rubber band selection, drag to select, box select, lasso selection, 드래그 선택, 사각형 선택, 올가미 선택, marquee selection, drag select	
+selectable-table	component	Selectable Table	선택 테이블	Choosing several rows and acting on them at once.	여러 행을 골라 한 번에 처리	bulk actions, row selection, checkbox table, 체크박스 표, 일괄 작업	
+sortable-list	component	Sortable List	순서 바꾸기 목록	Dragging to reorder.	끌어서 순서 바꾸기	reorder list, drag to reorder, drag and drop list, 드래그 정렬, 순서 편집	
+timeline	component	Timeline	타임라인	A record in time order.	시간순 기록	activity log, history, order tracking, event timeline, 배송 조회, 진행 기록	
+virtualized-list	component	Virtualized List	가상 스크롤	Drawing thousands of items lightly.	수천 개 항목을 가볍게 그리기	virtual scroll, windowing, virtual list, 가상화 목록, 윈도잉	
+waypoint-reorder	component	Waypoint Reorder	경유지 순서 편집	Reordering an itinerary so map numbers, route and leg times follow.	일정 목록의 순서를 바꾸면 지도 번호·경로·소요 시간이 함께 바뀜	itinerary reorder, route stops, reorder stops on a map, 경유지, 여행 일정 순서, 동선 편집, waypoint reorder	

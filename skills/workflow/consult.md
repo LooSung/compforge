@@ -27,6 +27,9 @@ and Refactor for behavior-preserving code changes.
 2. Read the request and only the code, project rules, and Compforge skills
    needed to support the answer.
 3. Select one mode using the priority below.
+   When the request decides a screen or an interaction, follow the look-up in
+   `ux/ui-patterns.md` and put its `UI Pattern:` line in the answer, proposal,
+   review, or document.
 4. Begin with `Mode: <token> | Write permission: <none|one document>` using the
    exact lowercase mode token. Do not emit narrative before this header.
 5. Perform only that mode and report residual uncertainty or verification gaps.

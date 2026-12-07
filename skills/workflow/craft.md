@@ -25,6 +25,7 @@ requires it. Components render; hooks decide; every piece of state has one home.
 5. For an advisory request, only recommend a path and do not implement.
 6. For an execution request, copy the checklist of the chosen skill, playbook, or workflow into your task list.
 7. Write the **Assumptions** block (below), then the Component Contract, before implementing UI logic. On the small path (**Size gate**), each is one line.
+   When the change alters what a person sees or does, choose the pattern with `skills/ux/ui-patterns.md` first.
 8. Implement and test along the chosen path. Keep changes surgical (`component-discipline` #11).
 9. Verify and report with the `gates.md` **Verification** and **Completion report** gates, plus the Craft checks below.
 
@@ -59,6 +60,7 @@ still apply, and no continuity work doc is created.
 
 - Assumptions: one line, or `none`.
 - Contract: one line — `Contract: n/a — small change (<why>)`.
+- UI Pattern: when the change alters what a person sees or does, one line (`skills/ux/ui-patterns.md`), even here.
 - Completion report: the three-line form in `gates.md`.
 
 If the work grows past these limits, say so and switch to the standard path.
@@ -103,7 +105,8 @@ Component Tree (new/changed nodes):
 State Placement (each piece → home):
 Props Crossing Boundaries:
 Server Data (queries/mutations):
-Test Targets (hooks/components):
+UI Pattern (atlas slug — deciding user behavior, or none — candidates and why):
+Test Targets (hooks/components, plus the chosen pattern's conditions):
 ```
 
 ## Craft checks

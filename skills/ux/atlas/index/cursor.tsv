@@ -1,0 +1,10 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+blend-cursor	component	Blend Mode Cursor	블렌드 커서	A circle that follows the pointer and inverts colours.	포인터를 따라다니며 색을 뒤집는 원	difference cursor, inverted cursor, mix-blend cursor, 색 반전 커서, 반전 원	
+cursor-label	component	Cursor Label	커서 라벨	A word beside the pointer saying what a press does.	포인터 옆에 누르면 할 일을 표시	cursor text, cursor tooltip, following label, 커서 문구, 따라다니는 라벨	
+cursor-trail	component	Cursor Trail	커서 트레일	A tail of dots that follows the pointer.	포인터를 따라오는 점 꼬리	mouse trail, pointer trail, cursor tail, 커서 꼬리, 마우스 잔상	
+hover-reveal	component	Hover Reveal	호버 리빌	Pointing at a name shows its photo beside the pointer.	이름을 가리키면 사진이 따라 나타남	hover image, image on hover, list preview, 이미지 미리보기, 호버 이미지, 목록 미리보기	
+image-trail	component	Image Trail	이미지 트레일	Photos left behind along the pointer's path.	포인터가 지난 자리에 사진이 남음	image trail effect, mouse image trail, picture trail, 이미지 잔상, 사진 자취, mouse trail	
+magnetic-button	component	Magnetic Button	마그네틱 버튼	A button that leans toward a nearby pointer.	포인터가 다가오면 끌려오는 버튼	magnetic cursor, sticky button, attracting button, 자석 버튼, 끌리는 버튼	
+ripple	component	Ripple	리플	A wave that spreads from the point of the press.	누른 자리에서 물결이 퍼짐	ripple effect, touch ripple, ink effect, press wave, 물결 효과, 누름 물결, ink	
+spotlight	component	Spotlight	스포트라이트	A light that follows the pointer over a dark panel.	포인터를 따라 빛이 어두운 화면을 비춤	cursor light, glow cursor, spotlight effect, 조명 효과, 빛 따라오기, 커서 조명	
+tilt-card	component	Tilt Card	틸트 카드	A card that leans toward the pointer.	포인터 쪽으로 기울어지는 카드	3D card, parallax card, hover tilt, 기울어지는 카드, 입체 카드	

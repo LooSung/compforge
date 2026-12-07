@@ -1,0 +1,7 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+message-grouping	component	Message Grouping	말풍선 묶음	Group one person's bubbles sent in the same minute, split by day.	같은 사람이 같은 분에 보낸 말풍선을 묶고 날짜로 나눔	chat bubbles, message clustering, date divider, consecutive messages, bubble grouping, 메시지 묶음, 날짜 구분선, 연속 메시지, 채팅 말풍선	
+message-reply	component	Message Reply	메시지 답장	Quote a message in your reply, and jump back to it from the quote.	특정 메시지를 인용해 답하고 인용을 눌러 원래 메시지로 이동	quote reply, reply to message, quoted message, swipe to reply, inline reply, 답장, 인용 답장, 메시지 인용, 스와이프 답장	
+message-retry	component	Message Retry	전송 실패와 재전송	Mark a message that failed to send and send it again as is.	보내지 못한 메시지를 표시하고 그대로 다시 보냄	failed message, resend, retry send, message not sent, send failed, 전송 실패, 재전송, 다시 보내기, 메시지 실패	
+pinned-message	component	Pinned Message	공지 고정	Keep an important message above the chat, and jump to it on tap.	중요한 메시지를 대화 위에 걸어 두고 누르면 원래 위치로 이동	pin message, announcement, pinned notice, sticky message, pinned post, 메시지 고정, 고정 메시지, 공지, 상단 고정	
+typing-indicator	component	Typing Indicator	입력 중 표시	Three dots in a bubble while the other person writes a reply.	상대가 답을 쓰는 동안 말풍선 안 점 세 개로 알림	is typing, typing dots, typing status, composing indicator, three dots, 입력 중, 타이핑 표시, 점 세 개, 작성 중	
+unread-count	component	Unread Count	안 읽은 사람 수	How many people in a group chat have not read your message yet.	단체 대화에서 내 메시지를 아직 안 읽은 사람 수	read receipts, unread counter, read count, seen by, read status, 읽음 표시, 안 읽음 숫자, 읽음 확인, 숫자 1	

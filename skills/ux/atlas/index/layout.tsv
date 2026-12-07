@@ -1,0 +1,18 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+bento-grid	component	Bento Grid	벤토 그리드	Fitting cells of different sizes together.	크기가 다른 칸을 맞춰 채우기	bento layout, feature tiles, tile grid, 벤토 레이아웃, 타일 그리드	
+card-grid	component	Card Grid	카드 그리드	Repeating cards in an even grid.	반복되는 카드를 일정한 격자로 배치	card list, product grid, grid of cards, 카드 목록, 상품 그리드	
+dashboard-layout	component	Dashboard Layout	대시보드 레이아웃	Metric cards and charts in reading order.	지표 카드와 차트를 읽는 순서대로 배치	dashboard, KPI layout, admin dashboard, metrics screen, 관리자 대시보드, 지표 화면	
+f-pattern	component	F-pattern	F 패턴	Placing key takeaways across the top two lines and keywords down the left spine.	글이 많은 화면에서 위쪽 두 줄과 왼쪽 축을 따라 핵심 키워드를 배치	f layout, f-shaped reading, scanning pattern, eye path, F 레이아웃, F형 시선 흐름, 읽기 패턴	
+fixed-header	component	Fixed Header	고정 헤더	A header pinned to the top edge from the start of the page.	처음부터 끝까지 화면 맨 위에 항상 고정되는 헤더	fixed top bar, pinned header, always visible header, position fixed, 상시 고정 헤더, 상단 고정, 고정 상단 바	fixed-header-sticky-header
+full-bleed	component	Full Bleed	풀블리드	Extending an image or background to the edges of the screen.	이미지나 배경을 화면 가장자리까지 확장	edge to edge, breakout, wide image, 가장자리까지, 와이드 이미지	
+hero-section	component	Hero Section	히어로 섹션	The key headline and main action in the first area of the page.	화면 첫 영역에 핵심 제목과 주요 행동 배치	hero, above the fold, landing hero, main visual, 첫 화면, 메인 비주얼	
+hybrid-header	component	Hybrid Header	하이브리드 헤더	A header that hides on downward scroll and returns on upward scroll.	아래로 스크롤할 때 숨기고 위로 올리면 다시 나타나는 헤더	auto-hide header, hide on scroll, headroom header, smart sticky header, 자동 숨김 헤더, 스크롤 반응 헤더, 스마트 헤더	
+magazine-layout	component	Magazine Layout	매거진 레이아웃	Lead and supporting content told apart by size and position.	대표 콘텐츠와 보조 콘텐츠를 크기와 위치로 구분	editorial layout, lead story, news layout, 에디토리얼 레이아웃, 뉴스 레이아웃	
+resizable-split-pane	component	Resizable Split Pane	크기 조절 패널	Dragging or using arrow keys on a divider to resize two panes.	구분선을 끌거나 방향키로 두 패널의 너비 비율을 직접 조절하는 분할 레이아웃	split pane, resizable panels, draggable divider, splitter, 리사이즈 분할 패널, 드래그 패널 분할, 스플리터, 구분선 끌어서 패널 너비 조절	
+responsive-grid	component	Responsive Grid	반응형 그리드	A grid whose column count changes with the width.	폭에 따라 열 수가 바뀌는 격자	auto-fill grid, fluid grid, responsive columns, 자동 열 그리드	
+safe-area	component	Safe Area	안전 영역	Padding that avoids the notch and home bar.	노치와 홈 바를 피하는 여백	safe area insets, viewport-fit, notch padding, 노치 여백, 홈 바 여백	
+sidebar-layout	component	Sidebar Layout	사이드바 레이아웃	Two columns: a menu and the content.	메뉴와 본문 두 단	two column, app shell, menu and content, 두 단 레이아웃, 메뉴 본문	
+split-view	component	Split View	분할 보기	A list and its details side by side.	목록과 상세를 나란히	master-detail, two pane, list detail, 목록 상세, 마스터 디테일	
+sticky-action-bar	component	Sticky Action Bar	하단 고정 버튼	A main button that's always visible on mobile.	모바일에서 늘 보이는 주요 버튼	bottom bar, sticky CTA, buy bar, 하단 CTA, 구매 바	floating-action-button-sticky-action-bar
+sticky-header	component	Sticky Header	스티키 헤더	A header that starts in flow and docks once it reaches the top.	원래 자리에 있다가 상단에 닿는 순간부터 붙는 헤더	sticky top bar, docking header, section sticky bar, position sticky, 도달 시 고정, 스크롤 고정 헤더, 섹션 고정 바	fixed-header-sticky-header
+z-pattern	component	Z-pattern	Z 패턴	Placing information so the eye moves side to side on a simple screen.	단순한 화면에서 시선이 좌우로 이어지도록 정보 배치	z layout, scanning pattern, eye path, Z 레이아웃, 시선 흐름	

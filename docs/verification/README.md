@@ -12,6 +12,9 @@ Each release record includes:
 
 Records, newest first:
 
+- [`ui-pattern-atlas-2026-12-07.md`](ui-pattern-atlas-2026-12-07.md) — clean
+  installs on Claude Code and Codex given a plain "알림 설정 UI를 만들어줘":
+  which catalog files each read and what it decided.
 - [`long-run-gates-2026-12-02.md`](long-run-gates-2026-12-02.md) — live runs
   behind the Branch step, the standing-order resume, and Craft routing to the
   shared-core playbook, plus the eval that shows the added branch question.

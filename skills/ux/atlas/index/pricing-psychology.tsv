@@ -1,0 +1,7 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+anchoring	concept	Anchoring	앵커링	The first number seen becomes the reference for later judgments.	처음 본 숫자가 이후 판단 기준이 된다	Steam, anchoring bias, reference price, anchor, 앵커 효과, 닻 내림 효과, 스팀	
+bundle-pricing	concept	Bundle Pricing	묶음 가격	Selling things used together at one price makes them easier to choose than one by one.	함께 쓰는 상품을 묶어 한 값으로 팔면 따로 살 때보다 쉽게 고른다	McDonald's, bundle discount, product bundle, set price, package pricing, buy together, 맥도날드, 번들 가격, 세트 할인, 함께 사면 할인, 패키지 가격	
+compromise-effect	concept	Compromise Effect	타협 효과	The middle option feels reasonable depending on the lineup.	옵션 구성에 따라 중간 선택지가 합리적으로 느껴지는 경향	Starbucks, middle option, middle plan, extremeness aversion, 가운데 요금제, 중간 옵션, 스타벅스	
+decoy-effect	concept	Decoy Effect	미끼 효과	Adding an inferior alternative can change relative preference.	한 선택지에 밀리는 대안이 추가되면 상대적 선호가 달라질 수 있는 경향	The Economist, attraction effect, asymmetric dominance, 유인 효과, 이코노미스트, Attraction Effect	
+left-digit-effect	concept	Left-Digit Effect	왼쪽 숫자 효과	The same difference feels larger when the leading digit changes.	맨 앞 숫자가 달라질 때 같은 금액 차이가 크게 느껴질 수 있는 효과	IKEA, charm pricing, left-digit bias, price ending, 끝자리 가격, 첫 자리 효과, 이케아	
+zero-price-effect	concept	Zero-Price Effect	무료 효과	Zero pulls far harder than a few won.	0원은 몇 원보다 훨씬 크게 끌린다	Amazon, zero price effect, free shipping, power of free, free offer, price of zero, 아마존, 제로 프라이스 효과, 무료의 힘, 무료 배송, 공짜 효과, zero price	

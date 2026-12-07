@@ -5,6 +5,18 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+### Added
+
+- **UI Pattern Atlas 내장 (실험적)** — [UI Pattern Atlas](https://github.com/ydj515/ui-pattern-atlas)(MIT, © 2026 ydj515) 커밋 `8e896a3`의 패턴·개념 가이드 594개와 비교 가이드 65개를 `skills/ux/atlas/`에 넣었다. 영어 가이드 본문은 문구를 바꾸지 않고 Markdown으로 옮겼고, 검색용 색인(`index/*.tsv`)에는 한국어 이름·별칭·요약을 함께 담았다. 원본 LICENSE와 커밋을 옆에 두고, 인터넷이나 원본 클론 없이 동작한다. React 데모·컴포넌트 소스는 넣지 않았고 각 가이드에 고정 커밋의 원본 경로만 적었다. `scripts/atlas/import-ui-pattern-atlas.py`로 다시 만들고, `scripts/ci/check-ui-pattern-atlas.py`가 개수·링크·라이선스를 CI에서 확인한다.
+- **`ux/ui-patterns.md` (실험적)** — 사람이 보거나 하는 것이 바뀌는 작업이면 작은 변경도 사용자 행동을 한 문장으로 적고, 색인을 검색해 관련 가이드만 읽고, 후보가 겹치면 비교 가이드의 결정 질문에 답한다. 선택 이유는 기존 산출물(Component Contract, Design 문서, Consult 답변)에 `UI Pattern:` 한 줄로 남기고, 맞는 패턴이 없으면 검토한 후보와 이유를 적는다. 가이드에서 그 화면에 중요한 동작·접근성 조건만 골라 구현하고 확인하며, 완료 보고에는 패턴과 실제로 확인한 결과를 적는다. 리뷰는 바뀐 코드가 가이드 조건을 어긴 경우만 지적한다. 패턴은 Atlas가, 코드는 프로젝트의 디자인 시스템과 기존 컴포넌트가 정한다. 훅 내부 정리처럼 경험이 그대로인 작업은 제외한다.
+
+### Changed
+
+- **워크플로 연결** — `SKILL.md` Workflow Rules, Discovery(흐름이 정하는 상호작용마다 비교 가이드의 결정 질문을 사용자 말로 흐름 사실이나 Open Question에 적고, 패턴 이름은 Design이 정한다), Craft(Startup, Size gate, Component Contract의 `UI Pattern` 칸), `gates.md` 완료 보고, Design(체크리스트와 `## UI Patterns` 절), Implement, Consult, Review, Feature 플레이북이 `ux/ui-patterns.md`를 가리킨다. 사용자가 Atlas를 말하지 않아도 적용된다.
+- **명령 예산** — `gates.md`의 보고 두 줄과 Craft의 세 줄로 craft 20300→20900, refactor 20200→20400, test 11200→11400, crucible 10100→10300. 일반 요청에서도 패턴 선택과 확인이 빠지지 않게 하는 값이다. Craft Checks에 넣으려던 한 줄은 완료 보고 줄과 겹쳐 뺐다.
+- **doctor·정적 패키징 검사** — `skills/ux/ui-patterns.md`와 카탈로그의 README·LICENSE·폴더가 없으면 실패한다.
+- **카탈로그 위치** — 카탈로그를 팩 루트가 아니라 `skills/ux/atlas/`에 둔다. Codex 설치는 `skills/`만 `~/.codex/skills/compforge`로 링크하는데, 실측에서 에이전트가 팩 루트 경로를 그 링크 폴더로 잘못 해석해 카탈로그를 찾지 못했다. 스킬 기준 경로(`workflow/…`와 같은 루트)는 세 하네스에서 같게 풀린다. 이 폴더는 스킬이 아니라 데이터라서 `lint-skills.sh`와 stability 검사에서 뺐다.
+
 ## [1.13.0] - 2026-12-02
 
 길게 맡기는 작업을 위한 규칙: 기본 브랜치에서는 수정 전에 묻고, 실제로 돈 테스트만 통과로 치고, 맡긴 순서대로 묶음 단위로 진행한다. 공통 코어 추출 플레이북을 넣었다.

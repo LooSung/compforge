@@ -1,0 +1,11 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+bundle-deal	component	Bundle Deal	묶음 할인	Showing from how many items, and by how much, the price drops.	몇 개부터 얼마가 싸지는지 표시	multi-buy, quantity discount, buy one get one, 수량 할인, 여러 개 구매 할인, 1+1	
+countdown	component	Countdown	마감 타이머	Time left until the real end time.	실제 종료 시각까지 남은 시간	countdown timer, deal timer, time left, 타임 세일 타이머, 남은 시간, 카운트다운	
+coupon-claim	component	Coupon Claim	쿠폰 받기	A card for claiming a coupon after seeing its terms.	조건을 보고 쿠폰을 받는 카드	claim coupon, coupon download, discount coupon, 쿠폰 다운로드, 쿠폰 발급, 할인 쿠폰	
+discount-badge	component	Discount Badge	할인율 배지	A discount rate calculated from a verified reference price.	검증된 기준가로 계산한 할인율	sale badge, percent off, discount rate, 할인율 표시, 세일 배지, 퍼센트 할인	
+free-shipping-progress	component	Free Shipping Progress	무료배송 진행 바	How much more until free shipping.	무료배송까지 남은 금액	free shipping bar, shipping threshold, cart progress, 무료배송까지, 배송비 진행률, 장바구니 진행 바	
+low-stock-indicator	component	Low Stock Indicator	재고 표시	Stating the real remaining stock and sold-out status.	실제 남은 재고와 품절을 안내	low stock, sold out, items left, stock status, 남은 수량, 품절 표시, 재고 부족	
+lowest-price-label	component	Lowest Price Label	최저가 표시	A lowest price that states its comparison period and scope.	비교 기간과 범위를 밝힌 최저가	lowest price, price history, best price, 역대 최저가, 최저가 배지, 가격 비교	
+pricing-plan-comparison	component	Pricing Plan Comparison	요금제 비교	Plans side by side with total price, billing cycle, and benefits.	요금제의 전체 가격·청구 주기·혜택을 나란히 비교	pricing table, plan comparison, price comparison, 요금표, Pricing Table, 요금 비교	
+reward-points	component	Reward Points	적립금 표시	Points to be earned and when they're paid.	적립 예정 금액과 지급 조건	cashback, points earned, loyalty points, 포인트 적립, 적립 예정, 캐시백, reward points	
+strikethrough-price	component	Strikethrough Price	취소선 가격	Showing the reference price next to the price you'll pay.	기준 가격과 실제 적용 가격을 함께 표시	sale price, reference price, list price, original price, 할인가, 기준가, 정가	

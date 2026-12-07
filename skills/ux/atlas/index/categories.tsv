@@ -1,0 +1,48 @@
+id	name	description	count
+ai	AI screens	Screens for talking with AI and handling what it returns.	17
+auth	Sign-up and sign-in	Screens for creating an account, signing in, and leaving.	9
+booking	Booking	Flows that hold a seat or a time, move it, or wait for an opening.	6
+button	Buttons and states	Things you can press, and the states they go through.	15
+card-gallery	Cards and galleries	Screens that show images and summaries as cards.	12
+checkout	Orders and payment	Screens for adding to a cart, paying, receiving, and returning.	11
+cognitive-bias	Cognitive biases	How the same information leads to different judgments depending on how it is shown.	8
+completion	Completion and rewards	Screens that give a sense of having finished.	9
+cursor	Cursor effects	Screens that follow the pointer or change as it moves.	9
+dark-patterns	Dark patterns	Screens that trick people into choices they did not want.	14
+data-viz	Data visualization	UI that shows differences, changes, and shares in numbers.	28
+design-style	Design styles	The same screen drawn in different styles.	11
+disclosure	Disclosure	Long content split up so people open only what they need.	8
+empty-error	Empty states and errors	What to show when there is nothing to show or loading failed.	11
+feedback	Notifications and feedback	Messages that report results and errors.	11
+finance	Money and verification	Screens that handle money and identity, such as transfers, transaction history and identity checks.	6
+foundations	Design foundations	The same screen with one basic choice changed, such as size, color or shape.	14
+gesture	Gestures	Swipes, presses, and other finger movements.	13
+habit-motivation	Habit and motivation	Psychological principles that encourage follow-through through progress, discovery, and ownership.	7
+icon-names	Icon names	Icons whose shape you know but whose name you forget.	13
+indicator	Indicators	Small marks that show a state or a count.	16
+layout	Layout	Ways to divide the screen and keep parts of it in place.	17
+leave-return	Leaving and returning	Screens for stepping away, canceling, and coming back after a while.	7
+list-table	Lists and tables	Screens that line up many items and compare them.	18
+loading	Loading	What to show while people wait.	9
+media	Media playback	Controls for playing and handling video and audio.	7
+messaging	Messaging	Screens for conversations, such as message bubbles, read counts and replies.	6
+motion	Transitions and motion	Movement that shows what changed.	15
+navigation	Navigation	Paths that show where you are and lead to other pages.	23
+onboarding	First run	Screens that help newcomers find their way.	14
+overlay	Overlays	Dialogs, panels, and hints that appear over the current screen.	15
+pricing-display	Prices and discounts	UI that helps people understand and compare prices, benefits, and terms.	10
+pricing-psychology	Pricing psychology	How presenting the same prices and plans changes what people choose.	6
+reaction-share	Reactions and sharing	Screens for rating, spreading, and working together.	23
+rewards	Events and rewards	Event screens that draw people in, such as check-ins, prize draws and rankings.	6
+risky-actions	Risky actions and undo	Screens that protect people before deleting, leaving, or overwriting, and let them undo.	7
+search-discovery	Search and discovery	Flows that start a search and narrow down to the right result.	10
+selection	Selection controls	Controls that turn things on and off or pick one option.	14
+settings	Settings and permissions	Screens for making an account your own: notifications, display, and privacy.	7
+spacing	Spacing	The same screen with different amounts of space.	7
+special-input	Special input	Inputs with a fixed format, such as dates, files, and colors.	19
+text-input	Text input	Fields where people type letters and numbers.	25
+text-motion	Text motion	Numbers and letters that move.	12
+typography-style	Type styles	The same words set in different letterforms and textures.	27
+ui-comparison	UI comparisons	Look-alike UI side by side in the same situation, compared by purpose and behavior.	0
+ux-laws	UX laws	Principles of how people look at, choose from, and remember screens.	28
+ux-research	UX research	Observation and evidence for answering questions about a product.	14

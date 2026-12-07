@@ -1,0 +1,20 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+calendar	component	Calendar	캘린더	A monthly view of events.	월 단위 일정 보기	month view, schedule calendar, event calendar, 월간 달력, 일정 달력	
+color-picker	component	Color Picker	색상 선택	Choosing a color from a palette or a spectrum.	팔레트나 스펙트럼에서 색 고르기	swatches, color input, palette, color chooser, 색 고르기, 팔레트	
+date-input	component	Date Input	날짜 직접 입력	Typing a date in a set format and checking it.	정해진 형식으로 날짜를 입력하고 확인	date field, typed date, birth date input, 생년월일 입력, 날짜 형식 입력	date-input-date-picker
+date-picker	component	Date Picker	날짜 선택	Choosing a day on a calendar.	달력에서 하루 고르기	calendar input, datepicker, date chooser, 달력 입력, 데이트피커, date picker	date-input-date-picker, dropdown-picker
+date-range-picker	component	Date Range Picker	기간 선택	Choosing a start date and an end date.	시작일과 종료일 고르기	date range, booking calendar, check-in check-out, 체크인 체크아웃, 기간 달력	
+fare-calendar	component	Fare Calendar	항공권 가격 달력	Showing each day's lowest fare so dates can be compared before choosing.	날짜마다 최저가를 보여 주어 고르기 전에 비교	price calendar, lowest fare by date, cheapest day calendar, 가격 달력, 최저가 달력, 날짜별 가격, fare calendar, low fare calendar	
+file-upload	component	File Upload	파일 업로드	An area for dragging and dropping files.	끌어다 놓는 업로드 영역	dropzone, drag and drop, file input, attachment, drop files here to attach them, 드롭존, 드래그 앤 드롭, 첨부 파일, 파일을 끌어다 놓으면 첨부, 여기로 파일 끌어오기	
+image-cropper	component	Image Cropper	이미지 자르기	Framing a profile photo.	프로필 사진 영역 맞추기	crop, avatar editor, photo crop, profile photo crop, 프로필 사진 자르기, 사진 영역 맞추기	
+month-picker	component	Month Picker	월 선택	Choosing only a year and a month, without a day.	일자 없이 연도와 월만 선택	month select, year month, month chooser, 연월 선택, 월별 선택	
+quick-date-chips	component	Quick Date Chips	빠른 날짜 선택 칩	Choosing common dates such as today, tomorrow, or this weekend in one tap.	오늘, 내일, 이번 주말처럼 자주 쓰는 날짜를 바로 선택	date shortcuts, relative dates, today tomorrow chips, 오늘 내일 칩, 날짜 바로가기	
+recurrence-picker	component	Recurrence Picker	반복 설정	Setting how often, on which days, and until when something repeats.	반복 주기와 요일, 종료 조건을 설정	recurring event, repeat rule, recurrence rule, 반복 일정, 주기 설정	
+seat-map	component	Seat Map	좌석 선택기	Picking free seats on the room's layout, reflected in the booking summary.	배치도에서 빈 좌석을 골라 예매 내역에 바로 반영	seat picker, seat selection, seating chart, pick seats at the cinema, 좌석 배치도, 좌석 예매, 자리 고르기, seat map	
+signature-pad	component	Signature Pad	서명 패드	A signature drawn by hand.	손으로 그리는 서명	signature, e-signature, handwritten signature, 전자 서명, 손글씨 서명	
+stay-availability	component	Stay Availability	연속 숙박 가능일 선택	After check-in, leaving only check-outs that do not cross a sold-out night.	체크인 뒤에는 매진된 밤을 건너지 않는 체크아웃만 남기기	check-in check-out picker, hotel date availability, sold out night, 숙박 날짜 선택, 체크인 체크아웃, 숙박 재고, stay availability, night availability	
+time-picker	component	Time Picker	시간 선택	Choosing hours and minutes.	시와 분 고르기	time input, time select, hour minute picker, 시각 선택, 시 분 선택	
+time-slots	component	Time Slots	시간 슬롯	Choosing one of the times open for booking.	예약 가능한 시간대 중 하나를 선택	booking slots, appointment times, time slot picker, 예약 시간 선택, 타임 슬롯	
+time-zone-converter	component	Time Zone Converter	시간대 변환 시간 선택	Picking a time in one city and showing the same moment elsewhere.	한 도시의 시간을 고르면 다른 도시의 날짜·시간을 함께 보여 주기	world clock, meeting time planner, timezone picker, 시간대 변환, 세계 시간, 해외 회의 시간, 타임존, time zone converter	
+upload-queue	component	Upload Queue	파일 업로드 대기열	Per-file upload progress, retrying only the files that failed.	여러 파일의 업로드 진행을 줄마다 보여 주고 실패한 것만 다시 시도	upload list, multiple file upload progress, retry failed upload, 업로드 목록, 업로드 진행 목록, 재시도, upload queue, multi file upload progress	
+wheel-picker	component	Wheel Picker	휠 피커	Rolling a vertical wheel to choose a date or time.	세로 휠을 굴려 날짜나 시간을 선택	picker wheel, scroll picker, drum picker, 스크롤 피커, 드럼 피커	

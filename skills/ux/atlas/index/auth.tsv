@@ -1,0 +1,10 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+account-deletion	component	Account Deletion	회원 탈퇴	Deletion that shows what's lost and confirms by typing.	잃는 것을 보여 주고 입력해서 확인하는 탈퇴	delete account, close account, cancel account, 탈퇴하기, 계정 삭제	
+active-sessions	component	Active Sessions	로그인 기기 관리	Reviewing signed-in devices and revoking unfamiliar sessions remotely.	계정에 로그인된 기기 목록을 확인하고 낯선 기기를 원격 로그아웃하는 화면	device management, logged-in devices, remote sign out, session list, 세션 관리, 기기 목록, 원격 로그아웃, 다른 기기 로그아웃	
+email-verification	component	Email Verification	이메일 인증 안내	A waiting screen that says where the email went and how to resend it.	메일을 보낸 곳과 다시 보내기를 알려 주는 대기 화면	verify email, confirmation email, check your inbox, 인증 메일, 메일 확인	
+login-form	component	Login Form	로그인 폼	Signing in with an email and password.	이메일과 비밀번호로 들어오기	sign in, login, sign-in form, 로그인 화면, 로그인 창	
+magic-link	component	Magic Link	매직 링크	Signing in with a one-time email link instead of a password.	비밀번호 대신 이메일로 보낸 일회용 링크를 눌러 로그인하는 방식	email link login, passwordless email, one-click sign in, 이메일 로그인 링크, 비밀번호 없는 로그인, 원클릭 로그인, 이메일 링크로 바로 로그인	
+passkey-login	component	Passkey Login	패스키 로그인	Signing in without a password using a passkey and device biometrics.	비밀번호 대신 기기의 생체 인증과 패스키로 안전하게 로그인하는 화면	WebAuthn, biometric login, passwordless passkey, Face ID login, 생체 인증 로그인, 지문 로그인, 비밀번호 없이 얼굴·지문으로 로그인	
+password-reset	component	Password Reset	비밀번호 재설정	A reset request that doesn't reveal who has an account.	가입 여부를 드러내지 않는 재설정 요청	forgot password, reset password, password recovery, 비밀번호 찾기, 비밀번호 분실	
+signup-form	component	Signup Form	회원가입 폼	Sign-up that flags taken emails and password rules early.	중복 이메일과 비밀번호 규칙을 미리 알려 주는 가입	sign up, registration form, create account, 가입 화면, 계정 만들기	
+two-factor-auth	component	Two-Factor Auth	2단계 인증	Checking once more with a one-time code after the password.	비밀번호 다음에 일회용 코드로 한 번 더 확인	2FA, MFA, two-step verification, one-time code, 이중 인증	

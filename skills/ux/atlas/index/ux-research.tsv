@@ -1,0 +1,15 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+ab-test	concept	A/B Test	A/B 테스트	Comparing a chosen metric across randomly split groups.	무작위로 나눠 정한 지표를 비교	split test, controlled experiment, AB test, AB 테스트, 분할 테스트, 대조 실험	
+behavioral-heatmap	concept	Behavioral Heatmap	행동 히트맵	Comparing where people click and how far they scroll.	클릭과 스크롤 위치의 분포 비교	click heatmap, scroll map, click map, 클릭 히트맵, 스크롤 맵, 클릭 맵	
+card-sorting	concept	Card Sorting	카드 소팅	Observing how people group items.	사용자가 항목을 묶는 방식을 관찰	card sort, open card sorting, information architecture research, 카드 분류, 메뉴 분류 조사, 정보 구조 조사	
+diary-study	concept	Diary Study	다이어리 스터디	Participants recording real experiences over a period.	일정 기간 실제 경험을 참가자가 기록	experience sampling, longitudinal study, diary research, 일지 연구, 경험 기록 조사, 장기 관찰, diary study	
+first-click-test	concept	First-Click Test	퍼스트 클릭 테스트	Give a task and record where people click first.	과제를 주고 처음 누른 곳이 어디인지 기록하는 조사	first click testing, click test, first-click analysis, navigation test, findability test, 첫 클릭 테스트, 첫 클릭 분석, 클릭 테스트, 메뉴 찾기 테스트	
+funnel-analysis	concept	Funnel Analysis	퍼널 분석	Checking progress through each step and where people drop off.	단계별 진행률과 이탈 지점 확인	conversion funnel, drop-off analysis, funnel, 전환 퍼널, 이탈 분석, 단계별 전환율	
+heuristic-evaluation	concept	Heuristic Evaluation	휴리스틱 평가	Experts check screens against usability principles to find problems.	전문가가 사용성 원칙에 비춰 화면의 문제를 찾는 평가	heuristic review, UX audit, expert review, usability inspection, usability audit, 전문가 평가, 사용성 점검, 휴리스틱 리뷰, 사용성 감사	
+jobs-to-be-done	concept	Jobs to Be Done	JTBD	Framing needs as the jobs people "hire" a product to do.	사람들이 제품을 '고용'해 해결하려는 일로 필요를 정리하는 방법	JTBD, job story, jobs theory, jobs to be done, outcome-driven innovation, 해결할 일, 잡스 투 비 던, 고객이 고용하는 일, 잡 스토리	
+persona	concept	Persona	페르소나	A document that turns the goals and frustrations found in research into one person.	조사에서 찾은 목표와 불편을 한 사람의 모습으로 정리한 문서	user persona, archetype, customer persona, representative user, proto-persona, 사용자 페르소나, 가상 인물, 대표 사용자, 고객 페르소나	
+survey	concept	Survey	설문	Seeing the distribution of many answers to the same questions.	같은 문항으로 여러 응답의 분포를 파악	questionnaire, Likert scale, satisfaction survey, 설문 조사, 만족도 조사, 리커트 척도, survey	
+tree-testing	concept	Tree Testing	트리 테스트	Checking whether people can find items in a text-only structure.	글자로 된 구조에서 항목을 찾을 수 있는지 확인	tree test, reverse card sorting, navigation testing, 메뉴 구조 테스트, 역 카드 소팅, 내비게이션 테스트	
+usability-test	concept	Usability Test	사용성 테스트	Watching people do tasks to find where they get stuck.	과제를 하는 모습을 보고 막히는 곳을 찾기	usability testing, user testing, task-based testing, 사용성 평가, 유저 테스트, 과제 기반 테스트	
+user-interview	concept	User Interview	사용자 인터뷰	Asking why people act as they do to understand the context.	행동의 이유를 물어 맥락을 파악	in-depth interview, 1:1 interview, customer interview, 심층 인터뷰, 1:1 인터뷰, 사용자 면담, user interview	
+user-journey-map	concept	User Journey Map	사용자 여정 지도	A map of what people do, feel and struggle with at each stage.	사용자가 거치는 단계마다 한 일, 느낌, 불편을 한 장에 그린 지도	customer journey map, journey map, experience map, journey mapping, CJM, 고객 여정 지도, 여정 지도, 저니 맵, 경험 지도	

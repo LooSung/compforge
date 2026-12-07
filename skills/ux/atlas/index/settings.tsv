@@ -1,0 +1,8 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+connected-accounts	component	Connected Accounts	연결된 계정	Account links that won't let you remove the last sign-in method.	마지막 로그인 수단은 해제하지 못하게 막는 계정 연결	linked accounts, sign-in methods, social accounts, 소셜 계정 연결, 계정 연동	
+cookie-consent-banner	component	Cookie Consent Banner	쿠키 동의 배너	A fair consent banner offering Essential only, Accept all, and category toggles.	필수만 허용·모두 허용·항목별 설정을 공정하게 제공하는 쿠키 동의 배너	cookie banner, GDPR consent, cookie preferences, 쿠키 배너, 쿠키 설정, 개인정보 쿠키 동의, 필수만 허용 모두 허용 쿠키 창	
+language-picker	component	Language Picker	언어 선택	A list that writes each language in itself and finds it in any language.	각 언어를 그 언어로 적고 어느 말로도 찾게 하는 목록	language switcher, locale picker, language settings, 언어 설정, 언어 변경	
+notification-settings	component	Notification Settings	알림 설정	A table for choosing notifications by topic and channel.	받을 알림을 주제와 채널별로 고르는 표	notification preferences, channel matrix, email preferences, 알림 채널 설정, 알림 수신 설정	follow-subscribe-to-notifications
+privacy-settings	component	Privacy Settings	공개 범위 설정	Settings that say who sees what at each level and let you get your data.	공개 범위마다 누가 보는지 적고 내 데이터를 받게 하는 설정	privacy controls, visibility settings, data download, 개인정보 설정, 프로필 공개 설정	save-draft-publish
+settings-list	component	Settings List	설정 목록	Settings that combine instant switches and rows that lead to another screen.	바로 바뀌는 스위치와 다음 화면으로 가는 줄을 묶은 설정	settings page, preferences, grouped list, 설정 화면, 환경설정	
+theme-switcher	component	Theme Switcher	화면 모드 선택	Three choices that say what the system setting is right now.	시스템 설정이 지금 무엇인지 알려 주는 세 가지 선택	dark mode toggle, appearance, color scheme, theme selector, 다크 모드 설정, 테마 선택	

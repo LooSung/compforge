@@ -1,0 +1,15 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+coach-mark	component	Coach Mark	코치마크	A one-time hint pointing at a button.	버튼을 가리키는 한 번짜리 안내	spotlight, feature tip, tooltip tour, 스포트라이트, 기능 안내 말풍선	onboarding-coach-mark
+limited-access	component	Limited Access	일부만 허용	Using only the allowed scope and changing it when needed.	허용받은 범위만 쓰고 필요할 때 범위 바꾸기	limited photo access, partial permission, selected photos only, 선택한 사진만, 제한된 접근	
+onboarding-carousel	component	Onboarding Carousel	온보딩 슬라이드	A service introduction to swipe through.	넘기며 보는 서비스 소개	intro slides, walkthrough, tutorial slides, onboarding, 온보딩, 튜토리얼 슬라이드	onboarding-coach-mark
+permission-priming	component	Permission Priming	권한 요청 안내	Explaining why a permission is needed before the system asks.	시스템 요청 전에 권한이 필요한 이유 알리기	pre-permission, soft ask, permission explainer, 권한 사전 안내, 프리퍼미션	
+permission-recovery	component	Permission Recovery	권한 거절 후 복구	A way to turn it back on after a refusal, and an alternative.	거절 뒤 다시 켜는 길과 대체 행동	open settings, permission denied recovery, ask again, 권한 다시 요청, 설정으로 안내	
+product-tour	component	Product Tour	프로덕트 투어	Pointing out parts of the screen in several steps.	여러 단계로 화면을 짚어 주기	guided tour, walkthrough, feature tour, 가이드 투어, 기능 둘러보기	
+profile-setup	component	Profile Setup	프로필 설정	Choosing a nickname and photo for the first time.	닉네임과 사진을 처음 정하기	onboarding profile, avatar setup, nickname setup, 프로필 만들기, 닉네임 설정	
+setup-checklist	component	Setup Checklist	설정 체크리스트	A first to-do list with progress.	처음 할 일 목록과 진행률	getting started, onboarding checklist, to-do list, 시작 체크리스트, 할 일 목록	
+social-sign-in	component	Social Sign-in	간편 로그인	Signing up and signing in with an outside account.	외부 계정으로 바로 가입하고 로그인	SSO, continue with, social login, sign in with, 소셜 로그인, 외부 계정 로그인	
+splash-screen	component	Splash Screen	스플래시 화면	The screen shown while an app gets ready.	앱 시작 직후 준비하는 동안 보이는 화면	launch screen, splash, loading screen, 시작 화면, 로딩 화면	
+system-permission-dialog	component	System Permission Dialog	시스템 권한 요청	The step where the device takes the permission decision.	기기에서 권한 결정을 받는 단계	permission prompt, runtime permission, OS permission dialog, 권한 팝업, OS 권한 창	
+terms-agreement	component	Terms Agreement	약관 동의	A consent screen that separates required and optional terms.	필수와 선택 약관을 구분하는 동의 화면	agree to all, consent checkboxes, terms of service, 전체 동의, 약관 체크	
+welcome-screen	component	Welcome Screen / Modal	환영 화면	A first-visit greeting and a start button.	첫 방문 인사와 시작 버튼	welcome modal, first-run, first visit greeting, 웰컴 모달, 첫 방문 인사	
+whats-new	component	What's New	새 기능 소개	What changed after an update.	업데이트 후 바뀐 점 안내	release notes, changelog modal, update notes, 업데이트 안내, 새로워진 점	

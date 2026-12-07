@@ -1,0 +1,8 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+dormant-account	component	Dormant Account Notice	휴면 계정 안내	A notice saying which account went dormant, when, and what was kept.	어느 계정이 언제 휴면됐고 무엇이 남았는지 알리는 안내	inactive account, reactivate account, dormant account, 휴면 해제, 장기 미사용 계정	
+pause-subscription	component	Pause Subscription	구독 일시정지	Pauses for one to three months instead of cancelling, with the restart date shown up front.	해지 대신 1~3개월 멈추고 다시 시작할 날짜를 미리 보여 줌	pause membership, skip a month, hold subscription, suspend billing, take a break, 구독 멈추기, 구독 일시 중지, 결제 멈춤, 구독 보류	
+resume-prompt	component	Resume Prompt	이어서 하기 안내	Showing where you stopped and your progress, and continuing at once.	멈춘 곳과 진행률을 보여 주고 바로 이어 가게 하기	continue watching, pick up where you left off, welcome back, 이어 보기, 다시 오셨네요	
+session-timeout	component	Session Timeout Warning	자동 로그아웃 안내	A warning that shows the time left and extends it in one step.	남은 시간을 알리고 한 번에 연장하게 하는 경고	session expiry, idle timeout, keep me signed in, 세션 만료, 로그인 연장	
+subscription-cancellation	component	Subscription Cancellation	구독 해지	Cancellation that states the end date first and finishes on one screen.	끝나는 날짜를 먼저 알리고 한 화면에서 끝내는 해지	cancel subscription, cancellation flow, cancel membership, 정기 결제 해지, 멤버십 해지	
+update-prompt	component	Update Prompt	업데이트 안내	Telling updates that can wait apart from ones that can't.	미룰 수 있는 업데이트와 꼭 해야 하는 업데이트를 나눠 알리기	force update, app update prompt, new version, 강제 업데이트, 선택 업데이트	
+welcome-back	component	Welcome Back	복귀 환영	Shows someone back after a while what changed and what they were in the middle of.	오랜만에 온 사람에게 그사이 바뀐 점과 하던 일을 보여 줌	returning user, since you've been away, what you missed, welcome back card, catch up, 다시 오신 것을 환영, 복귀 사용자, 그동안 바뀐 점, 돌아온 사용자	

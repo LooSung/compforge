@@ -1,0 +1,9 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+bandwagon-effect	concept	Bandwagon Effect	편승 효과	Choosing an option simply because many other people chose it.	많은 사람이 선택했다는 이유만으로 같은 선택을 따르려는 편향	Musinsa, herd mentality, popularity bias, follow the crowd, 대세 추종, 인기 편향, 군중 심리, 무신사	
+default-effect	concept	Default Effect	기본값 효과	The tendency to keep the preset option.	미리 정해 둔 옵션을 그대로 선택하는 경향	Apple, iOS, default bias, defaults, preset option, 디폴트 효과, 기본 설정 효과, 애플, default effect	
+framing-effect	concept	Framing Effect	프레이밍 효과	The same information is judged differently depending on how it's put.	같은 정보도 표현 방식에 따라 판단이 달라진다	Notion, framing, positive vs negative framing, 프레이밍, 틀 효과, 노션, framing effect	
+halo-effect	concept	Halo Effect	후광 효과	One standout positive trait colors judgment of the whole product.	한 가지 두드러진 장점이 전체 품질까지 높게 평가하게 만드는 편향	App Store, Editors' Choice, halo bias, first impression bias, award halo, 첫인상 편향, 대표 인상 편향, 후광 편향, 애플 앱스토어, 에디터 추천	
+loss-aversion	concept	Loss Aversion	손실 회피	Losses weigh more than gains of the same size.	같은 크기의 이득보다 손실을 더 크게 받아들인다	Amazon Prime, prospect theory, loss avoidance, 손실 혐오, 손실 기피, 아마존 프라임, loss aversion	
+scarcity	concept	Scarcity	희소성	Limits on quantity or time affect choices.	수량이나 시간 제약이 선택에 영향을 준다	Booking.com, scarcity principle, limited availability, 희소성 원리, 한정 효과, 부킹닷컴	
+social-proof	concept	Social Proof	사회적 증거	Using what others do or think as a basis for judgment.	다른 사람의 행동이나 평가를 판단 근거로 참고	Airbnb, social proof, reviews, ratings, 사회적 증명, 에어비앤비	
+status-quo-bias	concept	Status Quo Bias	현상 유지 편향	People prefer keeping their current state even when a better option exists.	더 나은 대안이 있어도 익숙한 현재 상태를 그대로 유지하려는 경향	GitHub, inertia bias, resistance to change, keeping current state, 현재 상태 유지, 변화 저항, 전환 부담, 깃허브	

@@ -1,0 +1,12 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+brutalism	concept	Brutalism	브루털리즘	A rough, raw layout.	거칠고 날것인 레이아웃	brutalist web design, raw design, 브루탈리즘, 날것 디자인	
+claymorphism	concept	Claymorphism	클레이모피즘	Rounded volumes like clay.	점토처럼 둥근 입체	clay UI, clay design, 클레이 디자인, 점토 질감	
+flat-design	concept	Flat Design	플랫	Planes and color, without shadows.	그림자 없이 면과 색으로	flat UI, flat style, 플랫 디자인, 평면 디자인	
+glassmorphism	concept	Glassmorphism	글래스모피즘	A blurred glass texture.	흐린 유리 질감	frosted glass, glass effect, glass UI, 글래스 효과, 유리 질감	
+liquid-glass	concept	Liquid Glass	리퀴드 글래스	A glass surface that light and color shine and bend through.	빛과 색이 비치고 굴절되는 유리 표면	liquid glass UI, refractive glass, 리퀴드 글라스, 굴절 유리	
+material-design	concept	Material Design	머티리얼	Layers of paper and shadows.	종이 층과 그림자	elevation, paper layers, Material, 머티리얼 디자인, 종이 층	
+minimalism	concept	Minimalism	미니멀리즘	A screen with only what's needed.	필요한 것만 남긴 화면	minimal UI, minimal design, white space, 미니멀 디자인, 여백 디자인	
+neo-brutalism	concept	Neo-brutalism	네오 브루털리즘	Thick outlines, strong contrast, and hard shadows.	두꺼운 외곽선과 강한 대비, 단단한 그림자	neubrutalism, new brutalism, 네오브루탈리즘, 뉴 브루털리즘	
+neumorphism	concept	Neumorphism	뉴모피즘	Soft surfaces that bulge out or sink in.	튀어나오고 들어간 부드러운 면	soft UI, neo-skeuomorphism, 뉴 스큐어모피즘, 소프트 UI	
+skeuomorphism	concept	Skeuomorphism	스큐어모피즘	Textures that imitate real objects.	실제 물건을 흉내 낸 질감	skeuomorphic, realistic design, 실물 흉내, 사실적 디자인	
+three-d-icon	concept	3D Icon	3D 아이콘	Icons that show material through volume and light.	부피와 빛으로 재질을 표현한 아이콘	3D icons, 3D illustration icons, 입체 아이콘, 3D 일러스트 아이콘	

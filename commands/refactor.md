@@ -226,12 +226,13 @@ A draft or unapproved plan is evidence, not a decision.
 
 ## Completion report
 
-Small path (Craft's **Size gate**) — three lines:
+Small path (Craft's **Size gate**) — three lines, four if user-facing:
 
 ```markdown
 Changed: <file — what changed>
 Verified: <command and result | not run — why>
 Scope drift: none | <change — why>
+UI Pattern: <name> — verified: <conditions checked> | not run: <which — why>
 ```
 
 Standard path:
@@ -244,6 +245,7 @@ Standard path:
 - Tests:
 - Project rules:
 - Scope drift: none | <file/change — why>
+- UI Pattern (user-facing changes only): <name> — verified: <conditions checked> | not run: <which — why>
 
 ## Remaining Risks
 -

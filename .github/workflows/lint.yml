@@ -36,6 +36,8 @@ jobs:
           python3 scripts/ci/check-maintained-file-sizes.py
       - name: Self-test documentation links
         run: python3 scripts/ci/test-doc-links.py
+      - name: Check vendored UI Pattern Atlas
+        run: python3 scripts/ci/check-ui-pattern-atlas.py
       - name: Self-test hard timeout runner
         run: python3 scripts/ci/test-run-with-timeout.py
       - name: Static harness packaging

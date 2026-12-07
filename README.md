@@ -92,6 +92,12 @@ Not sure which one? Use `craft`. It picks the smallest path.
 3. **Checked.** Craft verifies the result against the
    [Hard Rules](skills/principles/hard-rules.md) (MUST / SHOULD / NEVER) before
    it reports done.
+4. **Patterns from behavior.** When a change alters what people see or do,
+   Compforge looks up the bundled [UI Pattern Atlas](skills/ux/atlas/README.md)
+   catalog, records which pattern fits the user's behavior and why (for example,
+   a switch when a setting applies at once, a checkbox when it applies on Save),
+   and verifies that guide's behavior and accessibility conditions. It works
+   offline; you do not need to ask for it.
 
 Stacks form a ladder, not a menu: `react-vite-feature` by default,
 `react-next-app` when you need SSR, and `react-vite-fsd` only past about five
@@ -152,4 +158,6 @@ Project switches, one line each in your project's `AGENTS.md`:
 
 ## License
 
-MIT
+MIT. The bundled UI Pattern Atlas catalog in `skills/ux/atlas/` is
+© 2026 ydj515, MIT; its [LICENSE](skills/ux/atlas/LICENSE) and pinned
+source commit are kept beside it.

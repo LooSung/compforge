@@ -1,0 +1,13 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+before-after-slider	component	Before/After Slider	전후 비교	Dragging the middle to compare two images.	가운데를 끌어 두 이미지 비교	comparison slider, image compare, before and after, 비교 슬라이더, 보정 전후	
+card	component	Card	카드	One tile with an image, a title, and a summary.	이미지, 제목, 요약을 묶은 한 칸	content card, article card, tile, 콘텐츠 카드, 아티클 카드, card	
+carousel	component	Carousel	캐러셀	A set of cards that slide sideways.	옆으로 넘기는 카드 묶음	slider, slideshow, banner carousel, rotating banner, 슬라이더, 배너 롤링	carousel-horizontal-scroll
+halftone	component	Halftone	하프톤	A photo drawn with dots of different sizes.	사진을 크기가 다른 점으로 표현	halftone effect, dot pattern, print dots, 망점, 인쇄 점무늬, 점묘 사진	
+image-accordion	component	Image Accordion	이미지 아코디언	A row of photos where the one you point at widens.	가리킨 사진만 넓게 펼쳐지는 가로 묶음	expanding gallery, accordion gallery, expanding cards, 확장 갤러리, 펼쳐지는 이미지	
+image-gallery	component	Image Gallery	이미지 갤러리	A grid of thumbnails.	썸네일 격자	product gallery, thumbnail grid, photo gallery, 상품 사진, 썸네일 갤러리	
+image-hotspots	component	Image Hotspots	이미지 핫스팟	Pressing a marker on an image to open a note about that part.	이미지 위 표시를 눌러 그 부분의 설명 열기	hotspots, image markers, annotated image, interactive product photo, 핫스팟, 이미지 마커, 사진 위 설명, 제품 부위 설명, interactive image	
+image-magnifier	component	Image Magnifier	이미지 매그니파이어	A round lens that enlarges the spot under the pointer.	포인터 아래 부분만 둥글게 확대	image zoom, loupe, magnifying glass, product zoom, 이미지 확대경, 돋보기, 상품 확대	
+ken-burns	component	Ken Burns Effect	켄 번스 효과	A still photo that slowly zooms and drifts.	정지 사진이 천천히 확대되고 이동	slow zoom, photo pan, pan and zoom, 느린 확대, 사진 줌, 패닝, ken burns	
+lightbox	component	Lightbox	라이트박스	Showing an image large and paging through.	이미지를 크게 띄워 넘겨 보기	image viewer, photo modal, full-size image, 사진 크게 보기, 이미지 뷰어	lightbox-modal-dialog
+masonry-grid	component	Masonry Grid	메이슨리	Cards of different heights stacked like bricks.	높이가 다른 카드를 벽돌처럼	masonry, waterfall layout, Pinterest grid, 벽돌 레이아웃, 핀터레스트 그리드	
+stories	component	Stories	스토리	Full-screen content you tap through.	눌러 넘기는 전체 화면 콘텐츠	story viewer, tap through, full-screen stories, Instagram stories, 인스타 스토리, 풀스크린 콘텐츠	

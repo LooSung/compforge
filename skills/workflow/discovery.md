@@ -17,6 +17,7 @@ Always do this before Design. Skipping it heads straight to the wrong component 
 - [ ] Screen inventory (routes/pages and their purpose, one line each)
 - [ ] Identify server data sources (APIs, real-time, auth)
 - [ ] Non-functional requirements (performance budget, accessibility, responsive targets), one line each
+- [ ] For each interaction the flows imply, run the look-up in `skills/ux/ui-patterns.md` and turn the deciding question of the closest comparison into a flow fact or an Open Question, in user words; Design names the pattern
 - [ ] Explicitly write down unknowns (Open Questions)
 
 ## Output
@@ -49,6 +50,7 @@ Save to `docs/discovery.md` in this format:
 ## Open Questions
 - Guest checkout allowed?
 - Optimistic cart updates or server-confirmed?
+- Does turning on order updates apply at once, or only after "Save"? (atlas: switch-checkbox)
 ```
 
 ## Prohibited

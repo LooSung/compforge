@@ -1,0 +1,9 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+accordion	component	Accordion	아코디언	A vertical list whose titles open and close their content.	제목을 눌러 내용을 펼치고 접는 세로 목록	collapse, expander, FAQ, disclosure, collapsible list, click a question to reveal the answer, 접이식 목록, 펼치기, 질문을 누르면 답변 펼치기, 제목을 눌러 내용을 접었다 펴기	accordion-read-more, tabs-accordion
+collapsible-panel	component	Collapsible Panel	접히는 패널	A side area that folds to the side.	옆으로 접히는 보조 영역	collapsible sidebar, side panel, inspector, collapsible pane, 사이드 패널 접기, 인스펙터	
+disclosure	component	Disclosure	디스클로저	Opening and closing a single block.	한 덩어리만 펼치고 접기	show hide, details summary, toggle section, expand collapse, advanced options, show on demand, 펼치기 접기, 토글 섹션, 고급 옵션 펼치기, 고급 설정 접기, 필요할 때만 펼치기, 상세 보기	
+overflow-tabs	component	Overflow Tabs	넘치는 탭 접기	Moving trailing tabs into a More button when space runs out.	자리가 모자라면 뒤쪽 탭을 더 보기로 옮기기	priority plus navigation, priority+ tabs, responsive tabs, more tab, collapse tabs into a menu, 탭 더 보기, 우선순위 탭, priority plus, priority+ navigation, overflow tabs	
+read-more	component	Read More	더 보기 접기	Shortened text that expands.	긴 글을 줄였다가 펼치기	show more text, truncate text, expand text, see more, 더보기 텍스트, 말줄임 펼치기	accordion-read-more
+scrollable-tabs	component	Scrollable Tabs	스크롤 탭	Scrolling tabs sideways when they overflow.	탭이 넘칠 때 가로로 넘기기	overflow tabs, category tabs, horizontal tabs, scrolling tabs, 가로 스크롤 탭, 넘치는 탭	
+tabs	component	Tabs	탭	A menu that switches between related content on the same screen.	같은 화면 안에서 관련 콘텐츠를 나눠 전환하는 메뉴	tab menu, tab bar, tablist, 탭 메뉴, 탭바	tabs-accordion, tabs-segmented-control
+tree-view	component	Tree View	트리 뷰	A nested list, like folders.	폴더처럼 중첩된 목록	tree, file tree, folder tree, nested list, file explorer, 폴더 트리, 파일 탐색기, 중첩 목록	

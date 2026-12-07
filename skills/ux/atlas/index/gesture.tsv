@@ -1,0 +1,14 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+double-tap	component	Double Tap	두 번 눌러 좋아요	Double-tapping a photo to like it.	사진을 두 번 눌러 좋아요	double tap to like, heart, tap twice, 더블 탭, 두 번 탭, 하트	
+drag-and-drop	component	Drag and Drop	드래그 앤 드롭	Dragging an item and dropping it somewhere else.	항목을 끌어 다른 곳에 놓기	DnD, drag, kanban, move cards, 끌어서 놓기, 칸반, 드래그	
+edge-swipe	component	Edge Swipe	가장자리 스와이프	Swiping from the edge to open a menu.	가장자리에서 밀어 메뉴 열기	edge gesture, drawer swipe, swipe back, 가장자리에서 밀기, 뒤로 스와이프	
+long-press	component	Long Press	길게 누르기	Pressing and holding to open a hidden menu.	꾹 눌러 숨은 메뉴 열기	press and hold, context menu, tap and hold, 꾹 누르기, 롱 프레스	
+momentum-scrolling	component	Momentum Scrolling	관성 스크롤	Scrolling that keeps going after release and slows to a stop.	손을 떼도 이어지다 멈추는 스크롤	inertia scrolling, fling, kinetic scrolling, 관성, 플링	
+pinch-to-zoom	component	Pinch to Zoom	핀치 줌	Zooming with two fingers.	두 손가락으로 확대하기	zoom, pinch, two-finger zoom, 두 손가락 확대, 확대 축소	
+pull-to-refresh	component	Pull to Refresh	당겨서 새로고침	Pulling the top of a list down to fetch the latest items.	목록 상단을 아래로 당겨 최신 항목을 요청	refresh, pull down, swipe to refresh, pull the list down to refresh, Pull-to-refresh, 새로 고침, 당기기, 목록을 아래로 당겨 새로고침, 화면을 끌어내려 다시 불러오기	
+scroll-bounce	component	Scroll Bounce	스크롤 바운스백	Scrolling that stretches at the end and springs back.	끝에서 늘어났다 돌아오는 스크롤	overscroll, rubber band, bounce scroll, 오버스크롤, 고무줄 스크롤	
+slide-to-unlock	component	Slide to Unlock	밀어서 잠금 해제	Confirming by sliding all the way to the end.	끝까지 밀어야 실행되는 확인	swipe to confirm, slide to pay, slide to confirm, 밀어서 해제, 슬라이드 확인	
+swipe-navigation	component	Swipe Navigation	스와이프 이동	Swiping sideways to the next screen.	옆으로 밀어 다음 화면으로	swipe pages, paging, swipe between screens, 옆으로 넘기기, 페이지 넘기기	
+swipe-to-delete	component	Swipe to Delete	스와이프 삭제	Swiping a row sideways to delete it.	행을 옆으로 밀어 지우기	swipe action, swipe to remove, swipe left, 밀어서 삭제, 옆으로 밀기	
+swipe-to-dismiss	component	Swipe to Dismiss	끌어서 닫기	Dragging a sheet down to close it.	시트를 아래로 끌어 닫기	drag to dismiss, pull down to close, swipe down, 아래로 밀어 닫기, 시트 닫기	
+tap	component	Tap	탭 제스처	Pressing once to open or choose.	한 번 눌러 열거나 고르기	touch, tap target, hit area, press, 터치, 누르기, 터치 영역	

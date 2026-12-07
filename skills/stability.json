@@ -33,6 +33,7 @@
     "skills/playbooks/extract-to-shared-core.md",
     "skills/workflow/jira-children.md",
     "skills/workflow/long-run.md",
-    "skills/workflow/review.md"
+    "skills/workflow/review.md",
+    "skills/ux/ui-patterns.md"
   ]
 }

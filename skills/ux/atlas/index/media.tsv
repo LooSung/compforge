@@ -1,0 +1,8 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+audio-player	component	Audio Player	오디오 플레이어	Resume and skip through spoken audio such as podcasts.	팟캐스트처럼 말로 된 소리를 이어 듣고 건너뛰는 플레이어	podcast player, audio controls, audio playback, skip back 15, voice player, 팟캐스트 플레이어, 음성 플레이어, 오디오 재생, 15초 뒤로	
+autoplay-next	component	Autoplay Next	다음 동영상 자동 재생	Play the next video after a few seconds, with a way to cancel.	영상이 끝나면 몇 초 뒤 다음 영상을 재생하고 취소할 수 있게	up next, autoplay, next video, continuous play, play next, 다음 영상, 자동 재생, 업넥스트, 이어 보기	
+caption-settings	component	Caption Settings	자막 설정	Turn captions on and pick their language and text size.	자막을 켜고 언어와 글자 크기를 고르는 설정	subtitles, closed captions, CC, caption size, subtitle settings, 자막, 자막 켜기, 자막 크기	
+mini-player	component	Mini Player	미니 플레이어	Keep playing in a small corner player once the full one scrolls away.	플레이어가 화면 밖으로 나가면 구석에 작게 붙어 재생을 이어 감	floating player, sticky player, picture in picture, docked player, PiP, 작은 플레이어, 떠 있는 플레이어, PIP, 도킹 플레이어	
+playback-speed	component	Playback Speed	재생 속도	A menu to pick a playback speed from 0.5× to 2×.	0.5배부터 2배까지 재생 속도를 고르는 메뉴	playback rate, speed control, playback speed menu, 1.5x speed, speed selector, 배속, 재생 속도 선택, 속도 조절, 1.5배속	
+seek-preview	component	Seek Preview	탐색 미리보기	Preview the scene and chapter before jumping on the timeline.	재생 위치 막대 위에서 건너뛸 장면과 챕터를 미리 보여 줌	scrubbing preview, timeline preview, thumbnail preview, chapter preview, hover preview, 재생 위치 미리보기, 썸네일 미리보기, 챕터 미리보기, 스크러빙	
+video-controls	component	Video Controls	동영상 컨트롤	The bar under a video for play, position, sound and full screen.	재생, 위치, 소리, 전체 화면을 다루는 동영상 아래 막대	video player, player controls, playback bar, media controls, video toolbar, 비디오 컨트롤, 플레이어 컨트롤, 재생 바, 동영상 플레이어	

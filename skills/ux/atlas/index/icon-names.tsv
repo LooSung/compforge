@@ -1,0 +1,14 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+bento	concept	Bento	벤토	A grid of nine squares for a list of apps.	사각형 아홉 개 격자, 앱 목록	bento menu, app grid, grid icon, 앱 목록 아이콘, 격자 아이콘	
+caret	concept	Caret ▾	캐럿	A small triangle for a dropdown.	작은 삼각형, 드롭다운	caret down, dropdown arrow, small triangle, 작은 삼각형, 드롭다운 화살표	
+chevron	concept	Chevron ›	쉐브론	An angle bracket for next or expand.	꺾쇠, 다음·펼침	chevron right, disclosure indicator, angle bracket, 꺾쇠, 화살촉	
+doner	concept	Döner	되너	Horizontal lines of different lengths for filter and sort.	길이가 다른 가로줄, 필터·정렬	doner menu, filter lines, filter icon, sort icon, 필터 아이콘, 정렬 아이콘	
+grip	concept	Grip ⠿	그립	Six dots for dragging to move.	점 여섯 개, 끌어서 옮기기	drag handle, gripper, handle icon, 드래그 핸들, 손잡이 아이콘	
+hamburger	concept	Hamburger ☰	햄버거	Three horizontal lines that open a menu.	가로줄 세 개, 메뉴 열기	hamburger menu, menu icon, three lines, 햄버거 메뉴, 삼선 아이콘	hamburger-kebab
+kebab	concept	Kebab ⋮	케밥	Three vertical dots for more actions on an item.	세로 점 세 개, 항목별 더보기	kebab menu, vertical ellipsis, more icon, 세로 점 세 개, 더보기 아이콘	hamburger-kebab, kebab-meatballs
+meatballs	concept	Meatballs ⋯	미트볼	Three horizontal dots for more.	가로 점 세 개, 더보기	meatballs menu, horizontal ellipsis, more icon, 가로 점 세 개, 말줄임 아이콘	kebab-meatballs
+sliders	concept	Sliders	슬라이더	Settings and filters drawn as adjustment knobs.	조절 손잡이를 그린 설정·필터	filter sliders, adjust icon, settings sliders, 필터 아이콘, 조절 아이콘	
+sparkles	concept	Sparkles ✦	반짝이	Marking an AI feature.	AI 기능 표시	sparkle icon, magic icon, AI icon, AI 아이콘, 별 반짝임	
+stairs	concept	Stairs	계단	Staggered horizontal lines that look like stairs.	엇갈린 가로줄이 계단처럼 보이는 아이콘	staggered lines, outline icon, contents icon, 엇갈린 줄 아이콘, 목차 아이콘	
+veggie-burger	concept	Veggie Burger	베지 버거	A menu made of two horizontal lines.	가로줄 두 개로 된 메뉴	two-line menu, veggie burger menu, 두 줄 메뉴, 이선 아이콘	
+waffle	concept	Waffle	와플	A grid of nine round dots for a list of apps.	둥근 점 아홉 개 격자, 앱 목록	waffle menu, app launcher, dot grid icon, 점 격자 아이콘, 앱 런처	

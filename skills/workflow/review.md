@@ -46,6 +46,8 @@ point to the backend pack's review; do not judge them.
    `skills/principles/hard-rules.md` and the relevant sections of
    `{pack}/docs/reference/reviewer-checklist.md`.
 4. Only the `skills/antipatterns/` files the diff touches.
+5. When the diff changes what a person sees or does, the bundled Atlas guide of
+   each pattern it implements (`skills/ux/ui-patterns.md` **Review**).
 
 ## Checks
 

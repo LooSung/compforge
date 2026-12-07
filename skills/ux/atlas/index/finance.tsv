@@ -1,0 +1,7 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+phone-verification	component	Phone Verification	휴대폰 본인인증	Confirm a code sent to your phone number before the timer runs out.	통신사와 번호로 받은 인증번호를 제한 시간 안에 확인	identity verification, mobile verification, carrier verification, phone check, SMS verification, 본인인증, 휴대폰 인증, 통신사 인증, 실명 인증	
+pin-pad	component	PIN Pad	간편 비밀번호	Confirm who you are quickly with a few digits.	숫자 몇 자리로 빠르게 본인을 확인	PIN entry, passcode, PIN keypad, quick password, six-digit PIN, PIN 패드, 간편 인증, 비밀번호 키패드, 6자리 비밀번호	
+recipient-account	component	Recipient Account	받는 계좌 선택	Take an account number and bank, and confirm by the holder's name.	계좌번호와 은행을 받고 받는 분 이름으로 확인	payee, account lookup, recipient, account holder check, recent accounts, 계좌 입력, 받는 분 확인, 예금주 확인, 최근 보낸 계좌	
+secure-keypad	component	Secure Keypad	보안 키패드	Shuffle the digits so the spots tapped give the password away.	숫자 배열을 섞어 누른 위치로 비밀번호를 알 수 없게	randomized keypad, scrambled keypad, shuffled keypad, virtual keypad, random keypad, 무작위 키패드, 랜덤 키패드, 재배열 키패드, 가상 키패드	
+transaction-history	component	Transaction History	거래 내역	Money in and out, grouped by date.	날짜별로 묶은 입금과 출금 기록	statement, account activity, transactions, payment history, bank history, 입출금 내역, 계좌 내역, 사용 내역, 통장 내역	
+transfer-amount	component	Transfer Amount	송금 금액 입력	Read a large amount back in words and add to it with buttons.	큰 금액을 말로 읽어 주고 버튼으로 빠르게 더하는 입력	amount input, money input, quick amount, amount in words, send amount, 금액 입력, 송금 금액, 금액 빠른 추가, 한글 금액	

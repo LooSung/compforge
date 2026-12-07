@@ -1,0 +1,8 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+autosave-indicator	component	Autosave Indicator	자동 저장 표시	Saying the save status in one line instead of a save button.	저장 버튼 대신 저장 상태를 한 줄로 알려 주기	autosave status, saving indicator, saved status, 저장 상태 표시, 저장됨 표시	save-draft-publish
+bulk-actions	component	Bulk Actions	일괄 작업	Acting on several items at once while showing how many are selected.	고른 개수를 보여 주며 여러 항목을 한 번에 처리	batch actions, multi-select toolbar, select multiple, 여러 개 선택, 선택 항목 삭제	
+edit-conflict	component	Edit Conflict Resolution	동시 편집 충돌 해결	Merging when someone else saved first, asking only about fields both changed.	다른 사람이 먼저 저장했을 때 겹친 칸만 골라 합치기	save conflict, concurrent edit, three-way merge form, 편집 충돌, 저장 충돌, 동시 수정, 버전 충돌, edit conflict, merge conflict, concurrent editing	
+trash	component	Trash	휴지통	A place where deleted items can be restored for a set time.	지운 항목을 정해진 기간 동안 되살릴 수 있는 곳	recycle bin, recently deleted, soft delete, 휴지통 복원, 최근 삭제한 항목	archive-delete
+type-to-confirm	component	Type to Confirm	입력해서 확인	A delete button that turns on only after typing the name.	지울 대상의 이름을 입력해야 켜지는 삭제 버튼	type to delete, confirm by typing, delete confirmation, 이름 입력 확인, 삭제 확인 입력	
+unsaved-changes	component	Unsaved Changes Warning	저장하지 않은 변경 경고	Asking before leaving only when something changed.	바꾼 내용이 있을 때만 나가기 전에 묻기	unsaved changes dialog, leave page warning, discard changes, warn before leaving with unsaved edits, 나가기 경고, 변경 사항 저장 확인, 저장 안 하고 나가면 경고, 작성 중에 페이지를 나갈 때 물어보기	
+version-history	component	Version History	버전 기록	Previewing an old version and restoring it as a new one.	예전 버전을 미리 보고 새 버전으로 되돌리기	revision history, restore version, change history, 이전 버전, 변경 기록	

@@ -1,0 +1,13 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+animated-highlight	component	Animated Highlight	강조 애니메이션	A highlighter stroke across the key phrase.	핵심 구절에 형광펜이 칠해짐	marker highlight, text highlight, highlighter effect, 형광펜 효과, 밑줄 강조	
+blur-in	component	Blur In	블러 인	Blurry text coming into focus.	흐린 글자가 선명해짐	focus in, blur reveal, blur effect, 흐림 효과, 초점 맞추기	
+count-up	component	Count Up	숫자 카운트업	A number that counts up and settles.	숫자가 올라가며 멈추기	animated counter, number ticker, counter animation, 숫자 애니메이션, 카운터	
+fade-up	component	Fade Up	페이드 업	Text that rises as it comes into focus.	글자가 위로 움직이며 선명해짐	fade in up, slide up fade, rise in, 위로 페이드, 올라오며 나타나기	
+marquee	component	Marquee	흐르는 글자	A strip that scrolls sideways without end.	옆으로 끝없이 흘러가는 띠	ticker, scrolling text, news ticker, 마키, 티커, 흐르는 띠	
+mask-reveal	component	Mask Reveal	마스크 리빌	Text rising out from behind a mask.	가림 아래에서 글자가 올라옴	text mask, clip reveal, line reveal, 가림 효과, 라인 리빌	
+rotating-words	component	Rotating Words	단어 바꾸기	Words taking turns in one spot.	한 자리의 단어가 차례로 바뀌기	word rotator, text rotate, changing words, 단어 회전, 바뀌는 문구	
+shiny-text	component	Shiny Text	샤이니 텍스트	A band of light passing over the letters.	글자 위로 빛이 스치고 지나감	shimmer text, text shimmer, shining text, light sweep, 반짝이는 글자, 빛 스침	
+split-flap	component	Split Flap	스플릿 플랩	Text that flips cell by cell like a departure board.	칸마다 글자가 넘어가며 바뀌는 안내판	split-flap display, departure board, flip board, flap display, 플랩 보드, 공항 안내판, 출발 안내판	
+staggered-text-reveal	component	Staggered Text Reveal	글자·줄 순차 등장	Lines or words appearing at intervals.	줄이나 단어가 간격을 두고 나타나기	split text, line reveal, word reveal, 줄 단위 등장, 단어 단위 등장	
+text-scramble	component	Text Scramble	글자 섞기	Letters that scramble and then settle.	섞였다가 맞춰지는 글자	decode effect, glitch text, scramble, 스크램블, 해독 효과	
+typewriter	component	Typewriter	타이핑 효과	A sentence typed out one letter at a time.	한 글자씩 써지는 문장	typing effect, typewriter text, typing animation, 타자 효과, 타이핑 애니메이션	

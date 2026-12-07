@@ -1,0 +1,15 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+cascader	component	Cascader	단계별 지역 선택	Picking a parent opens its children, such as region then district.	시·도 → 구·군처럼 상위를 골라야 하위가 열림	cascading select, nested select, region picker, hierarchical select, drill-down select, 캐스케이더, 연쇄 선택, 다단계 선택, 지역 선택	
+checkbox	component	Checkbox	체크박스	Choosing items independently, including a partly selected state.	여러 항목을 독립적으로 선택하고 부분 선택도 표시	indeterminate, select all, check box, tick box, 중간 선택, Indeterminate	radio-group-checkbox, switch-checkbox
+combobox	component	Combobox	콤보박스	Autocomplete that narrows choices as you type.	입력하며 좁혀 고르는 자동완성	autocomplete, typeahead, searchable select, autosuggest, 자동완성, 검색 선택	autocomplete-search-suggestion, select-combobox
+filter-chip	component	Filter Chip	필터 칩	Filters you press to turn on and off.	눌러서 켜고 끄는 필터	chips, toggle chips, filter buttons, 토글 칩, 필터 버튼	chip-badge, chip-tag
+listbox	component	Listbox	리스트박스	Choosing from a list that stays open.	펼쳐진 목록에서 고르기	option list, select list, list selection, 선택 목록, 펼친 목록, listbox	
+multi-select	component	Multi-select	멀티 셀렉트	Picking several items and showing them as chips.	여러 개를 골라 칩으로 보여 주기	multiselect, multiple select, checkbox dropdown, 다중 선택, 체크 드롭다운	
+radio-card	component	Radio Card	선택 카드	Pick one of a few cards that each carry details.	설명이 붙은 카드 중 하나를 고르는 선택지	choice card, selectable card, tile radio, radio tile, option card, 카드형 라디오, 라디오 카드, 선택형 카드	
+radio-group	component	Radio Group	라디오 그룹	Choosing one of several.	여러 개 중 하나 고르기	radio buttons, single choice, option cards, 라디오 버튼, 단일 선택	radio-group-checkbox
+range-slider	component	Range Slider	범위 슬라이더	Choosing a minimum and a maximum together.	최솟값과 최댓값 함께 고르기	dual slider, min max slider, price range, 가격 범위, 듀얼 슬라이더	
+segmented-control	component	Segmented Control	세그먼트 컨트롤	Joined buttons for choosing one of two to five options.	2~5개의 선택지 중 하나를 고르는 붙어 있는 버튼 묶음	segmented button, button group, toggle group, view switcher, 세그먼트 버튼, 버튼 그룹, 보기 전환	tabs-segmented-control
+select	component	Select	셀렉트	A dropdown for choosing one item from a list.	목록에서 하나 고르는 드롭다운	dropdown, select box, picker, native select, 드롭다운, 선택 상자	dropdown-picker, select-combobox, select-dropdown-menu
+slider	component	Slider	슬라이더	Dragging to choose a value.	끌어서 값 고르기	range, range input, slider control, 레인지, 범위 입력	number-stepper-slider
+switch	component	Switch	스위치	A setting that turns on or off as soon as it's pressed.	누르는 즉시 켜지고 꺼지는 설정 버튼	toggle, toggle switch, on off, 토글, 토글 스위치, 켜고 끄기	switch-checkbox, switch-toggle-button
+transfer-list	component	Transfer List	트랜스퍼 리스트	Pick items by moving them between two lists.	두 목록 사이로 항목을 옮겨 고르는 선택	dual listbox, list shuttle, transfer, dual list, shuttle list, 목록 이동 선택, 듀얼 리스트, 셔틀	

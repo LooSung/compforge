@@ -1,0 +1,15 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+bait-and-switch	concept	Bait and Switch	미끼와 바꿔치기	Offering something other than what was advertised.	광고한 것과 다른 것을 내미는 수법	bait advertising, bait and switch, switch tactic, lure pricing, misleading offer, 미끼 상품, 바꿔치기, 미끼 광고, 베이트 앤 스위치	
+confirmshaming	concept	Confirmshaming	컨펌셰이밍	Putting guilt on the decline button.	거절 버튼에 죄책감을 씌우기	manipulink, guilt-tripping, shame button, 컨펌 셰이밍, 죄책감 버튼	
+disguised-ads	concept	Disguised Ads	위장 광고	Ads that look like content.	콘텐츠처럼 보이는 광고	disguised advertising, fake ad, native ad, fake download button, 네이티브 광고 위장, 가짜 다운로드 버튼	
+fake-scarcity	concept	Fake Scarcity	가짜 희소성	Pressure to buy with stock and viewer counts that aren't real.	실제와 다른 재고·조회 수로 구매 압박	false scarcity, fake stock counter, fake low stock, 가짜 재고 표시, 거짓 품절 임박	
+fake-urgency	concept	Fake Urgency	가짜 긴급함	A fake deadline that resets after it ends.	끝난 뒤에도 초기화되는 가짜 마감	fake countdown, false urgency, fake timer, 가짜 타이머, 가짜 마감	
+forced-action	concept	Forced Action	강제 행동	Making people do something unrelated before they can do what they came for.	원하는 것을 하려면 상관없는 일을 먼저 하게 만들기	forced registration, app install wall, forced action, registration wall, permission wall, 강제 가입, 앱 설치 강요, 권한 강요, 포스드 액션	
+forced-continuity	concept	Forced Continuity	몰래 자동 결제	Turning a trial into a paid plan while hiding the terms.	전환 조건을 숨긴 채 체험을 유료 결제로 넘기기	silent auto-renewal, free trial trap, auto-renew trap, 자동 갱신 함정, 무료 체험 함정, forced continuity	
+hidden-costs	concept	Hidden Costs	숨은 비용	Charges that appear at the last step.	마지막 단계에서 붙는 요금	drip pricing, junk fees, hidden fees, 드립 프라이싱, 숨은 수수료	
+nagging	concept	Nagging	반복 요청	Requests that keep coming back after you close them.	닫아도 계속 뜨는 요청	nag screen, persistent prompts, repeated popups, 졸라대기, 반복 팝업	
+pre-checked-opt-in	concept	Pre-checked Opt-in	미리 체크된 동의	Turning on marketing consent by default.	마케팅 동의를 기본으로 켜 두기	pre-ticked box, opt-out by default, default consent, 사전 체크, 기본 동의	
+roach-motel	concept	Roach Motel	해지 미로	Easy to sign up, hard to cancel.	가입은 쉽고 해지는 어렵게	hard to cancel, cancellation maze, cancel obstacle, 해지 방해, 탈퇴 미로	
+sneak-into-basket	concept	Sneak into Basket	장바구니 몰래 담기	Adding products or options to the cart without consent.	동의 없이 상품이나 옵션을 장바구니에 추가	pre-added items, sneaked items, auto-added options, 몰래 담기, 자동 추가 옵션, sneak into basket	
+trick-question	concept	Trick Question	함정 질문	Wording that confuses people into a choice they didn't want.	뜻을 헷갈리게 써서 원치 않는 선택을 하게 하기	double negative, confusing opt-out, trick question, misleading checkbox, tricky wording, 헷갈리는 문구, 이중 부정, 꼬인 질문, 트릭 퀘스천	
+visual-interference	concept	Visual Interference	시각적 간섭	Hiding the way to decline, or key terms, in faint small print.	거절이나 중요한 조건을 흐리고 작게 숨기기	interface interference, hidden decline, faint opt-out, misdirection, small print, 흐린 거절 버튼, 작은 글씨, 시선 유도, 인터페이스 간섭	

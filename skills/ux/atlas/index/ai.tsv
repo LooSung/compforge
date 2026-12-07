@@ -1,0 +1,18 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+agent-steps	component	Agent Steps	에이전트 단계	Work in progress and finished steps, in order.	진행 중인 작업과 끝낸 단계를 순서대로	agent progress, task steps, progress steps, 작업 단계, 진행 단계	
+canvas-split-view	component	Canvas Split View	캔버스 분할 뷰	Editing an AI-generated document side by side with the chat.	AI 대화와 생성된 문서·코드를 나란히 두고 함께 편집하는 분할 화면	artifact view, AI canvas, side-by-side editor, document canvas, 아티팩트 뷰, AI 캔버스, 문서 분할 편집, 대화하면서 옆에서 문서 함께 편집	
+chat-interface	component	Chat Interface	채팅 화면	A conversation in speech bubbles.	주고받는 말풍선 대화	chatbot, conversation UI, AI chat, messaging, AI 채팅, 대화 화면	
+citation	component	Citation	출처 표시	Links to the sources behind an answer.	답변 근거 링크	sources, footnote, references, 출처, 인용 번호	
+context-pills	component	Context Pills	컨텍스트 관리	Inspecting and pruning the files and memories an AI references.	AI가 참고 중인 파일과 기억을 칩으로 보여 주고 필요 없는 항목을 제외하는 UI	context chips, AI memory pills, referenced files, prune context, 참조 컨텍스트, AI 메모리 칩, 컨텍스트 칩, AI가 참고하는 파일과 기억 빼기	
+edit-prompt	component	Edit Prompt	고쳐 묻기	Fixing a sent question and asking again from that point.	보낸 질문을 고쳐 그 지점부터 다시 묻기	edit message, rewrite prompt, edit question, 질문 수정, 메시지 편집	
+file-attachment	component	File Attachment	파일 첨부	Attaching material to send, checking it, or removing it.	보낼 자료를 첨부하고 확인하거나 빼기	attachments, upload chips, attach files, 첨부 파일, 파일 올리기	
+inline-ai	component	Inline AI	인라인 AI 호출	Invoking AI commands right inside an editor without leaving the text.	에디터 안에서 흐름을 끊지 않고 바로 AI 명령을 호출해 문장을 다듬는 패턴	slash command AI, inline assistant, editor AI menu, rewrite in place, 슬래시 AI, 에디터 AI 명령, 문장 다듬기 팝오버, 글 쓰다가 바로 AI 불러오기	
+model-picker	component	Model Picker	모델 선택	Choosing which model answers.	답할 모델 고르기	model switcher, model selector, AI model choice, 모델 바꾸기, AI 모델 선택	
+prompt-input	component	Prompt Input	프롬프트 입력	An input with attachments and send or stop.	첨부와 전송·중지가 있는 입력창	composer, chat input, message input, 질문 입력창, 메시지 입력	
+regenerate-response	component	Regenerate Response	답변 다시 생성	Generating a new answer and comparing it with the previous one.	새 답변을 만들고 이전 답변과 비교	regenerate, response versions, try again, 다시 만들기, 답변 버전	
+response-feedback	component	Response Feedback	답변 평가	Copy, like, dislike, and regenerate.	복사·좋아요·싫어요·다시 생성	answer actions, rate response, thumbs up down, 답변 도구, 좋아요 싫어요	
+streaming-text	component	Streaming Text	스트리밍 응답	An answer that arrives as if being written.	답이 써지듯 들어오기	streaming response, token streaming, live answer, 실시간 답변, 토큰 스트리밍, typewriter answer	
+suggested-prompts	component	Suggested Prompts	추천 질문	Examples you press to ask right away.	눌러서 바로 묻는 예시	prompt starters, conversation starters, example questions, 예시 질문, 시작 질문	
+thinking-indicator	component	Thinking Indicator	생각 중 표시	Showing that an answer is being prepared.	답을 만드는 중 표시	typing indicator, loading dots, thinking, 답변 준비 중, 타이핑 표시	
+tool-approval	component	Tool Approval	도구 실행 승인	Reviewing and approving an agent's external action before it runs.	AI 에이전트가 외부 작업을 실행하기 전 사용자 승인을 받는 카드	human in the loop, HITL, agent confirmation, approve tool call, 에이전트 승인, 실행 확인, AI가 작업 실행 전 허락받기	
+voice-mode	component	Voice Mode	음성 대화 모드	Hands-free AI voice conversation with live state and captions.	듣기·생각·말하기 상태와 실시간 자막으로 AI와 음성 대화를 이어 가는 화면	voice chat, voice assistant, spoken mode, live voice UI, AI 음성 대화, 보이스 모드, 음성 입력, 말로 AI와 대화하기	

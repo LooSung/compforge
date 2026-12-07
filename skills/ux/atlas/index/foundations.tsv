@@ -1,0 +1,15 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+aspect-ratio	concept	Aspect Ratio	화면비	The width-to-height ratio of photos and video.	사진과 영상의 가로세로 비율	image ratio, 16:9, crop ratio, 가로세로 비율, 종횡비, 사진 비율, aspect-ratio	
+border-radius	concept	Border Radius	모서리 둥글기	How far the corners of a box are cut.	상자 모서리를 깎은 정도	rounded corners, corner radius, nested radius, 라운드, 둥근 모서리, 코너 반경, rounded corner	
+breakpoints	concept	Breakpoints	브레이크포인트	The screen widths where the layout changes.	레이아웃을 바꾸는 화면 너비 기준	media query, responsive breakpoints, breakpoint, responsive widths, viewport widths, 반응형 기준점, 분기점, 미디어 쿼리, 반응형 너비	
+color-contrast	concept	Color Contrast	색 대비	The brightness gap between text and background.	글자색과 배경색의 밝기 차이	contrast ratio, text contrast, WCAG contrast, 명도 대비, 명암비	
+elevation	concept	Elevation	그림자 단계	Showing height above the page with shadow.	떠 있는 높이를 그림자로 표시	drop shadow, box shadow, shadow level, depth, 그림자, 고도	
+focus-indicator	concept	Focus Indicator	포커스 표시	An outline that shows where keyboard focus is now.	키보드로 지금 어디에 있는지 보여 주는 테두리	focus ring, focus-visible, outline, keyboard focus, focus style, 포커스 링, 포커스 테두리, 키보드 포커스	
+font-weight	concept	Font Weight	글자 굵기	Marking important text by its thickness.	중요한 글자를 굵기로 구분	bold text, boldness, text emphasis, 폰트 웨이트, 굵게, 볼드, bold	
+icon-size-stroke	concept	Icon Size and Stroke	아이콘 크기와 선 굵기	Draw icons on one grid with one stroke width.	아이콘을 같은 격자와 같은 선 굵기로 맞춘다	icon grid, stroke width, icon size, icon set, icon weight, 아이콘 크기, 아이콘 선 굵기, 아이콘 격자, 아이콘 세트	
+interaction-states	concept	Interaction States	상호작용 상태	Give default, hover, pressed and disabled their own look.	기본, 올렸을 때, 누를 때, 비활성마다 다른 모양을 준다	hover pressed disabled, UI states, button states, hover state, disabled state, 버튼 상태, 호버 상태, 눌림 상태, 비활성 상태	
+line-break	concept	Line Breaking	줄바꿈	Where long text moves to the next line.	긴 글이 다음 줄로 넘어가는 자리	word break, text wrap, balanced heading, keep-all, 단어 단위 줄바꿈, word-break, text-wrap	
+motion-duration	concept	Motion Duration	모션 지속 시간	Set animation length by how far and how much things move.	움직이는 거리와 크기에 맞춰 애니메이션 길이를 정한다	animation duration, duration, motion tokens, transition time, easing, 애니메이션 길이, 전환 시간, 모션 토큰	
+semantic-color	concept	Semantic Color	시맨틱 색	Name colours by role, such as success or danger, instead of "blue-600".	색에 'blue-600' 대신 성공, 위험 같은 역할 이름을 붙여 쓴다	color tokens, semantic tokens, role colors, status colors, design tokens, 역할 색, 의미 색, 색 토큰, 상태 색	
+text-alignment	concept	Text Alignment	글자 정렬	How lines of text line up at their edges.	여러 줄 글의 시작과 끝을 맞추는 방법	left align, center align, justified text, 텍스트 정렬, 왼쪽 정렬, 가운데 정렬, 양쪽 맞춤, justify	
+type-scale	concept	Type Scale	글자 크기 단계	The ratio that sets text sizes.	글자 크기를 정하는 비율	modular scale, font size scale, heading sizes, 타입 스케일, 글자 크기 비율	

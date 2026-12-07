@@ -16,6 +16,7 @@ After Skeleton is approved. One feature (or one screen slice) at a time.
 - [ ] Implement components second (rendering), against the working hooks
 - [ ] Wire server data through the query layer only (`skills/react/state-placement.md`)
 - [ ] Cover the named UI states: loading / empty / error
+- [ ] Implement and test the conditions listed under the Design's UI Patterns (`skills/ux/ui-patterns.md`)
 - [ ] Type-check, lint, and tests pass locally
 
 ## Rules

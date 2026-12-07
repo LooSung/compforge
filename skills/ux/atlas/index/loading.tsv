@@ -1,0 +1,10 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+blur-up-image	component	Blur-up Image	흐린 이미지 로딩	An image that sharpens from a blurred preview.	흐린 미리보기에서 선명해지는 이미지	LQIP, progressive image, image placeholder, blurhash, 블러 업, 프로그레시브 이미지	
+delayed-spinner	component	Delayed Spinner	지연 표시 로더	A loader that doesn't appear for short waits at all.	짧은 대기에는 아예 안 뜨는 로더	spinner delay, deferred loading, flicker-free loader, 지연 스피너, 깜빡임 없는 로더	
+loading-overlay	component	Loading Overlay	로딩 오버레이	Loading that blocks a whole area.	영역 전체를 막는 로딩	busy overlay, blocking loader, saving overlay, 로딩 덮개, 저장 중 오버레이	
+optimistic-ui	component	Optimistic UI	낙관적 업데이트	Showing the result before the response.	응답 전에 결과부터 보여 주기	optimistic update, useOptimistic, instant update, 낙관적 UI, 즉시 반영	optimistic-ui-skeleton
+progress-bar	component	Progress Bar	프로그레스 바	Showing progress when the total amount is known.	완료할 양을 알 때 현재 진행률을 표시	progress, progress indicator, determinate progress, 진행 바, 진행률	progress-bar-step-indicator
+progress-ring	component	Progress Ring	원형 진행률	Progress when space is tight.	공간이 좁을 때의 진행률	circular progress, progress circle, donut progress, 원형 프로그레스, 도넛 진행률	
+skeleton	component	Skeleton	스켈레톤	A loading state with gray shapes where the content will be.	실제 콘텐츠 모양의 회색 자리로 보여주는 로딩 상태	skeleton loading, placeholder, shimmer, loading placeholder, show gray placeholders while loading, 스켈레톤 로딩, 로딩 자리, 로딩, 로딩 중에 회색 박스 보여주기, 내용이 뜨기 전에 자리 표시	optimistic-ui-skeleton, spinner-skeleton
+spinner	component	Spinner	스피너	Waiting for a short task whose end can't be predicted.	완료 시점을 알 수 없는 짧은 작업의 대기 상태	loading icon, activity indicator, loader, 로딩 아이콘, Activity Indicator	spinner-skeleton
+top-loading-bar	component	Top Loading Bar	상단 로딩 바	A thin bar at the top that shows loading between pages.	페이지를 이동할 때 화면 상단의 가는 막대로 로딩 상태 표시	page loading bar, route progress, nprogress, loading bar, 페이지 로딩 바, 진행 막대	

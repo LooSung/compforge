@@ -1,0 +1,12 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+all-caught-up	component	All Caught Up	모두 완료	Saying there's nothing left to do and no new notifications.	남은 할 일이나 새 알림이 없음을 안내	inbox zero, you're all set, nothing left, all done, 인박스 제로, 다 읽음, 할 일 없음	
+emptied-state	component	Emptied State	삭제 직후 빈 화면	What happens after the last item is removed, and what to do next.	마지막 항목을 지운 뒤의 상태와 다음 행동	emptied list, last item removed, empty cart, 마지막 항목 삭제, 빈 장바구니	
+empty-state	component	Empty State	빈 화면	Explaining why there's nothing to show and what to do next.	보여줄 내용이 없을 때 이유와 다음 행동을 안내하는 화면	zero state, no results, no data, blank state, show what to do when the list is empty, 빈 상태, 결과 없음, 데이터 없음, 아직 등록한 항목이 없을 때, 빈 목록에서 첫 항목 추가 안내	
+error-state	component	Error State	오류 화면	Explaining a failed load and how to recover.	콘텐츠를 불러오지 못했을 때 오류와 복구 방법을 안내하는 화면	error page, load error, try again, failed to load, 에러 페이지, 에러 화면, 로드 실패, 다시 시도, Load Error	
+locked-content	component	Locked Content	잠긴 콘텐츠	The terms for access and how to unlock it.	이용 조건과 해제 방법 안내	paywall, gated content, premium content, members only, 페이월, 유료 콘텐츠, 멤버십 잠금	
+maintenance-page	component	Maintenance Page	점검 중	The schedule for planned maintenance.	서비스 점검 일정 안내	maintenance, scheduled downtime, service maintenance, 서비스 점검, 점검 안내	
+no-filter-results	component	No Filter Results	필터 결과 없음	An empty result that shows the filters in use and suggests loosening them.	적용한 필터를 보여 주고 완화를 제안하는 빈 결과	empty filter, no matches, zero filter results, 필터 결과 0건, 조건 결과 없음	
+no-results	component	No Results	검색 결과 없음	An empty result that helps people change their query.	조건을 바꾸도록 돕는 빈 결과	zero results, empty search, nothing found, 검색 실패, 결과 0건	
+not-found-page	component	404 Page	찾을 수 없는 페이지	A way back when the address is wrong.	주소가 틀렸을 때 돌아갈 길	404, not found, page not found, 페이지 없음	
+offline-state	component	Offline State	오프라인	What to show when the connection drops.	연결이 끊겼을 때의 안내	offline, no connection, network error, 연결 끊김, 네트워크 오류	
+permission-denied	component	Permission Denied	권한 없음	Why something can't be viewed and how to ask for access.	볼 수 없는 이유와 요청 방법	access denied, 403, forbidden, request access, 접근 거부, 권한 요청	

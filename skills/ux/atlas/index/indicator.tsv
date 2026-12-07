@@ -1,0 +1,17 @@
+slug	kind	name	name_ko	summary	summary_ko	aliases	comparisons
+avatar	component	Avatar	아바타	A photo or initials that stand for a person.	사람을 나타내는 사진이나 이니셜	profile picture, user image, initials, profile photo, 프로필 사진, 사용자 이미지	
+avatar-group	component	Avatar Group	아바타 그룹	Several people, overlapping.	겹쳐 보이는 여러 사람	avatar stack, facepile, participants, 참여자, 겹친 아바타	
+badge	component	Badge	배지	A count of new notifications.	새 알림 개수	count badge, notification badge, number badge, 숫자 배지, 카운트 배지	badge-notification-dot, chip-badge
+divider	component	Divider	구분선	A line between groups of content.	내용 묶음 사이를 가르는 선	separator, hr, horizontal rule, rule, 디바이더, 구분 선, 가로선	
+feature-dot	component	Feature Dot	새 기능 점	A dot on a newly added menu item.	새로 생긴 메뉴에 붙는 점	new badge, discovery dot, new feature dot, 새 기능 표시, NEW 점	
+kbd	component	Kbd	단축키 표시	Keys to press, drawn as key caps.	눌러야 할 키를 키 모양으로 표시	keyboard shortcut, keycap, hotkey, shortcut hint, 키보드 단축키, 키캡, 단축키	
+meter	component	Meter	사용량 미터	How much of a fixed range is used, such as storage.	저장 공간처럼 정해진 범위 안의 현재 양	usage bar, quota bar, gauge, storage meter, capacity bar, 미터, 용량 표시, 저장 공간 표시, 사용량 바	
+notification-dot	component	Notification Dot	알림 점	A dot saying there is something new.	새 알림이 있다는 점	red dot, new notification dot, alert dot, 알림 닷, 빨간 점, 새 알림 표시	badge-notification-dot
+page-indicator	component	Page Indicator	페이지 점	Dots showing the current slide of a carousel.	캐러셀의 현재 위치 점	dots, pagination dots, carousel dots, 페이지 도트, 캐러셀 점	
+password-strength-meter	component	Password Strength Meter	비밀번호 강도 표시	Shows the strength of a password with levels and words.	입력한 비밀번호의 강도를 단계와 문구로 안내	password meter, strength indicator, password strength, show how strong my password is, 비밀번호 강도, 강도 막대, 내 비밀번호가 안전한지 표시, 비번 강도를 막대로 보여주기	
+presence	component	Presence	접속 상태	Showing online and away.	온라인, 자리 비움 표시	online status, availability, away status, 온라인 표시, 자리 비움	
+relative-time	component	Relative Time	상대 시간	A time written relative to now, such as "3 minutes ago".	"3분 전"처럼 지금 기준으로 적은 시각	time ago, timeago, relative timestamp, minutes ago, just now, 몇 분 전, 방금 전, 경과 시간	
+scroll-progress	component	Scroll Progress	스크롤 진행 바	A bar at the top showing how far you've read.	문서에서 읽은 위치를 위쪽 막대로 표시	reading progress, scroll indicator, progress bar, 읽기 진행 표시, 읽은 위치 막대	
+status-dot	component	Status Dot	상태 점	Success, warning, and error as colored dots.	성공, 경고, 오류를 색 점으로	status indicator, health dot, traffic light, 상태 표시, 신호등 점	
+tag	component	Tag	태그	A small label for a category.	분류를 나타내는 작은 라벨	label, chip, pill, 라벨, 칩	chip-tag
+unread-indicator	component	Unread Indicator	안 읽음 표시	Marking items that just arrived.	새로 온 항목 표시	unread dot, new item marker, unread state, 새 글 표시, 읽지 않음 점	
