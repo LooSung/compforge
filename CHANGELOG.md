@@ -5,6 +5,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.14.0] - 2026-12-07
+
+UI Pattern Atlas를 팩에 넣었다: 화면이나 상호작용이 바뀌면 사용자 행동에서 패턴을 고르고, 그 이유를 기존 산출물에 한 줄 남기고, 가이드의 동작·접근성 조건을 구현하고 확인한다. 인터넷이나 원본 없이 동작하고 따로 요청하지 않아도 된다.
+
 ### Added
 
 - **UI Pattern Atlas 내장 (실험적)** — [UI Pattern Atlas](https://github.com/ydj515/ui-pattern-atlas)(MIT, © 2026 ydj515) 커밋 `8e896a3`의 패턴·개념 가이드 594개와 비교 가이드 65개를 `skills/ux/atlas/`에 넣었다. 영어 가이드 본문은 문구를 바꾸지 않고 Markdown으로 옮겼고, 검색용 색인(`index/*.tsv`)에는 한국어 이름·별칭·요약을 함께 담았다. 원본 LICENSE와 커밋을 옆에 두고, 인터넷이나 원본 클론 없이 동작한다. React 데모·컴포넌트 소스는 넣지 않았고 각 가이드에 고정 커밋의 원본 경로만 적었다. `scripts/atlas/import-ui-pattern-atlas.py`로 다시 만들고, `scripts/ci/check-ui-pattern-atlas.py`가 개수·링크·라이선스를 CI에서 확인한다.
