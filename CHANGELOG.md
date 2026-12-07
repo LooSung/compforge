@@ -5,6 +5,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.14.1] - 2026-12-07
+
+번들 카탈로그를 외부 제품명이 아니라 역할로 부르게 이름을 바꿨다. 동작은 같다.
+
+### Changed
+
+- **카탈로그 이름** — `skills/ux/atlas/`를 `skills/ux/pattern/`으로, 산출물에 남는 `atlas: <slug>`를 `guide: <slug>`로, 검사 스크립트 `scripts/ci/check-ui-pattern-atlas.py`를 `scripts/ci/check-pattern-catalog.py`로 바꿨다. 스킬과 워크플로는 "bundled UI pattern catalog"로 부르고, 출처 이름(UI Pattern Atlas, MIT, © 2026 ydj515)과 고정 커밋은 카탈로그의 `README.md`·`LICENSE`와 README 라이선스 절에 남긴다. 출처를 가리키는 임포터 `scripts/atlas/import-ui-pattern-atlas.py`는 이름을 유지한다.
+
 ## [1.14.0] - 2026-12-07
 
 UI Pattern Atlas를 팩에 넣었다: 화면이나 상호작용이 바뀌면 사용자 행동에서 패턴을 고르고, 그 이유를 기존 산출물에 한 줄 남기고, 가이드의 동작·접근성 조건을 구현하고 확인한다. 인터넷이나 원본 없이 동작하고 따로 요청하지 않아도 된다.
