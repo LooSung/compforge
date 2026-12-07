@@ -93,8 +93,8 @@ Not sure which one? Use `craft`. It picks the smallest path.
    [Hard Rules](skills/principles/hard-rules.md) (MUST / SHOULD / NEVER) before
    it reports done.
 4. **Patterns from behavior.** When a change alters what people see or do,
-   Compforge looks up the bundled [UI Pattern Atlas](skills/ux/atlas/README.md)
-   catalog, records which pattern fits the user's behavior and why (for example,
+   Compforge looks up the bundled [UI pattern catalog](skills/ux/pattern/README.md)
+   (from UI Pattern Atlas), records which pattern fits the user's behavior and why (for example,
    a switch when a setting applies at once, a checkbox when it applies on Save),
    and verifies that guide's behavior and accessibility conditions. It works
    offline; you do not need to ask for it.
@@ -158,6 +158,6 @@ Project switches, one line each in your project's `AGENTS.md`:
 
 ## License
 
-MIT. The bundled UI Pattern Atlas catalog in `skills/ux/atlas/` is
-© 2026 ydj515, MIT; its [LICENSE](skills/ux/atlas/LICENSE) and pinned
+MIT. The bundled UI pattern catalog in `skills/ux/pattern/` is
+from UI Pattern Atlas, © 2026 ydj515, MIT; its [LICENSE](skills/ux/pattern/LICENSE) and pinned
 source commit are kept beside it.

@@ -50,7 +50,7 @@ Save to `docs/discovery.md` in this format:
 ## Open Questions
 - Guest checkout allowed?
 - Optimistic cart updates or server-confirmed?
-- Does turning on order updates apply at once, or only after "Save"? (atlas: switch-checkbox)
+- Does turning on order updates apply at once, or only after "Save"? (guide: switch-checkbox)
 ```
 
 ## Prohibited

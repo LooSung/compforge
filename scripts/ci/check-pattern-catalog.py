@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Check the vendored UI Pattern Atlas without a network or upstream checkout."""
+"""Check the bundled UI pattern catalog without a network or upstream checkout."""
 from collections import Counter, defaultdict
 from pathlib import Path
 import re
 import runpy
 
 ROOT = Path(__file__).resolve().parents[2]
-ATLAS = ROOT / "skills/ux/atlas"
-INDEX = ATLAS / "index"
+CATALOG = ROOT / "skills/ux/pattern"
+INDEX = CATALOG / "index"
 CHECK_LINKS = runpy.run_path(str(Path(__file__).with_name("check-doc-links.py")))["check_file"]
 PATTERNS = "slug kind name name_ko summary summary_ko aliases comparisons"
 COMPARISONS = "slug first second title group question question_ko description"
@@ -35,15 +35,15 @@ def table(path, header):
 
 
 def check():
-    license_text = (ATLAS / "LICENSE").read_text(encoding="utf-8")
+    license_text = (CATALOG / "LICENSE").read_text(encoding="utf-8")
     for phrase in ("MIT License", "Copyright (c) 2026 ydj515"):
         require(phrase in license_text, f"LICENSE: missing {phrase}")
-    readme = (ATLAS / "README.md").read_text(encoding="utf-8")
+    readme = (CATALOG / "README.md").read_text(encoding="utf-8")
     require(re.search(r"\b[0-9a-f]{40}\b", readme), "README: missing commit")
     require("https://github.com/ydj515/ui-pattern-atlas" in readme, "README: missing upstream URL")
     count = re.search(r"(\d+) patterns/concepts and (\d+) comparisons\b", readme)
     require(count and tuple(map(int, count.groups())) == (594, 65), "README: incorrect counts")
-    print("PASS Atlas license and provenance")
+    print("PASS catalog license and provenance")
 
     categories = table(INDEX / "categories.tsv", "id name description count")
     pairs = table(INDEX / "comparisons.tsv", COMPARISONS)
@@ -66,7 +66,7 @@ def check():
         require(totals[category] == int(row["count"]), f"{category}: incorrect count")
 
     for entries, folder, size in ((patterns, "patterns", 594), (pairs, "comparisons", 65)):
-        pages = {p.stem for p in (ATLAS / folder).glob("*.md")}
+        pages = {p.stem for p in (CATALOG / folder).glob("*.md")}
         require(len(entries) == size, f"{folder}: expected {size} index rows, found {len(entries)}")
         require(pages == entries.keys(), f"{folder}: page/index mismatch {sorted(pages ^ entries.keys())}")
     related = defaultdict(set)
@@ -80,9 +80,9 @@ def check():
     for slug, pattern in patterns.items():
         expected = ", ".join(sorted(related[slug]))
         require(pattern["comparisons"] == expected, f"{slug}: incorrect comparison index")
-    print("PASS Atlas TSV schemas, category counts, 594 patterns and 65 comparisons")
+    print("PASS catalog TSV schemas, category counts, 594 patterns and 65 comparisons")
 
-    for path in sorted(ATLAS.rglob("*")):
+    for path in sorted(CATALOG.rglob("*")):
         if not path.is_file():
             continue
         raw = path.read_bytes()
@@ -93,7 +93,7 @@ def check():
         if path.suffix == ".md":
             findings = CHECK_LINKS(ROOT, path)
             require(not findings, "\n".join(f.render(ROOT) for f in findings))
-    print("PASS Atlas file sizes, paths, line endings and relative Markdown links")
+    print("PASS catalog file sizes, paths, line endings and relative Markdown links")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,7 @@
 # UI Pattern Atlas in a clean install — 2026-12-07
 
+- Paths below are as tested. In v1.14.1 the catalog moved to
+  `skills/ux/pattern/` and records use `guide: <slug>`; behavior is unchanged.
 - Candidate: branch `feature/ui-pattern-atlas`, uncommitted working tree.
 - Machine: macOS. Claude Code 2.1.337 (model `claude-opus-5-5`), Codex CLI
   0.174.0 (its default model). One headless run per harness per candidate.

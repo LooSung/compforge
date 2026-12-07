@@ -50,7 +50,7 @@ Save to `docs/design.md` in this format:
 - CartList: loading skeleton / empty ("cart is empty") / error retry
 
 ## UI Patterns
-- Quantity: Number Stepper (atlas: number-stepper; compared: number-stepper-slider) — people set an exact count, one step at a time
+- Quantity: Number Stepper (guide: number-stepper; compared: number-stepper-slider) — people set an exact count, one step at a time
   - verify: value has role="spinbutton" with aria-valuenow/min/max; buttons are named "Decrease/Increase quantity"; at the maximum the button turns off and says why
 ```
 

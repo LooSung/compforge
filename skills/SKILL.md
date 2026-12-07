@@ -70,8 +70,8 @@ Natural language also works, for example: "Use Compforge Discovery for the check
    session are not re-attached.
 2. Read only the relevant React or stack skill files needed for the task.
    When the work changes what a person sees or does — small changes included —
-   also follow `ux/ui-patterns.md`: pick the pattern from the bundled UI Pattern
-   Atlas, record why in the existing artifact, and verify the guide's
+   also follow `ux/ui-patterns.md`: pick the pattern from the bundled UI pattern
+   catalog, record why in the existing artifact, and verify the guide's
    conditions. Skip it when the experience stays the same.
 3. For `/compforge:craft`, follow `workflow/craft.md`; it owns classification, the Component Contract, and the execution path. `workflow/gates.md` owns startup, plan input, verification, and the completion report for Craft, Refactor, Test, and Crucible.
 4. For an explicit Refactor request, use the `workflow/gates.md` gates, select `workflow/refactor.md` without reclassification, and preserve behavior.
@@ -95,7 +95,7 @@ Core React:
 - State placement (server/client/URL): `react/state-placement.md`
 - Hooks discipline (custom hooks, effects): `react/hooks-discipline.md`
 
-UI patterns (bundled UI Pattern Atlas catalog): `ux/ui-patterns.md`
+UI patterns (bundled UI pattern catalog): `ux/ui-patterns.md`
 
 Stack and skeleton:
 - Stack selection (Vite or Next.js; feature vs feature-sliced): `lang/frontend-stack.md`

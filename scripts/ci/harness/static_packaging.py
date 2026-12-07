@@ -51,8 +51,8 @@ def check_stability(root: Path) -> None:
     actual = sorted(
         str(path.relative_to(root))
         for path in (root / "skills").rglob("*.md")
-        # The generated UI Pattern Atlas catalog is data, not skills.
-        if (root / "skills/ux/atlas") not in path.parents
+        # The generated UI pattern catalog is data, not skills.
+        if (root / "skills/ux/pattern") not in path.parents
     )
     if len(listed) != len(set(listed)):
         raise SystemExit("skill stability registry contains duplicates")
@@ -91,8 +91,8 @@ def check_required_paths(root: Path) -> None:
         "skills/workflow/review.md",
         "skills/principles/hard-rules.md",
         "skills/ux/ui-patterns.md",
-        "skills/ux/atlas/README.md",
-        "skills/ux/atlas/LICENSE",
+        "skills/ux/pattern/README.md",
+        "skills/ux/pattern/LICENSE",
         ".cursor-plugin/skills/compforge/SKILL.md",
         "scripts/ci/harness/probes.sh",
         "scripts/ci/test-harness-smoke.py",

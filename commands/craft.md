@@ -125,7 +125,7 @@ Component Tree (new/changed nodes):
 State Placement (each piece → home):
 Props Crossing Boundaries:
 Server Data (queries/mutations):
-UI Pattern (atlas slug — deciding user behavior, or none — candidates and why):
+UI Pattern (guide slug — deciding user behavior, or none — candidates and why):
 Test Targets (hooks/components, plus the chosen pattern's conditions):
 ```
 

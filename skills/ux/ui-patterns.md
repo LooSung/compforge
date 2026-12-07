@@ -1,16 +1,16 @@
 ---
 name: ux-ui-patterns
-description: Choose the interaction pattern for a frontend change from the bundled UI Pattern Atlas catalog, record why in the existing artifact, and carry the guide's behavior and accessibility conditions into implementation, verification, and review.
+description: Choose the interaction pattern for a frontend change from the bundled UI pattern catalog, record why in the existing artifact, and carry the guide's behavior and accessibility conditions into implementation, verification, and review.
 tags: [ux, accessibility, patterns, react]
 stability: experimental
 ---
 
-# UI Patterns — UI Pattern Atlas
+# UI Patterns
 
 Contents: When it applies · Catalog · Look up · Record · Implement and verify · Review · Prohibited
 
 The pattern comes from what the person does; the component comes from the
-project. Atlas picks the pattern and its conditions. The target project's
+project. The catalog picks the pattern and its conditions. The target project's
 design system and existing components supply the code.
 
 ## When it applies
@@ -18,16 +18,16 @@ design system and existing components supply the code.
 Apply this whenever a change alters what a person sees or does: a new screen,
 a control, a message, an empty/error/loading state, a navigation path, or copy
 that changes an action. Small changes count. The user does not need to mention
-Atlas or patterns.
+the catalog or patterns.
 
 Skip it when the experience stays the same: hook internals, behavior-preserving
 refactors, tests, types, tooling, and docs. Record nothing when skipped.
 
 ## Catalog
 
-The catalog is bundled next to this file and works offline: `ux/atlas/`,
-resolved from the same skill root as `workflow/craft.md` (UI Pattern Atlas,
-MIT, pinned upstream commit in its `README.md`).
+The catalog is bundled next to this file and works offline: `ux/pattern/`,
+resolved from the same skill root as `workflow/craft.md`. Its `README.md` and
+`LICENSE` hold the source (UI Pattern Atlas, MIT) and the pinned commit.
 
 | Path | Holds |
 |---|---|
@@ -50,7 +50,7 @@ Read narrowly: search the index, then read only the guides you will use.
    synonyms included. Never read the whole index or catalog.
 
    ```bash
-   grep -i -E 'notif|알림|setting|설정' <skill root>/ux/atlas/index/*.tsv
+   grep -i -E 'notif|알림|setting|설정' <skill root>/ux/pattern/index/*.tsv
    ```
 
 3. Read 1–3 candidate `patterns/<slug>.md` files whole. Follow an Alternatives
@@ -71,7 +71,7 @@ Component Contract, the Design document, a Consult answer or planning
 document. Never a separate report.
 
 ```markdown
-UI Pattern: Switch (atlas: switch; compared: switch-checkbox) — each notification applies the moment it is toggled; there is no Save button
+UI Pattern: Switch (guide: switch; compared: switch-checkbox) — each notification applies the moment it is toggled; there is no Save button
 ```
 
 When nothing fits, record the candidates and why:
@@ -103,7 +103,7 @@ For a diff that changes what a person sees or does, read the guide of each
 pattern the changed code implements. Report a finding only when a changed line
 breaks a guide condition: a missing accessibility condition, or a use the guide
 lists under "When not to use" for this behavior. Cite the line and the guide
-(`atlas: <slug>`). Guide items the diff does not touch are not findings, and
+(`guide: <slug>`). Guide items the diff does not touch are not findings, and
 preferring another pattern is not a finding by itself.
 
 ## Prohibited
@@ -112,4 +112,4 @@ preferring another pattern is not a finding by itself.
 - Inventing guide content, or presenting inference as a guide statement.
 - Copying guide text into the target project.
 - Replacing an existing project component, or adding a dependency, only to
-  match Atlas.
+  match the catalog.

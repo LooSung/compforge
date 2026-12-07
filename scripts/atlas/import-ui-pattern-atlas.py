@@ -11,7 +11,7 @@ import tempfile
 
 PIN = "8e896a3fbcb85b6a06da80bc71a2d8b86d6b6aa4"
 URL = "https://github.com/ydj515/ui-pattern-atlas"
-DEFAULT = Path(__file__).resolve().parents[2] / "skills/ux/atlas"
+DEFAULT = Path(__file__).resolve().parents[2] / "skills/ux/pattern"
 STRING = r'"(?:[^"\\\n]|\\.)*"'
 ARRAY = rf'\[\s*(?:{STRING}(?:\s*,\s*{STRING})*\s*,?\s*)?\]'
 PATTERN_HEADER = "slug kind name name_ko summary summary_ko aliases comparisons"
@@ -211,7 +211,7 @@ def generate(source, sha, out):
             shard = f"-{i // 290 + 1}" if i else ""
             write(f"index/{cat}{shard}.tsv", tsv(PATTERN_HEADER, rows[cat][i:i + 290]))
     write("index/categories.tsv", tsv("id name description count", categories))
-    write("README.md", f"""# UI Pattern Atlas
+    write("README.md", f"""# UI pattern catalog
 
 Vendored from [UI Pattern Atlas]({URL}) at commit `{sha}`.
 MIT, Copyright (c) 2026 ydj515 - see [LICENSE](LICENSE).
