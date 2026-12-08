@@ -21,25 +21,28 @@ Sister packs: [OOPforge](https://github.com/LooSung/oopforge) (backend) and
 | Path | Holds |
 |---|---|
 | `skills/SKILL.md` | Entry point and command routing |
-| `skills/workflow/` | One file per workflow; `skills/workflow/gates.md` holds the shared startup, plan input, verification, and report gates |
+| `skills/workflow/` | Workflow and stage files; `skills/workflow/gates.md` holds the shared startup, plan input, verification, and report gates |
 | `skills/principles/hard-rules.md` | The only copy of the Hard Rules (MUST / SHOULD / NEVER) |
 | `skills/react/`, `lang/`, `skeleton/`, `playbooks/`, `antipatterns/` | Topic skills that workflows load on demand |
 | `skills/ux/ui-patterns.md` | How workflows pick, record, and verify a UI pattern from the bundled catalog |
 | `skills/ux/pattern/` | **Generated** UI pattern catalog vendored from UI Pattern Atlas (MIT, upstream LICENSE and pinned commit inside) from `scripts/atlas/import-ui-pattern-atlas.py`; kept under `skills/` so every install reaches it from the skill root; data, not skills, so skill lint and stability skip it; do not hand-edit |
 | `skills/stability.json` | Skill maturity, explained in `docs/reference/skill-stability.md` |
-| `commands/` | **Generated** from the skill sources by `scripts/ci/build-commands.py` |
+| `commands/` | One prompt file per command, loaded by the Claude Code and Cursor manifests. `craft`, `refactor`, `test`, and `crucible` inline a block **generated** from the skill sources by `scripts/ci/build-commands.py`; edit `skills/`, never that block |
 | `.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/` | Harness packaging only; `.claude-plugin/marketplace.json` is the `forge` catalog of all three packs, kept identical across the three repositories except for which entry is `./` |
 | `examples/` | Runnable todo app on the three shipped stacks |
 | `templates/` | What `scripts/setup/init.sh` copies into a target project |
-| `scripts/setup/`, `scripts/ci/` | Install lifecycle and CI checks |
+| `scripts/setup/`, `scripts/ci/`, `scripts/proof/` | Install lifecycle, CI checks, and proof tooling |
+| `evals/` | `claude plugin eval` cases, one folder each with `prompt.md` and `graders/` |
 | `docs/` | Human docs, indexed by `docs/README.md` |
 
 ## Checks
 
-CI runs these (full list: `.github/workflows/lint.yml`); all must pass before a
-change is done:
+CI runs these (full list: `.github/workflows/lint.yml`; the last line and each
+example's own check run in `.github/workflows/examples.yml`); all must pass
+before a change is done:
 
 ```bash
+git ls-files '*.sh' | xargs -n 1 bash -n          # shell syntax; CI lists each script by name
 ./scripts/ci/lint-skills.sh                       # skills, links, AGENTS.md paths, command freshness
 python3 scripts/ci/check-maintained-file-sizes.py # tracked text ≤ 300 lines
 python3 scripts/ci/check-pattern-catalog.py       # bundled UI pattern catalog: counts, links, license
@@ -54,11 +57,15 @@ python3 scripts/ci/test-review.py
 python3 scripts/ci/test-review-a11y.py
 bash scripts/setup/doctor.sh
 ./scripts/ci/smoke-test.sh                        # clean-HOME install lifecycle
-./scripts/ci/init-smoke.sh                        # when touching init or templates/
+./scripts/ci/init-smoke.sh                        # when touching init or templates/; needs npm ci in each example
 ```
 
-After editing a workflow skill, regenerate commands with
+After editing a skill that a command inlines (a workflow skill or
+`skills/principles/component-discipline.md`; `COMMANDS` in
+`scripts/ci/build-commands.py` is the list), regenerate commands with
 `python3 scripts/ci/build-commands.py`.
+
+When touching an example, run `npm ci` and `npm run check` in its folder.
 
 ## Rules
 
@@ -81,8 +88,8 @@ After editing a workflow skill, regenerate commands with
 - Do not mix refactoring with feature changes. Do not create mega-prompts,
   mega-skills, or abstractions without evidence.
 - Skills, scripts, and agent instructions are in English. Korean readers get
-  `README.ko.md` and `docs/reference/methodology.ko.md`, not per-skill
-  translations.
+  `README.ko.md`, `docs/reference/methodology.ko.md`, and
+  `docs/guides/cart/README.ko.md`, not per-skill translations.
 - Record completed user-visible changes in `CHANGELOG.md` under `Unreleased`.
   Never put future plans in tracked files. Private maintainer direction lives in
   the gitignored `docs/planning/management.md`: read it first when it exists;
