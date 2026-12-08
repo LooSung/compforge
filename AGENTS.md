@@ -22,7 +22,7 @@ Sister packs: [OOPforge](https://github.com/LooSung/oopforge) (backend) and
 |---|---|
 | `skills/SKILL.md` | Entry point and command routing |
 | `skills/workflow/` | Workflow and stage files; `skills/workflow/gates.md` holds the shared startup, plan input, verification, and report gates |
-| `skills/principles/hard-rules.md` | The only copy of the Hard Rules (MUST / SHOULD / NEVER) |
+| `skills/principles/hard-rules.md` | Hard Rules (MUST / SHOULD / NEVER) |
 | `skills/react/`, `lang/`, `skeleton/`, `playbooks/`, `antipatterns/` | Topic skills that workflows load on demand |
 | `skills/ux/ui-patterns.md` | How workflows pick, record, and verify a UI pattern from the bundled catalog |
 | `skills/ux/pattern/` | **Generated** UI pattern catalog vendored from UI Pattern Atlas (MIT, upstream LICENSE and pinned commit inside) from `scripts/atlas/import-ui-pattern-atlas.py`; kept under `skills/` so every install reaches it from the skill root; data, not skills, so skill lint and stability skip it; do not hand-edit |
