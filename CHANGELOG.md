@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.14.2] - 2026-12-08
+
 화면이나 상호작용을 바꾼 작업의 완료 보고에서 `UI Pattern:` 줄이 빠지거나 풀어 쓴 문장으로 바뀌던 문제를 고쳤다.
 
 ### Fixed
@@ -17,6 +19,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 - **질문 뒤의 Contract** — Craft가 빠진 결정을 묻고 멈춘 뒤 "진행해"를 받았을 때 Claude Code가 Assumptions와 Component Contract 없이 바로 구현하는 경우가 있다. 그러면 선택 줄이 Contract에 남지 않고 보고에만 나온다. Ambiguity resolution에 답이나 "진행해"가 Assumptions와 Contract를 대신하지 않는다는 항목을 넣었다. 실측은 표본이 작다: v1.14.1 격리 실측 1회는 Contract를 썼고, 이 항목 없이 보고 줄만 고친 첫 문구에서는 2회 모두 건너뛰었고, 항목을 넣은 뒤에는 5회 중 4회 썼다. 이 항목이 고쳤다고 말할 근거는 아직 없다.
 - **명령 예산** — craft 20900→22050, refactor 20400→21200, test 11400→12200, crucible 10300→11050. `gates.md`가 네 명령에 모두 들어가서 함께 늘었다. 늘어난 글은 보고 줄 규칙(조건, 두 줄의 모양, 영어 라벨 유지, 줄을 쓰지 않는 경우)과 Verification 확인 항목, Craft의 Contract 설명 한 줄과 Ambiguity resolution 한 줄이다. 대신 양식 두 곳의 `UI Pattern` 줄은 뺐다. 이 글이 없던 v1.14.1에서는 두 하네스 모두 줄이 빠졌고, 넣은 뒤에는 실측한 Claude Code 3회와 Codex 2회 모두 두 줄이 나왔다([기록](docs/verification/ui-pattern-report-line-2026-12-08.md)).
 - **CHANGELOG 보관** — 루트 `CHANGELOG.md`가 300줄 제한을 넘어 1.4.0–1.5.0 기록을 `docs/releases/changelog-1.4-1.5.md`로 옮겼다.
+- **`AGENTS.md`·`CLAUDE.md`** — Checks 목록에 CI가 돌리는 셸 문법 검사와 예제 검사를 더했고, `commands/`는 craft·refactor·test·crucible의 인라인 블록만 생성물이라고 고쳤다. Layout에 `scripts/proof/`와 `evals/`를 넣었다. `CLAUDE.md`는 `AGENTS.md`와 겹치던 두 줄을 빼고 `@AGENTS.md`만 남겼다.
 
 ## [1.14.1] - 2026-12-07
 
