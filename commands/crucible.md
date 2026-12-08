@@ -208,17 +208,19 @@ A draft or unapproved plan is evidence, not a decision.
 - **Live run** (`test.md`) is opt-in: launch the app only when the user asked or
   `Compforge live run: on` is set. Otherwise report `Live run: not run` and what
   to check by hand.
+- **UI Pattern**: when the change alters what a person sees or does, check
+  each guide condition you took (`skills/ux/ui-patterns.md`); the report's
+  two `UI Pattern:` lines state what ran.
 - For any failed or skipped check, give the reason and the risk.
 
 ## Completion report
 
-Small path (Craft's **Size gate**) — three lines, four if user-facing:
+Small path (Craft's **Size gate**) — three lines:
 
 ```markdown
 Changed: <file — what changed>
 Verified: <command and result | not run — why>
 Scope drift: none | <change — why>
-UI Pattern: <name> — verified: <conditions checked> | not run: <which — why>
 ```
 
 Standard path:
@@ -231,11 +233,26 @@ Standard path:
 - Tests:
 - Project rules:
 - Scope drift: none | <file/change — why>
-- UI Pattern (user-facing changes only): <name> — verified: <conditions checked> | not run: <which — why>
 
 ## Remaining Risks
 -
 ```
+
+**UI Pattern lines**: when the change alters what a person sees or does, end
+the report with these two lines — on either path, however brief the final
+message. A message that stops to ask is not a report. Copy the first from
+where you recorded the choice. Keep the label and the `guide:`, `compared:`,
+`verified:`, `not run:` keys in English as written, in any report language;
+never fold them into prose. Without them the work is not reported.
+
+```markdown
+UI Pattern: <name> (guide: <slug>; compared: <slug>) — <deciding user behavior>
+UI Pattern: <name> — verified: <conditions checked>; not run: <condition> — <why not>
+```
+
+No guide fits: one line, `UI Pattern: none — reviewed <slugs>: <why>`. The
+experience is unchanged (hook internals, refactor, tests, tooling): no
+`UI Pattern:` line anywhere.
 
 Add `## Environment Facts` only when this session learned one: something the
 next session would otherwise relearn the hard way, such as a hook that breaks

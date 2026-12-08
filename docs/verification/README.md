@@ -12,6 +12,10 @@ Each release record includes:
 
 Records, newest first:
 
+- [`ui-pattern-report-line-2026-12-08.md`](ui-pattern-report-line-2026-12-08.md)
+  — the `UI Pattern:` lines in the completion report: the v1.14.1 baseline
+  that drops them, three wordings of the fix, and Claude Code and Codex runs
+  with an unchanged-experience control.
 - [`ui-pattern-atlas-2026-12-07.md`](ui-pattern-atlas-2026-12-07.md) — clean
   installs on Claude Code and Codex given a plain "알림 설정 UI를 만들어줘":
   which catalog files each read and what it decided.

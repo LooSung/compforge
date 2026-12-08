@@ -31,6 +31,7 @@ After Skeleton is approved. One feature (or one screen slice) at a time.
 - Run the test suite and record commands + results.
 - Verify the Hard Rules in `skills/principles/hard-rules.md` against changed files (file length, one export, no `any`, effects discipline).
 - Spot-check `skills/antipatterns/` symptoms on the diff.
+- For each UI pattern the Design lists for this feature, end the report with its two `UI Pattern:` lines (`skills/ux/ui-patterns.md` **Implement and verify**).
 
 ## Next step
 After user approval -> next feature, or `workflow-test` for cross-feature verification

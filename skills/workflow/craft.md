@@ -60,8 +60,8 @@ still apply, and no continuity work doc is created.
 
 - Assumptions: one line, or `none`.
 - Contract: one line — `Contract: n/a — small change (<why>)`.
-- UI Pattern: when the change alters what a person sees or does, one line (`skills/ux/ui-patterns.md`), even here.
-- Completion report: the three-line form in `gates.md`.
+- UI Pattern: when the change alters what a person sees or does, its choice line (`skills/ux/ui-patterns.md`), even here.
+- Completion report: the three-line form in `gates.md`, then its `UI Pattern:` lines.
 
 If the work grows past these limits, say so and switch to the standard path.
 
@@ -75,6 +75,7 @@ When the intent is execution but a decisive input is empty (stack, folder archit
 4. Ask only the 1–2 questions that actually change the result (architecture/scope) (e.g., "Multiple pages? -> add routing and URL state").
 5. You may offer the `examples/` todo family (feature / FSD / Next) as a reference menu.
 6. On resume, the Resume block's `Continue this, or a new request instead?` is that question. Do not invent a default that drops unfinished previous work.
+7. An answer, or a bare "go ahead", does not replace the Assumptions and Component Contract: write them before the first edit.
 
 ## Assumptions (before Contract)
 
@@ -105,9 +106,11 @@ Component Tree (new/changed nodes):
 State Placement (each piece → home):
 Props Crossing Boundaries:
 Server Data (queries/mutations):
-UI Pattern (guide slug — deciding user behavior, or none — candidates and why):
+UI Pattern: <name> (guide: <slug>; compared: <slug>) — <deciding user behavior>
 Test Targets (hooks/components, plus the chosen pattern's conditions):
 ```
+
+Write the `UI Pattern:` line as shown (`skills/ux/ui-patterns.md` **Record**). When what a person sees or does stays the same, leave the line out; do not write `none` for it.
 
 ## Craft checks
 

@@ -23,7 +23,7 @@ Follow `skills/workflow/craft.md` for the Component Contract format and `skills/
 - [ ] If people see or do something new, choose the pattern with `skills/ux/ui-patterns.md`. → verify: `UI Pattern:` line recorded, guide conditions in Test Targets
 - [ ] Minimize the scope of component and query changes. → verify: only the nodes the behavior needs
 - [ ] Follow the single-feature procedure in `skills/workflow/implement.md`. → verify: one behavior + tests green
-- [ ] Follow the verification and completion report in `skills/workflow/gates.md`. → verify: Scope drift is `none` (or justified)
+- [ ] Follow the verification and completion report in `skills/workflow/gates.md`. → verify: Scope drift is `none` (or justified); the report ends with the `UI Pattern:` lines when people see or do something new
 
 ## Prohibited
 

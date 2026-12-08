@@ -71,8 +71,9 @@ Natural language also works, for example: "Use Compforge Discovery for the check
 2. Read only the relevant React or stack skill files needed for the task.
    When the work changes what a person sees or does — small changes included —
    also follow `ux/ui-patterns.md`: pick the pattern from the bundled UI pattern
-   catalog, record why in the existing artifact, and verify the guide's
-   conditions. Skip it when the experience stays the same.
+   catalog, record why in the existing artifact, verify the guide's conditions,
+   and end the completion report with its two `UI Pattern:` lines. Skip it, and
+   write no such line, when the experience stays the same.
 3. For `/compforge:craft`, follow `workflow/craft.md`; it owns classification, the Component Contract, and the execution path. `workflow/gates.md` owns startup, plan input, verification, and the completion report for Craft, Refactor, Test, and Crucible.
 4. For an explicit Refactor request, use the `workflow/gates.md` gates, select `workflow/refactor.md` without reclassification, and preserve behavior.
 5. For Consult, follow `workflow/consult.md`; default to read-only and write one planning document only after explicit document wording.

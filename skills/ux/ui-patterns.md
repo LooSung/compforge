@@ -66,13 +66,18 @@ Read narrowly: search the index, then read only the guides you will use.
 
 ## Record
 
-Write one line in the artifact the workflow already produces — the Craft
-Component Contract, the Design document, a Consult answer or planning
-document. Never a separate report.
+Write the **choice line** before the first edit, in the artifact the workflow
+already produces — the Craft Component Contract, the Design document, a
+Consult answer or planning document. Never a separate report.
 
 ```markdown
 UI Pattern: Switch (guide: switch; compared: switch-checkbox) — each notification applies the moment it is toggled; there is no Save button
 ```
+
+The line is a record, not prose. Keep `UI Pattern:`, `guide:`, and `compared:`
+as written, in English, whatever language surrounds it; the name and the reason
+may be in the user's language. Leave out `compared:` when no comparison guide
+was read.
 
 When nothing fits, record the candidates and why:
 
@@ -88,14 +93,18 @@ UI Pattern: none — reviewed segmented-control, tabs: neither fits a free-form 
    label toggles it, Space toggles it, the state shows by position as well as
    color, and a failed save rolls back with a message.
 2. Implement them with the project's components.
-3. Check each one with a test or a recorded manual step. In the completion
-   report, name the pattern and what was actually checked:
+3. Check each one with a test or a recorded manual step.
+4. End the completion report — the last message of the run, however brief —
+   with the choice line, copied, and a **result line**:
 
    ```markdown
-   UI Pattern: Switch — verified: role=switch + aria-checked (NotificationToggle.test.tsx), Space toggles (same test); label click not run — no browser in this session
+   UI Pattern: Switch (guide: switch; compared: switch-checkbox) — each notification applies the moment it is toggled; there is no Save button
+   UI Pattern: Switch — verified: role=switch + aria-checked (NotificationToggle.test.tsx), Space toggles (same test); not run: label click — no browser in this session
    ```
 
-   Claim only checks that ran; list the rest as not run, with the reason.
+   Claim only checks that ran; list the rest after `not run:` with the reason.
+   `verified:` and `not run:` stay as written too. A `UI Pattern: none` choice
+   is reported with its one line.
 
 ## Review
 

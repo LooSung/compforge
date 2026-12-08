@@ -5,6 +5,19 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+화면이나 상호작용을 바꾼 작업의 완료 보고에서 `UI Pattern:` 줄이 빠지거나 풀어 쓴 문장으로 바뀌던 문제를 고쳤다.
+
+### Fixed
+
+- **완료 보고의 `UI Pattern:` 두 줄** — 실측에서 Claude Code는 보고의 `UI Pattern` 항목을 `UI 패턴:`으로 번역하고 `guide:` 슬러그와 `verified:` 없이 풀어 썼고, Codex는 보고 양식을 쓰지 않아 줄이 아예 없었다. 원인은 다섯이었다. (1) 양식의 `(user-facing changes only)` 괄호가 선택 항목처럼 읽혔다. (2) 라벨을 그대로 두라는 말이 없어 보고 언어로 옮겨 적었다. (3) 줄 모양이 `ux/ui-patterns.md`, Craft Contract 칸, `gates.md` 보고 줄에서 서로 달랐고 보고 줄에는 `guide:`가 없었다. (4) Verification 게이트에 이 줄을 만드는 확인 항목이 없었다. (5) Codex는 보고 양식 자체를 쓰지 않아서 양식 안에 든 줄이 최종 메시지까지 가지 못했다. 이제 `gates.md`가 양식 두 곳에 끼워 넣었던 줄을 빼고 양식 뒤에 규칙 하나로 둔다: 사람이 보거나 하는 것이 바뀌면 작은 경로든 표준 경로든 보고 끝에 선택 줄과 결과 줄을 적고, `UI Pattern:`, `guide:`, `compared:`, `verified:`, `not run:`은 보고 언어와 관계없이 영어 그대로 둔다. 맞는 패턴이 없으면 `UI Pattern: none — reviewed …` 한 줄, 경험이 그대로면(훅 내부, 리팩터링, 테스트, 도구) 어디에도 적지 않는다. 질문하고 멈추는 메시지는 보고가 아니다. Verification 게이트에는 가이드 조건을 확인하는 항목을 넣었다.
+- **줄 모양 통일** — 선택 줄은 `UI Pattern: <이름> (guide: <slug>; compared: <slug>) — <결정한 사용자 행동>`, 결과 줄은 `UI Pattern: <이름> — verified: <확인한 조건>; not run: <조건> — <이유>`다. Craft의 Component Contract 칸과 Size gate, `ux/ui-patterns.md`의 Record와 Implement and verify, Design 문서의 `## UI Patterns` 예시, Consult, Implement, Feature 플레이북, `SKILL.md` Workflow Rule 2가 같은 모양을 쓴다. 경험이 그대로인 작업의 Contract에는 이 칸을 `none`으로 채우지 않고 뺀다. 선택 줄은 첫 수정 전에 적는다.
+
+### Changed
+
+- **질문 뒤의 Contract** — Craft가 빠진 결정을 묻고 멈춘 뒤 "진행해"를 받았을 때 Claude Code가 Assumptions와 Component Contract 없이 바로 구현하는 경우가 있다. 그러면 선택 줄이 Contract에 남지 않고 보고에만 나온다. Ambiguity resolution에 답이나 "진행해"가 Assumptions와 Contract를 대신하지 않는다는 항목을 넣었다. 실측은 표본이 작다: v1.14.1 격리 실측 1회는 Contract를 썼고, 이 항목 없이 보고 줄만 고친 첫 문구에서는 2회 모두 건너뛰었고, 항목을 넣은 뒤에는 5회 중 4회 썼다. 이 항목이 고쳤다고 말할 근거는 아직 없다.
+- **명령 예산** — craft 20900→22050, refactor 20400→21200, test 11400→12200, crucible 10300→11050. `gates.md`가 네 명령에 모두 들어가서 함께 늘었다. 늘어난 글은 보고 줄 규칙(조건, 두 줄의 모양, 영어 라벨 유지, 줄을 쓰지 않는 경우)과 Verification 확인 항목, Craft의 Contract 설명 한 줄과 Ambiguity resolution 한 줄이다. 대신 양식 두 곳의 `UI Pattern` 줄은 뺐다. 이 글이 없던 v1.14.1에서는 두 하네스 모두 줄이 빠졌고, 넣은 뒤에는 실측한 Claude Code 3회와 Codex 2회 모두 두 줄이 나왔다([기록](docs/verification/ui-pattern-report-line-2026-12-08.md)).
+- **CHANGELOG 보관** — 루트 `CHANGELOG.md`가 300줄 제한을 넘어 1.4.0–1.5.0 기록을 `docs/releases/changelog-1.4-1.5.md`로 옮겼다.
+
 ## [1.14.1] - 2026-12-07
 
 번들 카탈로그를 외부 제품명이 아니라 역할로 부르게 이름을 바꿨다. 동작은 같다.
@@ -264,27 +277,9 @@ Jira children and a backlog card. Craft stays the default entry point.
   트랙이 아닌 자식은 다른 저장소가 어떻게 연결해서 작업하는지를 적는다. 부모
   본문은 바꾸지 않는다.
 
-## [1.5.0] — 2026-10-26
-
-Existing command. Craft stays the default. Jira writes one task, story, bug, or epic.
-
-### Changed
-
-- **Jira types** — `/compforge:jira` defaults to Task. Story, bug, and epic use their own fixed template when the request names that type, and one invocation writes one issue. An epic body lists only its starting children; later children attach by parent link.
-
-## [1.4.0] — 2026-10-26
-
-Public command. Craft stays the default. Jira writes one card and changes nothing else.
-
-### Added
-
-- **Jira command** — `/compforge:jira`(Codex/Cursor는 `Use Compforge jira: …`)가
-  개요·작업 내용·영향 범위·테스트 확인·참고 다섯 절의 고정 템플릿으로 Jira 작업
-  카드 하나를 쓴다. 코드는 바꾸지 않고, Jira 쓰기는 명시 요청 때만 HTML
-  task-list 로 저장한다.
-
 ## Older releases
 
+- [1.4.0–1.5.0](docs/releases/changelog-1.4-1.5.md)
 - [1.3.0–1.3.6](docs/releases/changelog-1.3.md)
 - [1.2.0–1.2.2](docs/releases/changelog-1.2.md)
 - [1.0.0–1.1.0](docs/releases/changelog-1.0-1.1.md)
