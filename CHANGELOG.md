@@ -5,6 +5,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.14.3] - 2026-12-11
+
+README의 시작점을 FuseForge로 옮겼다. 처음 오는 사람은 FuseForge 하나만 설치하면 된다.
+
+### Changed
+
+- **README 시작점** — `README.md`와 `README.ko.md`의 Forge family 표에서 FuseForge 행을 시작점으로 안내하고(실험적), Install 맨 앞에 "Forge가 처음이라면" 안내와 FuseForge 설치 두 줄을 넣었다. 기존 Compforge 설치 줄은 이 팩만 설치하는 방법으로 이름을 붙여 그 뒤에 그대로 두었다. `.claude-plugin/marketplace.json`에서는 FuseForge 항목의 설명을 바꾸고, FuseForge를 설치하면 나머지 두 팩도 함께 설치되게 했다. 스킬, 명령, 스크립트는 바뀌지 않았고 Compforge는 전과 같이 단독으로 설치하고 쓸 수 있다.
+
 ## [1.14.2] - 2026-12-08
 
 화면이나 상호작용을 바꾼 작업의 완료 보고에서 `UI Pattern:` 줄이 빠지거나 풀어 쓴 문장으로 바뀌던 문제를 고쳤다.
