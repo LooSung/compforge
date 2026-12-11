@@ -23,17 +23,12 @@ The three todo apps are executable references, not product boilerplates.
 | Claude Code | `~/.claude/skills/compforge` and `~/.claude/commands/compforge` symlinks | `/compforge:craft …` (default); `/compforge:refactor …`; `/compforge:consult …`; `/compforge:test …`; `/compforge:crucible …`; `/compforge:review …`; `/compforge:jira …` |
 | Claude Code | `forge` plugin marketplace: `/plugin marketplace add LooSung/compforge`, then `/plugin install compforge@forge` | same slash commands |
 | Codex CLI | `~/.codex/skills/compforge` symlink | select `compforge`, then `Use Compforge craft: …` (default); `refactor: …`; `consult: …`; `test: …`; `crucible: …`; `review: …`; `jira: …` |
-| Cursor Agent CLI | explicit `--plugin-dir` | `Use Compforge craft: …` (default); `Use Compforge refactor: …`; `Use Compforge consult: …`; `Use Compforge test: …`; `Use Compforge crucible: …`; `Use Compforge review: …`; `Use Compforge jira: …` |
-| Cursor Agent CLI | `.cursor/skills/compforge` plus pack `--add-dir` | `Use Compforge craft: …` (default); `Use Compforge refactor: …`; `Use Compforge consult: …`; `Use Compforge test: …`; `Use Compforge crucible: …`; `Use Compforge review: …`; `Use Compforge jira: …` |
 
 The marketplace path is **experimental**: install, update, removal, and
 positive live probes passed, but a clean negative control is still pending
 ([marketplace-2026-11-19](../verification/marketplace-2026-11-19.md)). Use
 one Claude Code path, not both: the symlinks and the plugin register the same
 commands.
-
-Cursor directory auto-discovery and automatic Cursor setup via `install.sh` are
-not currently supported paths.
 
 `/compforge:craft` is Claude Code's default installed slash command. Refactor,
 Consult, Test, Crucible, Review, and Jira are additional installed commands.
@@ -43,9 +38,7 @@ agent through the harness and has run live on Claude Code only
 ([crucible-review-2026-12-11](../verification/crucible-review-2026-12-11.md));
 where a harness cannot start an agent, Crucible records `Review: not run`. `test` was
 added in 1.8.0; its activation probe has run live on Claude Code only, and on
-Codex and Cursor it is covered by static packaging checks. On Cursor Agent CLI with
-`--plugin-dir`, `/compforge:craft` entered Craft in a clean headless session; the
-documented Cursor invoke remains `Use Compforge craft: …`.
+Codex it is covered by static packaging checks.
 
 `doctor.sh` validates the invoked checkout's files. Installed links resolve
 against `$COMPFORGE_HOME`, then a valid `~/.compforge`, then the invoked
@@ -53,26 +46,12 @@ checkout. A link to another valid Compforge pack is a warning; a link to a
 non-pack directory fails. Doctor does not prove agent activation.
 Maintainers can run `scripts/ci/harness-smoke.sh live <harness>` with their own
 local CLI authentication. A positive run must report `COMPFORGE_LOADED`, and an
-isolated negative control must report `COMPFORGE_NOT_LOADED`. Cursor slash with
-`--plugin-dir` must enter Craft. Claude loads the candidate checkout with a
-session-only `--plugin-dir` and verifies the plugin root reported by a uniquely
-named temporary command, so an older installed command cannot satisfy the
-candidate check. It never rewrites installed Claude or Codex links. Codex uses
-an isolated temporary `CODEX_HOME`. Cursor's isolated live probe reuses its OS
-credential-store token through sanitized login metadata, or a local
-`CURSOR_API_KEY` when present. No provider credential is stored in the
-repository.
-
-Cursor's negative control cannot be isolated while the pack is installed.
-`cursor-agent` discovers `~/.claude/skills`, `~/.codex/skills`, and
-`~/.agents/skills` from `HOME`, and `CURSOR_CONFIG_DIR` does not scope that
-discovery; the CLI ignores `CLAUDE_CONFIG_DIR` and `CODEX_HOME` for it, and
-isolating `HOME` loses the credential store. `live cursor` therefore reports
-`SKIP` for that control while the pack is installed, and still collects the
-positive probes. Negative-control evidence requires uninstalling those
-HOME-scoped links, or a HOME without the pack. A passing run against v1.3.5 is
-recorded in
-[`harness-cursor-negative-v1.3.5.md`](../verification/harness-cursor-negative-v1.3.5.md).
+isolated negative control must report `COMPFORGE_NOT_LOADED`. Claude loads the
+candidate checkout with a session-only `--plugin-dir` and verifies the plugin
+root reported by a uniquely named temporary command, so an older installed
+command cannot satisfy the candidate check. It never rewrites installed Claude
+or Codex links. Codex uses an isolated temporary `CODEX_HOME`. No provider
+credential is stored in the repository.
 
 ## Automated evidence
 
@@ -92,7 +71,7 @@ recorded in
 
 ## Versioning and compatibility
 
-The pack version is the shared version in the three plugin manifests, Git tag,
+The pack version is the shared version in the two plugin manifests, Git tag,
 and changelog. Skill maturity is tracked separately in
 [`skills/stability.json`](../../skills/stability.json).
 
@@ -126,6 +105,10 @@ A Compforge MCP server, Vue stacks, a listing in the official Claude plugin
 directory, a standalone
 Compforge CLI, and a claim that Compforge universally improves agent output are
 outside this 1.0 scope.
+
+Cursor Agent CLI is no longer a supported harness: its packaging, setup guide,
+and live probe were removed. The records of its earlier verification stay under
+[`../verification/`](../verification/README.md).
 
 Accessibility enforcement stops at the three detector rules above. Focus order,
 live regions, colour contrast, and screen-reader flow stay Craft/discipline

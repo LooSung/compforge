@@ -107,7 +107,6 @@ check_dir "skills/ux/pattern/index"
 check_dir "commands"
 check_dir ".claude-plugin"
 check_dir ".codex-plugin"
-check_dir ".cursor-plugin"
 check_dir "scripts/setup"
 check_dir "scripts/ci"
 check_dir "templates"
@@ -154,21 +153,10 @@ check_file "skills/ux/pattern/LICENSE"
 check_file "scripts/ci/review/main.py"
 check_file ".claude-plugin/plugin.json"
 check_file ".codex-plugin/plugin.json"
-check_file ".cursor-plugin/plugin.json"
-check_file ".cursor-plugin/skills/compforge/SKILL.md"
 
 cyan "--- Harness commands"
 check_command "claude"
 check_command "codex"
-check_command "cursor-agent"
-
-cyan "--- Cursor Agent CLI"
-if command -v cursor-agent >/dev/null 2>&1; then
-  ok "CLI found; see docs/setup/cursor.md for the verified --plugin-dir setup"
-else
-  warn "cursor-agent not found (install Cursor CLI to use Compforge with Cursor)"
-fi
-warn "Cursor is not installed automatically; doctor does not prove Craft loaded. See docs/setup/cursor.md."
 
 cyan "--- Installed links"
 if ! compforge_is_pack_dir "$INSTALLED_PACK_DIR"; then

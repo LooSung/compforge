@@ -36,7 +36,7 @@ Claude Code:
 /compforge:craft Test the cart hooks and the empty state.
 ```
 
-Codex / Cursor — same words, `Use Compforge craft: …` (no leading `/`).
+Codex — same words, `Use Compforge craft: …` (no leading `/`).
 
 Pick **one** stack at Skeleton: `react-vite-feature` (this guide) or
 `react-vite-fsd` (same Discovery/Design/Delivery Plan; folders change).

@@ -11,7 +11,7 @@ frontends (Vite or Next.js). Before your agent writes UI, it decides component
 boundaries and where each piece of state lives (server / client / URL). Then it
 checks the result against measurable Hard Rules.
 
-Works with **Claude Code**, **Codex CLI**, and **Cursor Agent CLI**.
+Works with **Claude Code** and **Codex CLI**.
 
 [English](./README.md) · [한국어](./README.ko.md)
 
@@ -52,7 +52,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/s
 ```
 
 The script clones `~/.compforge` and links it into Claude Code and Codex. Pick one
-path per harness, then restart your agent. Cursor needs one manual step: [Cursor setup](docs/setup/cursor.md).
+path per harness, then restart your agent.
 Pinned releases, updates, and removal: [install guide](docs/setup/install.md).
 
 ## Use
@@ -69,7 +69,6 @@ Start your agent from **your frontend project**, not from `~/.compforge`:
 |---|---|
 | Claude Code | `/compforge:craft <request>` |
 | Codex CLI | `/skills` → **compforge**, then `Use Compforge craft: <request>` (no leading `/`) |
-| Cursor Agent CLI | Load the plugin per [Cursor setup](docs/setup/cursor.md), then `Use Compforge craft: <request>` |
 
 ## Commands
 
@@ -157,7 +156,7 @@ Project switches, one line each in your project's `AGENTS.md`:
 - [Examples](examples/README.md): the same todo app on all three stacks
 - [Cart walkthrough](docs/guides/cart/README.md): Discovery → Test on one real screen
 - Setup: [Claude Code](docs/setup/claude-code.md) · [Codex](docs/setup/codex.md) ·
-  [Cursor](docs/setup/cursor.md) · [Install, update, remove](docs/setup/install.md)
+  [Install, update, remove](docs/setup/install.md)
 - [Support scope](docs/reference/support-scope.md) ·
   [Proof runs](docs/proof/README.md), unfavourable ones included ·
   [All docs](docs/README.md)

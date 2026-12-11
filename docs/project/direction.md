@@ -25,12 +25,11 @@
 ## v1.x 유지보수
 
 **목표:** v1.0.0에서 고정한 TypeScript + React 핵심 방법론과
-Claude / Codex / Cursor 실행 경로를 1.x 호환성 계약 안에서 유지한다.
+Claude / Codex 실행 경로를 1.x 호환성 계약 안에서 유지한다.
 
 - **Harness drift** — vendor CLI가 바뀌면 문서가 주장하는 경로의
-  positive/negative 증거를 함께 갱신한다. Cursor는
-  `./scripts/ci/harness-smoke.sh live cursor`. Claude·Codex 라이브는
-  `live claude` / `live codex`.
+  positive/negative 증거를 함께 갱신한다. Claude·Codex 라이브는
+  `./scripts/ci/harness-smoke.sh live claude` / `live codex`.
 - **Compatible evolution** — stable 스킬, 검사, 예시를 코어 계약을 깨지 않는
   minor/patch 범위에서 개선한다.
 - **Documentation ownership** — setup·reference·verification 링크가 살아 있게

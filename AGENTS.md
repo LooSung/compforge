@@ -27,8 +27,8 @@ Sister packs: [OOPforge](https://github.com/LooSung/oopforge) (backend) and
 | `skills/ux/ui-patterns.md` | How workflows pick, record, and verify a UI pattern from the bundled catalog |
 | `skills/ux/pattern/` | **Generated** UI pattern catalog vendored from UI Pattern Atlas (MIT, upstream LICENSE and pinned commit inside) from `scripts/atlas/import-ui-pattern-atlas.py`; kept under `skills/` so every install reaches it from the skill root; data, not skills, so skill lint and stability skip it; do not hand-edit |
 | `skills/stability.json` | Skill maturity, explained in `docs/reference/skill-stability.md` |
-| `commands/` | One prompt file per command, loaded by the Claude Code and Cursor manifests. `craft`, `refactor`, `test`, and `crucible` inline a block **generated** from the skill sources by `scripts/ci/build-commands.py`; edit `skills/`, never that block |
-| `.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/` | Harness packaging only; `.claude-plugin/marketplace.json` is the `forge` catalog of all three packs, kept identical across the three repositories except for which entry is `./` |
+| `commands/` | One prompt file per command, loaded by the Claude Code manifest. `craft`, `refactor`, `test`, and `crucible` inline a block **generated** from the skill sources by `scripts/ci/build-commands.py`; edit `skills/`, never that block |
+| `.claude-plugin/`, `.codex-plugin/` | Harness packaging only; `.claude-plugin/marketplace.json` is the `forge` catalog of all three packs, kept identical across the three repositories except for which entry is `./` |
 | `examples/` | Runnable todo app on the three shipped stacks |
 | `templates/` | What `scripts/setup/init.sh` copies into a target project |
 | `scripts/setup/`, `scripts/ci/`, `scripts/proof/` | Install lifecycle, CI checks, and proof tooling |
@@ -79,8 +79,7 @@ When touching an example, run `npm ci` and `npm run check` in its folder.
   budget is a reviewed decision in the same diff: say what the added text is
   worth, or remove something else.
 - Do not claim a harness integration works until documented setup and a
-  clean-session smoke prove it. Cursor's paths are pinned by
-  `scripts/ci/harness-smoke.sh live cursor`.
+  clean-session smoke prove it.
 - Effect claims need a published pair in `docs/proof/results/`. Publish
   unfavourable runs too, and say so when a measure changed after seeing data.
 - When changing install behavior, verify with a clean temporary `HOME`. Add no

@@ -11,7 +11,6 @@ do not rewrite them to match the current pack.
 - [Install, update, remove](setup/install.md)
 - [Claude Code](setup/claude-code.md)
 - [Codex CLI](setup/codex.md)
-- [Cursor Agent CLI](setup/cursor.md)
 
 ## Project and compatibility
 

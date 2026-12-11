@@ -102,13 +102,6 @@ check_public_commands() {
   done
 }
 
-check_cursor_skill() {
-  local file="$PACK_DIR/.cursor-plugin/skills/compforge/SKILL.md"
-  check_skill_file "$file"
-  [ "$(frontmatter_value "$file" name)" = "compforge" ] ||
-    fail ".cursor-plugin skill name must match directory: compforge"
-}
-
 check_manifest_component_paths() {
   if python3 - "$PACK_DIR" <<'PY'
 import json
@@ -118,14 +111,11 @@ import sys
 root = Path(sys.argv[1])
 claude = json.loads((root / ".claude-plugin/plugin.json").read_text())
 codex = json.loads((root / ".codex-plugin/plugin.json").read_text())
-cursor = json.loads((root / ".cursor-plugin/plugin.json").read_text())
 
 components = [
     ("Claude skills", claude["skills"], ["./skills/"], root),
     ("Claude commands", claude["commands"], ["./commands/"], root),
     ("Codex skills", [codex["skills"]], ["./skills/"], root),
-    ("Cursor skills", [cursor["skills"]], ["./.cursor-plugin/skills/"], root),
-    ("Cursor commands", [cursor["commands"]], ["./commands/"], root),
 ]
 if not isinstance(claude.get("repository"), str):
     raise SystemExit("Claude repository must be a string")
@@ -145,7 +135,7 @@ PY
 
 check_manifest_versions() {
   local versions
-  versions="$(for file in .claude-plugin/plugin.json .codex-plugin/plugin.json .cursor-plugin/plugin.json; do
+  versions="$(for file in .claude-plugin/plugin.json .codex-plugin/plugin.json; do
     python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["version"])' "$PACK_DIR/$file"
   done)"
   if [ "$(printf '%s\n' "$versions" | sort -u | wc -l | tr -d ' ')" = "1" ]; then
@@ -195,12 +185,10 @@ done < <(find "$PACK_DIR/skills" -path "$PACK_DIR/skills/ux/pattern" -prune -o -
 cyan "--- Plugin manifests"
 check_json_file "$PACK_DIR/.claude-plugin/plugin.json"
 check_json_file "$PACK_DIR/.codex-plugin/plugin.json"
-check_json_file "$PACK_DIR/.cursor-plugin/plugin.json"
 check_manifest_versions
 
 cyan "--- Harness packaging"
 check_public_commands
-check_cursor_skill
 check_manifest_component_paths
 if python3 "$PACK_DIR/scripts/ci/build-commands.py" --check >/dev/null; then
   ok "commands match skills (inlined workflows)"

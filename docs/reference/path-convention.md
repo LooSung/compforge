@@ -28,6 +28,5 @@ Harness folder names are packaging adapters, not alternate skill roots:
   → {pack}/skills/SKILL.md
 ```
 
-Cursor's verified load paths are defined in
-[`../setup/cursor.md`](../setup/cursor.md). Stable paths and compatibility
-boundaries are defined in [`support-scope.md`](support-scope.md).
+Stable paths and compatibility boundaries are defined in
+[`support-scope.md`](support-scope.md).

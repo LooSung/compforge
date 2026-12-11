@@ -57,23 +57,6 @@ assert_claude_candidate() {
   green "PASS Claude candidate plugin root"
 }
 
-# cursor-agent discovers ~/.claude/skills, ~/.codex/skills, and ~/.agents/skills
-# from HOME. CURSOR_CONFIG_DIR does not scope skill discovery, and the CLI
-# ignores CLAUDE_CONFIG_DIR and CODEX_HOME, so an installed pack reaches an
-# otherwise isolated workspace. Isolating HOME instead loses the OS credential
-# store, which is why the control is skipped rather than forced.
-home_scoped_compforge_skill() {
-  local candidate
-  for candidate in "$HOME/.claude/skills/compforge" \
-    "$HOME/.codex/skills/compforge" "$HOME/.agents/skills/compforge"; do
-    if [ -e "$candidate" ] || [ -L "$candidate" ]; then
-      printf '%s\n' "$candidate"
-      return 0
-    fi
-  done
-  return 1
-}
-
 assert_negative() {
   local output="$1"
   grep -Fxq "COMPFORGE_NOT_LOADED" "$output" ||
@@ -83,19 +66,4 @@ assert_negative() {
     return 1
   fi
   green "PASS negative activation control"
-}
-
-report_slash() {
-  local output="$1"
-  if grep -Fxq "COMPFORGE_NOT_LOADED" "$output"; then
-    probe_failure "slash reported not loaded while plugin-dir was set" "$output"
-    return 1
-  fi
-  if grep -Fxq "COMPFORGE_LOADED" "$output" ||
-     grep -Eq "Compforge Craft|workflow/craft.md" "$output"; then
-    green "PASS slash invoked Craft with --plugin-dir"
-    return 0
-  fi
-  probe_failure "slash did not enter Craft" "$output"
-  return 1
 }

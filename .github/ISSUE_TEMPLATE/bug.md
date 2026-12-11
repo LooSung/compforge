@@ -22,7 +22,7 @@ What should have happened instead.
 ## Environment
 
 - OS:
-- Agent: <!-- Claude Code / Codex CLI / Cursor -->
+- Agent: <!-- Claude Code / Codex CLI -->
 - Compforge version or commit:
 - Target stack: <!-- react-vite-feature / react-vite-fsd / react-next-app -->
 - Shell:

@@ -7,8 +7,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/s
 ```
 
 The bootstrap clones or updates `~/.compforge` and installs detected Claude Code
-and Codex links. It does not configure Cursor; follow the
-[Cursor setup](cursor.md).
+and Codex links.
 
 ## Claude Code plugin marketplace (experimental)
 
@@ -33,8 +32,8 @@ chmod +x scripts/setup/*.sh
 
 Canonical install paths and invocation contracts live in
 [support scope](../reference/support-scope.md#canonical-harness-paths).
-Harness-specific controls live in the [Claude Code](claude-code.md),
-[Codex](codex.md), and [Cursor](cursor.md) guides.
+Harness-specific controls live in the [Claude Code](claude-code.md) and
+[Codex](codex.md) guides.
 
 ## Update
 
@@ -48,8 +47,7 @@ That command is for a `main`-tracking clone. A release-pinned clone must
 `git fetch --tags`, check out the chosen newer tag, and then run
 `./scripts/setup/install.sh update`.
 
-Cursor's `--plugin-dir` link and any project-local skill are not managed by
-`install.sh`; after the pull, restart the agent.
+After the pull, restart the agent.
 
 ## Verify and troubleshoot
 
@@ -67,8 +65,7 @@ Run these commands from `~/.compforge`:
 From a development checkout, doctor checks that checkout's structure but
 validates links against `$COMPFORGE_HOME` or `~/.compforge`; another valid pack
 warns, while a non-pack target fails. Verify activation with the relevant
-harness guide: [Claude Code](claude-code.md) · [Codex](codex.md) ·
-[Cursor](cursor.md).
+harness guide: [Claude Code](claude-code.md) · [Codex](codex.md).
 
 ## Remove
 
@@ -77,5 +74,3 @@ harness guide: [Claude Code](claude-code.md) · [Codex](codex.md) ·
 ```
 
 This removes only managed Claude and Codex links that still point at this pack.
-Cursor and project-local removal steps live in
-[the Cursor guide](cursor.md#4-update-or-remove).

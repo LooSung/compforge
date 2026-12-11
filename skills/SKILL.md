@@ -2,7 +2,7 @@
 name: compforge
 description: Guides TypeScript + React frontend work with component boundaries, state placement (server/client/URL), and a staged delivery workflow. Use when building, refactoring, reviewing a diff or pull request, consulting on, or writing one Jira card or the child tasks of one epic or story for a TypeScript + React frontend — including vague build prompts like "make a todo app" or "add a settings page" — for custom hooks or feature-sliced structure, or for the /compforge:craft, /compforge:refactor, /compforge:consult, /compforge:test, /compforge:crucible, /compforge:review, and /compforge:jira prompts.
 license: MIT
-compatibility: Claude Code, Codex CLI, Cursor Agent, and Agent Skills-compatible clients with access to the complete Compforge pack.
+compatibility: Claude Code, Codex CLI, and Agent Skills-compatible clients with access to the complete Compforge pack.
 metadata:
   stability: stable
 ---
@@ -32,12 +32,6 @@ Treat **`/compforge:craft`** as the default Compforge entry point on **Claude Co
 
 On **Codex CLI**, do not type Compforge `/` commands at the composer — Codex reserves `/` for built-in commands. Use `/skills` → **compforge**, then `craft: …`, `refactor: …`, `consult: …`, `test: …`, `crucible: …`, `review: …`, or `jira: …` (no leading `/`).
 
-On **Cursor Agent CLI**, pass `--plugin-dir` (or the project-local skill plus
-`--add-dir`) as in `{pack}/docs/setup/cursor.md`, then prompt
-`Use Compforge craft: …`, `Use Compforge refactor: …`,
-`Use Compforge consult: …`, `Use Compforge test: …`, `Use Compforge review: …`, or
-`Use Compforge jira: …`.
-
 ## Project vs pack (paths)
 
 - **Pack** — `$COMPFORGE_HOME`, then `~/.compforge`; when loaded as a Claude
@@ -51,13 +45,13 @@ On **Cursor Agent CLI**, pass `--plugin-dir` (or the project-local skill plus
 
 | Prompt | Read first | Output |
 |---|---|---|
-| `/compforge:craft …` (Claude) or `Use Compforge craft: …` (Codex/Cursor) | `workflow/craft.md` + `workflow/gates.md` + `principles/component-discipline.md` | select the smallest frontend path; execute unless advisory only |
-| `/compforge:refactor …` (Claude) or `Use Compforge refactor: …` (Codex/Cursor) | `workflow/refactor.md` + `workflow/gates.md` + `principles/component-discipline.md` | preserve behavior while improving one structural decision |
-| `/compforge:consult …` (Claude) or `Use Compforge consult: …` (Codex/Cursor) | `workflow/consult.md` | answer, propose, review, or explicitly write one planning document without implementation changes |
-| `/compforge:test …` (Claude) or `Use Compforge test: …` (Codex/Cursor) | `workflow/test.md` + `workflow/gates.md` | verify, write, or strengthen hook and component tests; production behavior unchanged |
-| `/compforge:crucible …` (Claude) or `Use Compforge crucible: …` (Codex/Cursor) | `workflow/crucible.md` + `workflow/gates.md`; each stage's file read on entry | Consult plan → stop for approval → Craft → one independent review → Refactor when earned → Test gap pass; one report |
-| `/compforge:review …` (Claude) or `Use Compforge review: …` (Codex/Cursor) | `workflow/review.md` | P1/P2/P3 findings on one diff, branch, or pull request at a recorded base commit; posts only on explicit request |
-| `/compforge:jira …` (Claude) or `Use Compforge jira: …` (Codex/Cursor) | `workflow/jira-card.md`; `workflow/jira-children.md` for the children of one existing epic or story | one card, or that parent's `[F.E]` `[B.E]` `[AI]` `[DOC]` tasks; writes to Jira only on explicit request |
+| `/compforge:craft …` (Claude) or `Use Compforge craft: …` (Codex) | `workflow/craft.md` + `workflow/gates.md` + `principles/component-discipline.md` | select the smallest frontend path; execute unless advisory only |
+| `/compforge:refactor …` (Claude) or `Use Compforge refactor: …` (Codex) | `workflow/refactor.md` + `workflow/gates.md` + `principles/component-discipline.md` | preserve behavior while improving one structural decision |
+| `/compforge:consult …` (Claude) or `Use Compforge consult: …` (Codex) | `workflow/consult.md` | answer, propose, review, or explicitly write one planning document without implementation changes |
+| `/compforge:test …` (Claude) or `Use Compforge test: …` (Codex) | `workflow/test.md` + `workflow/gates.md` | verify, write, or strengthen hook and component tests; production behavior unchanged |
+| `/compforge:crucible …` (Claude) or `Use Compforge crucible: …` (Codex) | `workflow/crucible.md` + `workflow/gates.md`; each stage's file read on entry | Consult plan → stop for approval → Craft → one independent review → Refactor when earned → Test gap pass; one report |
+| `/compforge:review …` (Claude) or `Use Compforge review: …` (Codex) | `workflow/review.md` | P1/P2/P3 findings on one diff, branch, or pull request at a recorded base commit; posts only on explicit request |
+| `/compforge:jira …` (Claude) or `Use Compforge jira: …` (Codex) | `workflow/jira-card.md`; `workflow/jira-children.md` for the children of one existing epic or story | one card, or that parent's `[F.E]` `[B.E]` `[AI]` `[DOC]` tasks; writes to Jira only on explicit request |
 
 Use Craft as the default when the user does not know which path fits. Existing Craft refactor and advisory requests remain valid; the explicit commands narrow authorization. Do not force the full Discovery→Test pipeline for small, focused tasks.
 

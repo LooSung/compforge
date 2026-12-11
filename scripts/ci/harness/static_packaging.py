@@ -11,13 +11,10 @@ import sys
 def manifest_components(root: Path) -> list[tuple[str, list[str], list[str], Path]]:
     claude = json.loads((root / ".claude-plugin/plugin.json").read_text())
     codex = json.loads((root / ".codex-plugin/plugin.json").read_text())
-    cursor = json.loads((root / ".cursor-plugin/plugin.json").read_text())
     return [
         ("Claude skills", claude["skills"], ["./skills/"], root),
         ("Claude commands", claude["commands"], ["./commands/"], root),
         ("Codex skills", [codex["skills"]], ["./skills/"], root),
-        ("Cursor skills", [cursor["skills"]], ["./.cursor-plugin/skills/"], root),
-        ("Cursor commands", [cursor["commands"]], ["./commands/"], root),
     ]
 
 
@@ -25,7 +22,6 @@ def check_manifests(root: Path) -> None:
     paths = [
         root / ".claude-plugin/plugin.json",
         root / ".codex-plugin/plugin.json",
-        root / ".cursor-plugin/plugin.json",
     ]
     versions = {json.loads(path.read_text())["version"] for path in paths}
     if len(versions) != 1:
@@ -93,12 +89,10 @@ def check_required_paths(root: Path) -> None:
         "skills/ux/ui-patterns.md",
         "skills/ux/pattern/README.md",
         "skills/ux/pattern/LICENSE",
-        ".cursor-plugin/skills/compforge/SKILL.md",
         "scripts/ci/harness/probes.sh",
         "scripts/ci/test-harness-smoke.py",
         "docs/reference/support-scope.md",
         "docs/reference/path-convention.md",
-        "docs/setup/cursor.md",
         "docs/setup/claude-code.md",
         "docs/setup/codex.md",
     ]
@@ -115,7 +109,6 @@ def check_required_paths(root: Path) -> None:
         "commands/jira.md",
         "commands/review.md",
         "skills/SKILL.md",
-        ".cursor-plugin/skills/compforge/SKILL.md",
     ]
     for relative in probe_files:
         if "COMPFORGE_ACTIVATION_PROBE" not in (root / relative).read_text():
@@ -219,8 +212,7 @@ def check_spec_frontmatter(root) -> None:
     by claude.ai uploads and the Skills API. An unquoted ': ' or ' #' in a
     value breaks YAML, and Claude Code then loads the skill with no fields.
     """
-    paths = [root / "skills/SKILL.md", *sorted(root.glob(".cursor-plugin/skills/*/SKILL.md"))]
-    for path in paths:
+    for path in [root / "skills/SKILL.md"]:
         relative = path.relative_to(root)
         block = path.read_text(encoding="utf-8").split("---", 2)[1]
         for line in block.splitlines():

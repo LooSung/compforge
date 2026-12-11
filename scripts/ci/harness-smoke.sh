@@ -144,102 +144,9 @@ live_codex() {
   assert_negative "$negative"
 }
 
-seed_cursor_auth() {
-  local target_dir="$1"
-  local source="${CURSOR_CONFIG_DIR:-$HOME/.cursor}/cli-config.json"
-  [ -n "${CURSOR_API_KEY:-}" ] && return
-  [ -f "$source" ] || {
-    red "FAIL Cursor requires a local login or CURSOR_API_KEY"
-    exit 1
-  }
-  python3 - "$source" "$target_dir/cli-config.json" <<'PY'
-import json
-import pathlib
-import sys
-
-source = json.loads(pathlib.Path(sys.argv[1]).read_text())
-safe = {key: source[key] for key in ("version", "authInfo") if key in source}
-pathlib.Path(sys.argv[2]).write_text(json.dumps(safe))
-PY
-}
-
-run_cursor() {
-  local workspace="$1"
-  local output="$2"
-  local prompt="$3"
-  shift 3
-  mkdir -p "$workspace/.cursor-config"
-  seed_cursor_auth "$workspace/.cursor-config"
-  CURSOR_CONFIG_DIR="$workspace/.cursor-config" run_timed cursor-agent \
-    --print --mode ask --trust --workspace "$workspace" "$@" "$prompt" \
-    >"$output"
-}
-
-live_cursor() {
-  require_command cursor-agent
-  cursor-agent --version >&2
-  local run_dir plugin_workspace local_workspace clean_workspace slash_workspace
-  local plugin_output local_output negative_output slash_output
-  run_dir="$(mktemp -d)"
-  TEMP_DIRS+=("$run_dir")
-  plugin_workspace="$run_dir/plugin"
-  local_workspace="$run_dir/project-local"
-  clean_workspace="$run_dir/clean"
-  slash_workspace="$run_dir/slash"
-  plugin_output="$run_dir/plugin.txt"
-  local_output="$run_dir/project-local.txt"
-  negative_output="$run_dir/negative.txt"
-  slash_output="$run_dir/slash.txt"
-  mkdir -p "$plugin_workspace" "$local_workspace/.cursor/skills" \
-    "$clean_workspace" "$slash_workspace"
-  probe_step "Cursor explicit-plugin positive"
-  run_cursor "$plugin_workspace" "$plugin_output" \
-    "Use Compforge craft: $NEGATIVE_PROBE" --plugin-dir "$PACK_DIR"
-  for name in refactor consult; do
-    probe_step "Cursor $name positive"
-    mkdir -p "$run_dir/$name"
-    run_cursor "$run_dir/$name" "$run_dir/cursor-$name.txt" \
-      "Use Compforge $name: $NEGATIVE_PROBE" --plugin-dir "$PACK_DIR"
-  done
-  ln -s "$PACK_DIR/skills" "$local_workspace/.cursor/skills/compforge"
-  probe_step "Cursor project-local positive"
-  run_cursor "$local_workspace" "$local_output" \
-    "Use Compforge craft: $NEGATIVE_PROBE" --add-dir "$PACK_DIR"
-  local leaked_skill
-  if leaked_skill="$(home_scoped_compforge_skill)"; then
-    yellow "SKIP Cursor negative control: cursor-agent reads $leaked_skill from HOME, which CURSOR_CONFIG_DIR does not scope"
-    yellow "SKIP the positives below still hold; for negative-control evidence re-run from a HOME without the pack installed (scripts/setup/uninstall.sh)"
-  else
-    probe_step "Cursor isolated negative"
-    run_cursor "$clean_workspace" "$negative_output" "$NEGATIVE_PROBE"
-  fi
-  probe_step "Cursor /compforge:craft slash with --plugin-dir"
-  run_cursor "$slash_workspace" "$slash_output" \
-    "/compforge:craft $ACTIVATION_TOKEN" --plugin-dir "$PACK_DIR"
-  if [ -n "${COMPFORGE_HARNESS_OUT:-}" ]; then
-    mkdir -p "$COMPFORGE_HARNESS_OUT"
-    cp "$plugin_output" "$COMPFORGE_HARNESS_OUT/cursor-plugin.txt"
-    cp "$local_output" "$COMPFORGE_HARNESS_OUT/cursor-project-local.txt"
-    if [ -f "$negative_output" ]; then
-      cp "$negative_output" "$COMPFORGE_HARNESS_OUT/cursor-negative.txt"
-    fi
-    cp "$slash_output" "$COMPFORGE_HARNESS_OUT/cursor-slash.txt"
-    cp "$run_dir/cursor-refactor.txt" "$COMPFORGE_HARNESS_OUT/cursor-refactor.txt"
-    cp "$run_dir/cursor-consult.txt" "$COMPFORGE_HARNESS_OUT/cursor-consult.txt"
-  fi
-  assert_positive "$plugin_output"
-  assert_positive "$run_dir/cursor-refactor.txt"
-  assert_positive "$run_dir/cursor-consult.txt"
-  assert_positive "$local_output"
-  if [ -f "$negative_output" ]; then
-    assert_negative "$negative_output"
-  fi
-  report_slash "$slash_output"
-}
-
 usage() {
   echo "Usage: $0 static|assert-positive FILE|assert-negative FILE|live HARNESS"
-  echo "HARNESS: claude, codex, cursor, or all"
+  echo "HARNESS: claude, codex, or all"
 }
 
 case "${1:-}" in
@@ -256,11 +163,9 @@ case "${1:-}" in
     case "${2:-}" in
       claude) live_claude ;;
       codex) live_codex ;;
-      cursor) live_cursor ;;
       all)
         live_claude
         live_codex
-        live_cursor
         ;;
       *) usage; exit 2 ;;
     esac

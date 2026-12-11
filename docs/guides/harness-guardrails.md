@@ -16,7 +16,7 @@ A failed check gets a bounded retry and a stated cause. After that it goes to a
 person.
 
 Compforge ships none of the settings below. They belong to your harness and your
-project. The names are Claude Code's; Codex CLI and Cursor Agent have their own
+project. The names are Claude Code's; Codex CLI has its own
 equivalents, which this page does not cover and Compforge has not exercised.
 
 ## What to enforce
