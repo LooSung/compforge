@@ -99,8 +99,8 @@ So `live antigravity` skips its negative control when a Compforge skill sits in
 - `refactor` and `consult` through the installed link: they ran through the
   workspace link only. `test`, `crucible`, `review`, and `jira` did not run.
 - Any real Craft work: the probe stops after its lines.
-- A link made by `install.sh` with Antigravity started on it. Run 7 is the only
-  attempt to isolate one, and a temporary `HOME` loses the login.
+- A link made by `install.sh`, before the release. It ran afterwards; see the
+  last section.
 - Other machines, models, and `agy` versions.
 
 ## Decision
@@ -110,3 +110,17 @@ path has a positive and a negative activation probe for `craft` (G1 to G4), and
 `install.sh`, `uninstall.sh`, and `doctor.sh` handle that link in the
 isolated-HOME test. `scripts/ci/harness-smoke.sh live antigravity` still probes
 the workspace link, so a pass there is not this evidence.
+
+## After the release was installed
+
+v1.16.0 was installed on the same machine with `install.sh update`, which made
+`~/.gemini/config/skills/compforge` as a link to `~/.compforge/skills`. From an
+empty new Git workspace on `agy` 1.5.28, with the installed pack unchanged:
+
+| # | Asked | Observed | Result |
+|---|---|---|---|
+| I1 | without tools, the entries it was given for compforge | one, `~/.gemini/config/skills/compforge/SKILL.md` | pass |
+| I2 | `Use Compforge craft:` token | exit 0; exactly `COMPFORGE_LOADED`, `Assumptions`, `Component Contract` | pass |
+
+These two had no negative control of their own; G1 and G4 are the control for
+the directory. One run each.

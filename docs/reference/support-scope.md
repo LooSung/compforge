@@ -37,7 +37,8 @@ the link was made and after it was removed. The link `install.sh` makes is
 covered by the isolated-HOME install test. `refactor` and `consult` answered
 only with the candidate linked into a workspace, which is inconclusive about
 skill loading; `test`, `crucible`, `review`, and `jira` have not run there.
-The Antigravity app has not been run: only the CLI has
+After v1.16.0 was installed, the link `install.sh` made loaded the pack the
+same way. The Antigravity app has not been run: only the CLI has
 ([antigravity-2026-12-11](../verification/antigravity-2026-12-11.md)).
 
 `/compforge:craft` is Claude Code's default installed slash command. Refactor,
