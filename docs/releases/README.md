@@ -3,6 +3,7 @@
 The root [`CHANGELOG.md`](../../CHANGELOG.md) keeps current 1.x releases and
 unreleased work. Older history is archived here in chronological groups:
 
+- [`changelog-1.7.md`](changelog-1.7.md)
 - [`changelog-1.6.md`](changelog-1.6.md)
 - [`changelog-1.4-1.5.md`](changelog-1.4-1.5.md)
 - [`changelog-1.3.md`](changelog-1.3.md)
