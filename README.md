@@ -79,7 +79,7 @@ Start your agent from **your frontend project**, not from `~/.compforge`:
 | `refactor` | Restructure without changing behavior | Adds features or changes visible UI |
 | `consult` | Ask, compare, review, or write one plan document | Changes code |
 | `test` | Verify, write, or strengthen hook and component tests | Changes production behavior or adds E2E by default |
-| `crucible` | Plan → build → refactor → test one change in one request | Builds before you approve the plan |
+| `crucible` | Plan → build → refactor → test one change in one request, with one independent review of the build | Builds before you approve the plan |
 | `review` | P1/P2/P3 findings on one diff, branch, or PR | Changes code or posts to a PR unless asked |
 | `jira` | One Jira card, or the child tasks of one epic or story | Touches anything but those issues |
 
@@ -149,6 +149,7 @@ Project switches, one line each in your project's `AGENTS.md`:
 | `Compforge work dir: <path>` | Keep work notes somewhere other than `.craft/` |
 | `Compforge live run: on` | Let Craft and Refactor launch the app to check it |
 | `Compforge branch check: off` | Do not stop to ask before editing on `main`, `develop`, or the default branch |
+| `Compforge independent review: off` | Do not start the read-only reviewer after Crucible's Build |
 | `Compforge cleanup pass: on` | Let Refactor run `/simplify` after verification |
 
 ## Learn more

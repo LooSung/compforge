@@ -38,7 +38,10 @@ not currently supported paths.
 `/compforge:craft` is Claude Code's default installed slash command. Refactor,
 Consult, Test, Crucible, Review, and Jira are additional installed commands.
 Crucible is experimental and was added in 1.9.0; its activation probe has run
-live on Claude Code only. `test` was
+live on Claude Code only. Its independent review, added in 1.15.0, starts one
+agent through the harness and has run live on Claude Code only
+([crucible-review-2026-12-11](../verification/crucible-review-2026-12-11.md));
+where a harness cannot start an agent, Crucible records `Review: not run`. `test` was
 added in 1.8.0; its activation probe has run live on Claude Code only, and on
 Codex and Cursor it is covered by static packaging checks. On Cursor Agent CLI with
 `--plugin-dir`, `/compforge:craft` entered Craft in a clean headless session; the

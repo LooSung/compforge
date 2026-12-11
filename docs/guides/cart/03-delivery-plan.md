@@ -51,6 +51,10 @@ Save output to: `docs/delivery-plan.md` (in your project)
 - Component: empty copy, quantity change, remove
 - Connected (manual): load the cart against the shop API; not an E2E suite
 
+## Review Focus
+- Quantity typed as `0` → the line is removed, as Discovery defines zero — test: component
+- The first load fails → the error state with retry shows, not the empty cart — test: component
+
 ## Review / Merge / Release
 - Review: 200 lines, one export, no `any`, no derived-in-effect
 - Rollback: revert the cart feature folder; API unchanged

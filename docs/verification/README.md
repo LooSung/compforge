@@ -12,6 +12,9 @@ Each release record includes:
 
 Records, newest first:
 
+- [`crucible-review-2026-12-11.md`](crucible-review-2026-12-11.md) — one
+  Crucible run with the independent review and a plan with a Review Focus:
+  what the reviewer was given, what it found, and what was not exercised.
 - [`ui-pattern-report-line-2026-12-08.md`](ui-pattern-report-line-2026-12-08.md)
   — the `UI Pattern:` lines in the completion report: the v1.14.1 baseline
   that drops them, three wordings of the fix, and Claude Code and Codex runs

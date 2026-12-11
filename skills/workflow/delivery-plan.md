@@ -25,9 +25,21 @@ Merge the existing design notes into **one execution plan**.
 - [ ] Separate page composition, feature folders, hooks, and the query layer
 - [ ] Break the implementation order into small steps
 - [ ] Test strategy: unit (hooks/pure), component (DOM), connected check if server data changed
+- [ ] Review Focus: inputs the contract implies that no test above names
 - [ ] Review checklist: file size, one export, state homes, accessibility
 - [ ] Draft commit/push/MR/release notes
 - [ ] Rollback or revert strategy
+
+## Review Focus
+
+A contract implies inputs that none of its examples show: an empty or very long
+value, a second click before the first answer, a failed or slow request, a
+screen reached by keyboard only. List the ones the test strategy does not name.
+Give each its expected result and the test that will hold it. An input whose
+result nobody has decided goes to Open Questions instead. With none, write
+`none — <why>`.
+
+Build and Test write these tests. Review checks that each one exists.
 
 ## Output
 
@@ -70,6 +82,9 @@ Save to `docs/delivery-plan.md` or `docs/<feature>/delivery-plan.md`:
 - Unit:
 - Component:
 - Connected (manual):
+
+## Review Focus
+- <input no test above names> → <expected result> — test: <level, name>
 
 ## Review / Merge / Release
 - Review checklist:

@@ -38,7 +38,7 @@ Discovery → Design → Delivery Plan → Skeleton → Implement → Test
 |---|---|---|
 | Discovery | 용어집, 사용자 플로우, 화면 목록, 열린 질문 | 코드 |
 | Design | 컴포넌트 트리, 상태 배치 표, API 계약 | 구현 |
-| Delivery Plan | 범위, 계약, 구현 순서, 테스트/릴리스 계획 | 코딩 |
+| Delivery Plan | 범위, 계약, 구현 순서, 테스트/릴리스 계획, Review Focus | 코딩 |
 | Skeleton | 기능 폴더, 타입 잡힌 빈 컴포넌트/훅 | 비즈니스 로직 |
 | Implement | 한 번에 기능 하나, 훅 먼저 | 여러 개 동시 |
 | Test | 훅 / 컴포넌트(DOM) | 테스트 없는 로직 훅 |
@@ -148,8 +148,11 @@ advisory 요청이면 구현하지 않는다.
 - **맡긴 순서대로 진행** — 사용자가 "순서대로 쭉"을 맡기면 세션 하나가 묶음 하나(따로 검증하고 문서로 남길 수 있는 가장 작은 단위)를 끝내고, 컨텍스트가 허락하면 다음 묶음으로 간다. 사용자가 정한 승인 지점(push, 병합, 트래커 변경)에서는 그대로 멈춘다.
 - **세션 여러 개** — 조정 세션 하나가 공유 브랜치·문서·트래커를 맡고, 나머지는 자기 워크트리에서만 쓴다. 파일마다 쓰는 세션은 하나다. Compforge가 세션이나 워크트리를 만들지는 않는다.
 - **장치로 강제** — 프롬프트에만 있는 규칙은 약속이다. 꼭 지켜야 하는 것은 훅, 권한 목록, 읽기 전용 에이전트로 막는다([하네스 가드레일](../guides/harness-guardrails.md)).
+- **만든 에이전트가 아닌 눈으로 한 번** — Crucible은 구현을 commit한 뒤, 이 세션의 맥락이 없는 새 에이전트 하나에게 Review를 맡긴다. 리뷰어는 읽기만 한다. P1·P2 지적 가운데 실패하는 테스트로 재현된 것만 따로 commit해 고치고, 다시 리뷰하지는 않는다. 프로젝트 `AGENTS.md`의 `Compforge independent review: off`로 끈다.
+- **계획에 Review Focus** — Delivery Plan에 계약이 암시하지만 테스트 전략에 없는 입력을 적고, 입력마다 기대 결과와 테스트를 붙인다. Review는 테스트 없는 입력을 P2로 본다.
+- **세 번 실패하면 멈춘다** — 버그 수정이 세 번 실패하면 네 번째를 시도하지 않는다. 구조를 다시 보고, 세 번의 시도를 보고한 뒤 묻는다.
 
-정본: `skills/workflow/gates.md`, `skills/workflow/long-run.md`.
+정본: `skills/workflow/gates.md`, `skills/workflow/long-run.md`, `skills/workflow/crucible.md`, `skills/workflow/delivery-plan.md`, `skills/playbooks/bug-fix.md`.
 
 ---
 
