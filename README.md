@@ -21,13 +21,20 @@ Works with **Claude Code**, **Codex CLI**, and **Cursor Agent CLI**.
 |---|---|---|
 | **Compforge** (this repo) | Frontend | TypeScript + React |
 | [OOPforge](https://github.com/LooSung/oopforge) | Backend | Java Spring · Python FastAPI · Kotlin Spring and TypeScript NestJS (experimental) |
-| [FuseForge](https://github.com/LooSung/fuseforge) | One feature across both | Coordinates Compforge + OOPforge (experimental) |
+| [FuseForge](https://github.com/LooSung/fuseforge) | Frontend, backend, or both | Start here: one set of commands that picks the right pack (experimental) |
 
 Each pack works on its own. In Claude Code, the `forge` marketplace offers all three.
 
 ## Install
 
-**Claude Code**, from the plugin marketplace (experimental):
+**New to Forge?** Start with [FuseForge](https://github.com/LooSung/fuseforge). In Claude Code, these two lines also install the other two packs:
+
+```text
+/plugin marketplace add LooSung/fuseforge
+/plugin install fuseforge@forge
+```
+
+To install only this pack, in Claude Code, from the plugin marketplace (experimental):
 
 ```text
 /plugin marketplace add LooSung/compforge
