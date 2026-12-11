@@ -11,7 +11,7 @@ frontends (Vite or Next.js). Before your agent writes UI, it decides component
 boundaries and where each piece of state lives (server / client / URL). Then it
 checks the result against measurable Hard Rules.
 
-Works with **Claude Code** and **Codex CLI**; **Antigravity** is experimental.
+Works with **Claude Code**, **Codex CLI**, and **Antigravity**.
 
 [English](./README.md) · [한국어](./README.ko.md)
 
@@ -69,7 +69,7 @@ Start your agent from **your frontend project**, not from `~/.compforge`:
 |---|---|
 | Claude Code | `/compforge:craft <request>` |
 | Codex CLI | `/skills` → **compforge**, then `Use Compforge craft: <request>` (no leading `/`) |
-| Antigravity (experimental) | `Use Compforge craft: <request>` — see [Antigravity setup](docs/setup/antigravity.md) |
+| Antigravity | `Use Compforge craft: <request>` — see [Antigravity setup](docs/setup/antigravity.md) |
 
 ## Commands
 

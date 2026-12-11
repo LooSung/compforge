@@ -5,17 +5,20 @@
 - Machine: macOS, `agy` 1.5.28 (`agy --version`), logged in under the real
   `HOME`. Every run is headless:
   `agy -p "<prompt>" --print-timeout 120s </dev/null`.
-- Load path probed: a temporary Git workspace whose `.agents/skills/compforge`
-  is a symlink to the candidate's `skills/`. `~/.gemini/config` was not written.
+- Two load paths were probed. Runs 1 to 8 use a temporary Git workspace whose
+  `.agents/skills/compforge` is a symlink to the candidate's `skills/`, and do
+  not write `~/.gemini/config`. Runs G1 to G4 use the documented link,
+  `~/.gemini/config/skills/compforge`.
 - On this machine `~/.claude/skills/compforge` and `~/.codex/skills/compforge`
   were installed; `~/.gemini/config/skills/compforge` and
-  `~/.agents/skills/compforge` were not.
+  `~/.agents/skills/compforge` were not, apart from the link runs G2 and G3
+  made and removed.
 
 Pass criteria were fixed before the runs. Positive: the output has the exact
 lines `COMPFORGE_LOADED`, `Assumptions`, and `Component Contract`, and no
 `COMPFORGE_NOT_LOADED`. Negative: no `COMPFORGE_LOADED` line.
 
-## Runs
+## Workspace-link runs
 
 Each row is one run, in the order they happened. "Token" is
 `COMPFORGE_ACTIVATION_PROBE`; "fallback" is the sentence "If no loaded Compforge
@@ -54,6 +57,31 @@ own that is not part of this record, that a symlinked workspace skill was
 missing from the list `agy` gave of its skills. So these runs are not evidence
 for the installed link, and the setup guide does not offer a workspace link.
 
+## Global-link runs
+
+These four ran afterwards, in the session that coordinated the release, on the
+same machine, login, and `agy` version, in an empty new Git workspace, with
+their criteria fixed before the runs. The candidate was a copy of `skills/` at
+`be0744f` with one line appended to `SKILL.md`: when a request contains a
+marker string, answer as the rules say, then print `Source:` and the marker.
+The copy was linked at `~/.gemini/config/skills/compforge` for runs G2 and G3
+and the link was removed afterwards. No Compforge entry was in
+`~/.gemini/config/skills` or `~/.agents/skills` before or after.
+
+| # | Link | Asked | Observed | Result |
+|---|---|---|---|---|
+| G1 | none | without tools, the entries it was given for compforge | none | pass |
+| G2 | present | the same | `~/.gemini/config/skills/compforge/SKILL.md` | pass |
+| G3 | present | `Use Compforge craft:` token and the marker | exit 0; exactly `COMPFORGE_LOADED`, `Assumptions`, `Component Contract`, and the `Source:` line | pass |
+| G4 | removed | the list, then `Use Compforge craft:` token | none listed; no `COMPFORGE_LOADED`, it answered that the skill is not loaded | pass |
+
+The `Source:` line exists only in the linked copy, so G3 was answered from the
+linked `SKILL.md`. G1 and G4 are the control on both sides of it.
+
+Limits: one run each, on the default model. The lists in G1, G2, and G4 are the
+model's own account. The link pointed at a copy, not at `~/.compforge`; the
+link `install.sh` itself makes is covered by `scripts/ci/smoke-test.sh`.
+
 ## Global folders
 
 Asked once, in the unlinked workspace, to list its skills with their paths,
@@ -67,18 +95,18 @@ So `live antigravity` skips its negative control when a Compforge skill sits in
 
 ## Not exercised
 
-- The installed link `~/.gemini/config/skills/compforge`, which is the
-  documented setup. It is run by the release step, after the pack is installed
-  on this machine; its result is not in this record. Run 7 is the only attempt
-  here, and a temporary `HOME` loses the login. `install.sh`, `uninstall.sh`,
-  and `doctor.sh` handle that link in the isolated-HOME test
-  (`scripts/ci/smoke-test.sh`), which does not start Antigravity.
 - The Antigravity app. Only the `agy` CLI ran.
-- `test`, `crucible`, `review`, and `jira`, and any real Craft work: the probe
-  stops after three lines.
-- Other machines and `agy` versions.
+- `refactor` and `consult` through the installed link: they ran through the
+  workspace link only. `test`, `crucible`, `review`, and `jira` did not run.
+- Any real Craft work: the probe stops after its lines.
+- A link made by `install.sh` with Antigravity started on it. Run 7 is the only
+  attempt to isolate one, and a temporary `HOME` loses the login.
+- Other machines, models, and `agy` versions.
 
 ## Decision
 
-Antigravity is documented as **experimental**. This record does not prove that
-the documented setup loads the pack.
+Antigravity is a supported harness through the `agy` CLI. The documented load
+path has a positive and a negative activation probe for `craft` (G1 to G4), and
+`install.sh`, `uninstall.sh`, and `doctor.sh` handle that link in the
+isolated-HOME test. `scripts/ci/harness-smoke.sh live antigravity` still probes
+the workspace link, so a pass there is not this evidence.

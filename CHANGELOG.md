@@ -11,7 +11,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ### Added
 
-- **Antigravity 지원 (실험)** — 설치 스크립트가 `~/.gemini/config`가 있거나 `INSTALL_ANTIGRAVITY=1`이면 `~/.gemini/config/skills/compforge` 링크를 만들고, uninstall·doctor도 그 링크를 다룬다. 앱과 `agy` CLI가 같은 설정을 읽으며 호출은 `Use Compforge craft: …`다. 설치된 전역 링크가 실제로 팩을 로드하는지는 이 변경에서 확인하지 못했다. `agy` 1.5.28에서 후보를 워크스페이스에 링크해 돌린 프로브는 `craft`·`refactor`·`consult`에서 응답했지만, 스킬로 로드된 것인지 파일을 읽은 것인지 가리지 못한다. 실패한 첫 프로브와 그 한계까지 `docs/verification/antigravity-2026-12-11.md`에 적었다. 설정은 `docs/setup/antigravity.md`, 라이브 검사는 `harness-smoke.sh live antigravity`.
+- **Antigravity 지원** — 설치 스크립트가 `~/.gemini/config`가 있거나 `INSTALL_ANTIGRAVITY=1`이면 `~/.gemini/config/skills/compforge` 링크를 만들고, uninstall·doctor도 그 링크를 다룬다. 앱과 `agy` CLI가 같은 설정을 읽으며 호출은 `Use Compforge craft: …`다. 실측은 `agy` 1.5.28에서 그 전역 링크로 `craft` 활성화 프로브가 통과하고, 링크를 만들기 전과 지운 뒤에는 로드되지 않은 것까지다. `refactor`·`consult`는 워크스페이스 링크로만 응답해 스킬 로드의 증거가 못 되고, 나머지 명령과 앱은 실행하지 않았다. 실패한 첫 프로브를 포함한 전체 기록은 `docs/verification/antigravity-2026-12-11.md`, 설정은 `docs/setup/antigravity.md`, 라이브 검사는 `harness-smoke.sh live antigravity`(워크스페이스 링크만 확인).
 
 ## [1.15.0] - 2026-12-11
 

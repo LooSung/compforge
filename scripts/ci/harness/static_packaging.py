@@ -223,10 +223,6 @@ def check_antigravity_link(root: Path) -> None:
     harness = (root / "scripts/ci/harness-smoke.sh").read_text(encoding="utf-8")
     if "antigravity) live_antigravity ;;" not in harness:
         raise SystemExit("harness-smoke.sh has no live antigravity mode")
-    if "experimental" not in (
-        root / "docs/setup/antigravity.md"
-    ).read_text(encoding="utf-8"):
-        raise SystemExit("docs/setup/antigravity.md must say the path is experimental")
 
 
 SPEC_FRONTMATTER_KEYS = {

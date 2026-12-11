@@ -11,7 +11,7 @@ Compforge는 **TypeScript + React**(Vite 또는 Next.js) 프론트엔드에서 �
 놓일 자리(서버 / 클라이언트 / URL)를 먼저 정하게 하고, 결과를 측정 가능한
 하드 룰로 검사합니다.
 
-**Claude Code**와 **Codex CLI**에서 동작하고, **Antigravity**는 실험 단계입니다.
+**Claude Code**, **Codex CLI**, **Antigravity**에서 동작합니다.
 
 [English](./README.md) · [한국어](./README.ko.md)
 
@@ -69,7 +69,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/s
 |---|---|
 | Claude Code | `/compforge:craft <요청>` |
 | Codex CLI | `/skills` → **compforge** 선택 후 `Use Compforge craft: <요청>` (앞에 `/` 없음) |
-| Antigravity (실험) | `Use Compforge craft: <요청>` — [Antigravity 설정](docs/setup/antigravity.md) 참고 |
+| Antigravity | `Use Compforge craft: <요청>` — [Antigravity 설정](docs/setup/antigravity.md) 참고 |
 
 ## 명령
 

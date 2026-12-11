@@ -7,8 +7,8 @@ configuration, so one link serves both.
 Antigravity installs **skills only** — not Claude Code `commands/`. The string
 `/compforge:craft` is not an Antigravity command.
 
-This path is **experimental**. What ran and what did not:
-[Antigravity verification](../verification/antigravity-2026-12-11.md).
+Verified with the `agy` CLI; the app has not been run. What ran and what did
+not: [Antigravity verification](../verification/antigravity-2026-12-11.md).
 
 ## Install
 

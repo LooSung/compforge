@@ -31,13 +31,13 @@ positive live probes passed, but a clean negative control is still pending
 one Claude Code path, not both: the symlinks and the plugin register the same
 commands.
 
-The Antigravity path is **experimental**. The installed
-`~/.gemini/config/skills/compforge` link is covered by the isolated-HOME install
-test and static checks; no live probe of it is recorded. On `agy` 1.5.28 the
-activation probe answered for `craft`, `refactor`, and `consult` with the
-candidate linked into a workspace and did not answer without the link, which
-is inconclusive about skill loading. The Antigravity app, and `test`,
-`crucible`, `review`, and `jira` on Antigravity, have not run
+On Antigravity, `craft` loaded live through the
+`~/.gemini/config/skills/compforge` link on `agy` 1.5.28, with a control before
+the link was made and after it was removed. The link `install.sh` makes is
+covered by the isolated-HOME install test. `refactor` and `consult` answered
+only with the candidate linked into a workspace, which is inconclusive about
+skill loading; `test`, `crucible`, `review`, and `jira` have not run there.
+The Antigravity app has not been run: only the CLI has
 ([antigravity-2026-12-11](../verification/antigravity-2026-12-11.md)).
 
 `/compforge:craft` is Claude Code's default installed slash command. Refactor,
@@ -62,7 +62,7 @@ root reported by a uniquely named temporary command, so an older installed
 command cannot satisfy the candidate check. It never rewrites installed Claude
 or Codex links. Codex uses an isolated temporary `CODEX_HOME`. Antigravity
 links the candidate into a temporary workspace and never writes
-`~/.gemini/config`. Its prompts carry the token alone and its control passes
+`~/.gemini/config`, so it does not probe the installed link. Its prompts carry the token alone and its control passes
 when an unlinked workspace does not print `COMPFORGE_LOADED`; the control is
 skipped when a Compforge skill is installed under `~/.gemini/config/skills` or
 `~/.agents/skills`, because `agy` loads those folders in every workspace. No provider

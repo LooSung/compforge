@@ -13,9 +13,9 @@ Each release record includes:
 Records, newest first:
 
 - [`antigravity-2026-12-11.md`](antigravity-2026-12-11.md) — Antigravity
-  (`agy` 1.5.28) with the candidate linked into a workspace: the probe that
-  failed, the runs that passed, why they are inconclusive about skill loading,
-  and the installed global link that was not probed.
+  (`agy` 1.5.28): `craft` through the documented global link with a control
+  before and after, and the earlier workspace-link runs, one of them failed,
+  that are inconclusive about skill loading.
 - [`crucible-review-2026-12-11.md`](crucible-review-2026-12-11.md) — one
   Crucible run with the independent review and a plan with a Review Focus:
   what the reviewer was given, what it found, and what was not exercised.

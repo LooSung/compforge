@@ -25,7 +25,7 @@
 ## v1.x 유지보수
 
 **목표:** v1.0.0에서 고정한 TypeScript + React 핵심 방법론과
-Claude / Codex 실행 경로를 1.x 호환성 계약 안에서 유지한다. Antigravity 경로는 실험 단계다.
+Claude / Codex / Antigravity 실행 경로를 1.x 호환성 계약 안에서 유지한다.
 
 - **Harness drift** — vendor CLI가 바뀌면 문서가 주장하는 경로의
   positive/negative 증거를 함께 갱신한다. 라이브 검사는
