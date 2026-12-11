@@ -29,7 +29,7 @@ Claude Code:
 /compforge:craft Start Discovery for the cart screen. No code yet.
 ```
 
-Codex는 `Use Compforge craft: …` (`/` 없이). 단계 목록과 예시 산출물은
+Codex와 Antigravity는 `Use Compforge craft: …` (`/` 없이). 단계 목록과 예시 산출물은
 영어 정본 [README.md](./README.md)에 있다.
 
 ---

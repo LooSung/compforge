@@ -9,6 +9,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 - **Cursor Agent CLI 지원** — `.cursor-plugin/`, `docs/setup/cursor.md`, `harness-smoke.sh live cursor`와 그 self-test, doctor·lint·static packaging의 Cursor 검사, README·지원 범위·스킬 라우팅의 Cursor 호출 안내를 지웠다. 지원 하니스는 Claude Code와 Codex CLI다. 과거 Cursor 검증·proof·릴리스 기록은 그대로 두었고, proof 실행기(`scripts/proof/run-comparison.sh`)는 공개된 결과를 만든 도구라 바꾸지 않았다. `.cursor-plugin/plugin.json`이 없어지므로 이 파일을 요구하던 이전 FuseForge의 전문 팩 검사는 이 버전을 호환되지 않는 팩으로 본다. FuseForge를 함께 올려야 한다.
 
+### Added
+
+- **Antigravity 지원 (실험)** — 설치 스크립트가 `~/.gemini/config`가 있거나 `INSTALL_ANTIGRAVITY=1`이면 `~/.gemini/config/skills/compforge` 링크를 만들고, uninstall·doctor도 그 링크를 다룬다. 앱과 `agy` CLI가 같은 설정을 읽으며 호출은 `Use Compforge craft: …`다. 설치된 전역 링크가 실제로 팩을 로드하는지는 이 변경에서 확인하지 못했다. `agy` 1.5.28에서 후보를 워크스페이스에 링크해 돌린 프로브는 `craft`·`refactor`·`consult`에서 응답했지만, 스킬로 로드된 것인지 파일을 읽은 것인지 가리지 못한다. 실패한 첫 프로브와 그 한계까지 `docs/verification/antigravity-2026-12-11.md`에 적었다. 설정은 `docs/setup/antigravity.md`, 라이브 검사는 `harness-smoke.sh live antigravity`.
+
 ## [1.15.0] - 2026-12-11
 
 Crucible이 Build 뒤에 새 에이전트의 리뷰를 한 번 받는다. 계획에는 Review Focus가 생겼고, bug-fix는 수정이 세 번 실패하면 멈춘다.

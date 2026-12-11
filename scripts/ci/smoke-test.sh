@@ -18,9 +18,11 @@ cyan "HOME=$TMP_HOME"
 cyan "==> explicit zero does not force-install into a clean HOME"
 ZERO_HOME="$TMP_HOME/zero-home"
 mkdir -p "$ZERO_HOME"
-HOME="$ZERO_HOME" INSTALL_CLAUDE=0 INSTALL_CODEX=0 "$SETUP_DIR/install.sh"
+HOME="$ZERO_HOME" INSTALL_CLAUDE=0 INSTALL_CODEX=0 INSTALL_ANTIGRAVITY=0 \
+  "$SETUP_DIR/install.sh"
 test ! -e "$ZERO_HOME/.claude/skills/compforge"
 test ! -e "$ZERO_HOME/.codex/skills/compforge"
+test ! -e "$ZERO_HOME/.gemini/config/skills/compforge"
 
 cyan "==> one explicit harness does not enable another"
 CODEX_HOME_ONLY="$TMP_HOME/codex-only"
@@ -28,9 +30,24 @@ mkdir -p "$CODEX_HOME_ONLY"
 HOME="$CODEX_HOME_ONLY" INSTALL_CLAUDE=0 INSTALL_CODEX=1 "$SETUP_DIR/install.sh"
 test ! -e "$CODEX_HOME_ONLY/.claude/skills/compforge"
 test -L "$CODEX_HOME_ONLY/.codex/skills/compforge"
+test ! -e "$CODEX_HOME_ONLY/.gemini/config/skills/compforge"
+
+ANTIGRAVITY_HOME_ONLY="$TMP_HOME/antigravity-only"
+mkdir -p "$ANTIGRAVITY_HOME_ONLY"
+HOME="$ANTIGRAVITY_HOME_ONLY" INSTALL_ANTIGRAVITY=1 "$SETUP_DIR/install.sh"
+test ! -e "$ANTIGRAVITY_HOME_ONLY/.claude/skills/compforge"
+test ! -e "$ANTIGRAVITY_HOME_ONLY/.codex/skills/compforge"
+test -L "$ANTIGRAVITY_HOME_ONLY/.gemini/config/skills/compforge"
+
+cyan "==> an existing ~/.gemini/config is detected without a flag"
+DETECTED_HOME="$TMP_HOME/antigravity-detected"
+mkdir -p "$DETECTED_HOME/.gemini/config"
+HOME="$DETECTED_HOME" "$SETUP_DIR/install.sh"
+test -f "$DETECTED_HOME/.gemini/config/skills/compforge/SKILL.md"
+test ! -e "$DETECTED_HOME/.claude/skills/compforge"
 
 cyan "==> invalid install flags are rejected"
-for name in INSTALL_CLAUDE INSTALL_CODEX; do
+for name in INSTALL_CLAUDE INSTALL_CODEX INSTALL_ANTIGRAVITY; do
   if HOME="$TMP_HOME/invalid-$name" env "$name=yes" "$SETUP_DIR/install.sh" \
     >"$TMP_HOME/invalid-$name.log" 2>&1; then
     printf "FAIL install accepted %s=yes\n" "$name" >&2
@@ -42,8 +59,9 @@ done
 export HOME="$TMP_HOME"
 export INSTALL_CLAUDE=1
 export INSTALL_CODEX=1
+export INSTALL_ANTIGRAVITY=1
 
-mkdir -p "$HOME/.claude" "$HOME/.codex"
+mkdir -p "$HOME/.claude" "$HOME/.codex" "$HOME/.gemini/config"
 
 "$SETUP_DIR/install.sh"
 "$SETUP_DIR/doctor.sh"
@@ -52,6 +70,8 @@ test -L "$HOME/.claude/skills/compforge"
 test -L "$HOME/.claude/commands/compforge"
 test -L "$HOME/.codex/skills/compforge"
 test -f "$HOME/.codex/skills/compforge/SKILL.md"
+test -L "$HOME/.gemini/config/skills/compforge"
+test -f "$HOME/.gemini/config/skills/compforge/SKILL.md"
 
 actual_skills="$(readlink "$HOME/.claude/skills/compforge")"
 if [ "$actual_skills" != "$PACK_DIR/skills" ]; then
@@ -85,6 +105,7 @@ cyan "==> scripts/setup/install.sh update"
 
 test -L "$HOME/.claude/skills/compforge"
 test -f "$HOME/.codex/skills/compforge/SKILL.md"
+test -f "$HOME/.gemini/config/skills/compforge/SKILL.md"
 
 cyan "==> scripts/setup/uninstall.sh"
 "$SETUP_DIR/uninstall.sh"
@@ -92,6 +113,7 @@ cyan "==> scripts/setup/uninstall.sh"
 test ! -e "$HOME/.claude/skills/compforge"
 test ! -e "$HOME/.claude/commands/compforge"
 test ! -e "$HOME/.codex/skills/compforge"
+test ! -e "$HOME/.gemini/config/skills/compforge"
 
 cyan "==> preserve unrelated symlink"
 mkdir -p "$HOME/other-skills" "$HOME/.codex/skills"

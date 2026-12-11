@@ -26,6 +26,9 @@ Harness folder names are packaging adapters, not alternate skill roots:
 
 ~/.codex/skills/compforge/SKILL.md
   → {pack}/skills/SKILL.md
+
+~/.gemini/config/skills/compforge/SKILL.md
+  → {pack}/skills/SKILL.md
 ```
 
 Stable paths and compatibility boundaries are defined in

@@ -6,8 +6,8 @@
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/scripts/setup/bootstrap.sh)"
 ```
 
-The bootstrap clones or updates `~/.compforge` and installs detected Claude Code
-and Codex links.
+The bootstrap clones or updates `~/.compforge` and installs detected Claude Code,
+Codex, and Antigravity links.
 
 ## Claude Code plugin marketplace (experimental)
 
@@ -32,8 +32,8 @@ chmod +x scripts/setup/*.sh
 
 Canonical install paths and invocation contracts live in
 [support scope](../reference/support-scope.md#canonical-harness-paths).
-Harness-specific controls live in the [Claude Code](claude-code.md) and
-[Codex](codex.md) guides.
+Harness-specific controls live in the [Claude Code](claude-code.md),
+[Codex](codex.md), and [Antigravity](antigravity.md) guides.
 
 ## Update
 
@@ -65,7 +65,8 @@ Run these commands from `~/.compforge`:
 From a development checkout, doctor checks that checkout's structure but
 validates links against `$COMPFORGE_HOME` or `~/.compforge`; another valid pack
 warns, while a non-pack target fails. Verify activation with the relevant
-harness guide: [Claude Code](claude-code.md) · [Codex](codex.md).
+harness guide: [Claude Code](claude-code.md) · [Codex](codex.md) ·
+[Antigravity](antigravity.md).
 
 ## Remove
 
@@ -73,4 +74,5 @@ harness guide: [Claude Code](claude-code.md) · [Codex](codex.md).
 ./scripts/setup/uninstall.sh
 ```
 
-This removes only managed Claude and Codex links that still point at this pack.
+This removes only managed Claude, Codex, and Antigravity links that still point
+at this pack.

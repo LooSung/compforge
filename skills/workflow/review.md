@@ -114,8 +114,8 @@ Pick the `Next` command by what the fix changes:
 - **refactor** — structure only, behavior unchanged: boundaries, naming,
   narration comments, duplication.
 
-Write the request in the author's words so it runs as written; on Codex
-write `Use Compforge <command>: …` instead. A finding with no code fix,
+Write the request in the author's words so it runs as written; on Codex or
+Antigravity write `Use Compforge <command>: …` instead. A finding with no code fix,
 such as a scope question for the author, gets no `Next` line.
 
 ## Report

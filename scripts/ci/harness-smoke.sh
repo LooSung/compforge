@@ -144,9 +144,72 @@ live_codex() {
   assert_negative "$negative"
 }
 
+run_antigravity() {
+  local workspace="$1"
+  local output="$2"
+  local prompt="$3"
+  (
+    cd "$workspace"
+    run_timed agy -p "$prompt" \
+      --print-timeout "${COMPFORGE_AGY_PRINT_TIMEOUT:-120s}" </dev/null >"$output"
+  )
+}
+
+live_antigravity() {
+  require_command agy
+  require_command git
+  agy --version >&2
+  local run_dir linked_workspace clean_workspace negative name leaked_skill
+  run_dir="$(mktemp -d)"
+  TEMP_DIRS+=("$run_dir")
+  linked_workspace="$run_dir/linked"
+  clean_workspace="$run_dir/clean"
+  negative="$run_dir/antigravity-negative.txt"
+  # Each workspace is its own repository, so nothing above it is searched for
+  # .agents/. The link stays inside the workspace: the candidate is probed
+  # without touching ~/.gemini/config. A pass shows the candidate answered the
+  # probe, not that Antigravity registered it as a skill.
+  mkdir -p "$linked_workspace/.agents/skills" "$clean_workspace"
+  git -C "$linked_workspace" init -q
+  git -C "$clean_workspace" init -q
+  ln -s "$PACK_DIR/skills" "$linked_workspace/.agents/skills/compforge"
+  # Every prompt carries the token alone. With the fallback sentence of
+  # NEGATIVE_PROBE, agy answered COMPFORGE_NOT_LOADED in the linked workspace
+  # (docs/verification/antigravity-2026-12-11.md).
+  for name in craft refactor consult; do
+    probe_step "Antigravity workspace-skill $name positive"
+    run_antigravity "$linked_workspace" "$run_dir/antigravity-$name.txt" \
+      "Use Compforge $name: $ACTIVATION_TOKEN"
+  done
+  if leaked_skill="$(antigravity_global_compforge_skill)"; then
+    yellow "SKIP Antigravity negative control: agy reads $leaked_skill in every workspace"
+    yellow "SKIP the positives below still hold; for negative-control evidence re-run after scripts/setup/uninstall.sh"
+  else
+    probe_step "Antigravity isolated negative"
+    run_antigravity "$clean_workspace" "$negative" \
+      "Use Compforge craft: $ACTIVATION_TOKEN"
+  fi
+  if [ -n "${COMPFORGE_HARNESS_OUT:-}" ]; then
+    mkdir -p "$COMPFORGE_HARNESS_OUT"
+    for name in craft refactor consult; do
+      cp "$run_dir/antigravity-$name.txt" \
+        "$COMPFORGE_HARNESS_OUT/antigravity-$name.txt"
+    done
+    if [ -f "$negative" ]; then
+      cp "$negative" "$COMPFORGE_HARNESS_OUT/antigravity-negative.txt"
+    fi
+  fi
+  for name in craft refactor consult; do
+    assert_positive "$run_dir/antigravity-$name.txt"
+  done
+  if [ -f "$negative" ]; then
+    assert_unlinked_negative "$negative"
+  fi
+}
+
 usage() {
   echo "Usage: $0 static|assert-positive FILE|assert-negative FILE|live HARNESS"
-  echo "HARNESS: claude, codex, or all"
+  echo "HARNESS: claude, codex, antigravity, or all"
 }
 
 case "${1:-}" in
@@ -163,9 +226,11 @@ case "${1:-}" in
     case "${2:-}" in
       claude) live_claude ;;
       codex) live_codex ;;
+      antigravity) live_antigravity ;;
       all)
         live_claude
         live_codex
+        live_antigravity
         ;;
       *) usage; exit 2 ;;
     esac

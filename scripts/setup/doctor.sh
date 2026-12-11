@@ -157,6 +157,7 @@ check_file ".codex-plugin/plugin.json"
 cyan "--- Harness commands"
 check_command "claude"
 check_command "codex"
+check_command "agy"
 
 cyan "--- Installed links"
 if ! compforge_is_pack_dir "$INSTALLED_PACK_DIR"; then
@@ -167,7 +168,7 @@ fi
 check_link "Claude skills" "$HOME/.claude/skills/compforge" "$INSTALLED_PACK_DIR/skills"
 check_link "Claude commands" "$HOME/.claude/commands/compforge" "$INSTALLED_PACK_DIR/commands"
 check_link "Codex skills" "$HOME/.codex/skills/compforge" "$INSTALLED_PACK_DIR/skills"
-
+check_link "Antigravity skills" "$HOME/.gemini/config/skills/compforge" "$INSTALLED_PACK_DIR/skills"
 
 if [ "$FAILED" -eq 0 ]; then
   green "==> doctor complete: no critical issues"

@@ -79,7 +79,8 @@ When touching an example, run `npm ci` and `npm run check` in its folder.
   budget is a reviewed decision in the same diff: say what the added text is
   worth, or remove something else.
 - Do not claim a harness integration works until documented setup and a
-  clean-session smoke prove it.
+  clean-session smoke prove it. Antigravity is experimental until its installed
+  link has that proof; read `docs/verification/antigravity-2026-12-11.md` first.
 - Effect claims need a published pair in `docs/proof/results/`. Publish
   unfavourable runs too, and say so when a measure changed after seeing data.
 - When changing install behavior, verify with a clean temporary `HOME`. Add no

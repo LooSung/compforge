@@ -35,5 +35,6 @@ rm_link() {
 rm_link "$HOME/.claude/skills/compforge" "$PACK_DIR/skills"
 rm_link "$HOME/.claude/commands/compforge" "$PACK_DIR/commands"
 rm_link "$HOME/.codex/skills/compforge" "$PACK_DIR/skills"
+rm_link "$HOME/.gemini/config/skills/compforge" "$PACK_DIR/skills"
 
 green "==> Uninstall complete."

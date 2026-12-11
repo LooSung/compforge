@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 #
 # Compforge installer
-# Symlinks Compforge into detected Claude Code / Codex CLI config directories.
+# Symlinks Compforge into detected Claude Code / Codex CLI / Antigravity
+# config directories.
 #
 # Environment overrides:
-#   INSTALL_CLAUDE=1 INSTALL_CODEX=1 ./scripts/setup/install.sh
+#   INSTALL_CLAUDE=1 INSTALL_CODEX=1 INSTALL_ANTIGRAVITY=1 ./scripts/setup/install.sh
 #
 # Usage:
 #   ./scripts/setup/install.sh             Install (skip existing links)
@@ -33,6 +34,7 @@ Usage:
 Environment:
   INSTALL_CLAUDE=0|1  Set 1 to install even when ~/.claude is missing
   INSTALL_CODEX=0|1   Set 1 to install even when ~/.codex is missing
+  INSTALL_ANTIGRAVITY=0|1  Set 1 to install even when ~/.gemini/config is missing
 USAGE
 }
 
@@ -64,7 +66,7 @@ parse_args() {
 
 validate_environment() {
   local name value
-  for name in INSTALL_CLAUDE INSTALL_CODEX; do
+  for name in INSTALL_CLAUDE INSTALL_CODEX INSTALL_ANTIGRAVITY; do
     value="${!name:-0}"
     case "$value" in
       0|1) ;;
@@ -137,6 +139,10 @@ do_install() {
     link_path "$PACK_DIR/skills" "$HOME/.codex/skills/compforge"
   fi
 
+  if [ -d "$HOME/.gemini/config" ] || [ "${INSTALL_ANTIGRAVITY:-0}" = 1 ]; then
+    cyan "--- Antigravity detected"
+    link_path "$PACK_DIR/skills" "$HOME/.gemini/config/skills/compforge"
+  fi
 }
 
 parse_args "$@"

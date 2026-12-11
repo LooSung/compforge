@@ -95,6 +95,8 @@ def check_required_paths(root: Path) -> None:
         "docs/reference/path-convention.md",
         "docs/setup/claude-code.md",
         "docs/setup/codex.md",
+        "docs/setup/antigravity.md",
+        "docs/verification/antigravity-2026-12-11.md",
     ]
     for relative in required:
         if not (root / relative).is_file():
@@ -200,6 +202,33 @@ def check_required_paths(root: Path) -> None:
             raise SystemExit(f"skills/SKILL.md missing Review route: {marker}")
 
 
+ANTIGRAVITY_LINK = ".gemini/config/skills/compforge"
+
+
+def check_antigravity_link(root: Path) -> None:
+    """Antigravity has no manifest: the link path is its whole packaging."""
+    for relative in (
+        "scripts/setup/install.sh",
+        "scripts/setup/uninstall.sh",
+        "scripts/setup/doctor.sh",
+        "scripts/ci/smoke-test.sh",
+        "docs/setup/antigravity.md",
+        "docs/reference/support-scope.md",
+    ):
+        if ANTIGRAVITY_LINK not in (root / relative).read_text(encoding="utf-8"):
+            raise SystemExit(f"{relative} does not name the Antigravity skill link")
+    install = (root / "scripts/setup/install.sh").read_text(encoding="utf-8")
+    if "INSTALL_ANTIGRAVITY" not in install:
+        raise SystemExit("install.sh does not accept INSTALL_ANTIGRAVITY")
+    harness = (root / "scripts/ci/harness-smoke.sh").read_text(encoding="utf-8")
+    if "antigravity) live_antigravity ;;" not in harness:
+        raise SystemExit("harness-smoke.sh has no live antigravity mode")
+    if "experimental" not in (
+        root / "docs/setup/antigravity.md"
+    ).read_text(encoding="utf-8"):
+        raise SystemExit("docs/setup/antigravity.md must say the path is experimental")
+
+
 SPEC_FRONTMATTER_KEYS = {
     "name", "description", "license", "compatibility", "metadata", "allowed-tools",
 }
@@ -236,6 +265,7 @@ def main() -> None:
     check_stability(root)
     check_spec_frontmatter(root)
     check_required_paths(root)
+    check_antigravity_link(root)
     print("PASS static harness packaging")
 
 

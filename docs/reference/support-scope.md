@@ -23,12 +23,22 @@ The three todo apps are executable references, not product boilerplates.
 | Claude Code | `~/.claude/skills/compforge` and `~/.claude/commands/compforge` symlinks | `/compforge:craft …` (default); `/compforge:refactor …`; `/compforge:consult …`; `/compforge:test …`; `/compforge:crucible …`; `/compforge:review …`; `/compforge:jira …` |
 | Claude Code | `forge` plugin marketplace: `/plugin marketplace add LooSung/compforge`, then `/plugin install compforge@forge` | same slash commands |
 | Codex CLI | `~/.codex/skills/compforge` symlink | select `compforge`, then `Use Compforge craft: …` (default); `refactor: …`; `consult: …`; `test: …`; `crucible: …`; `review: …`; `jira: …` |
+| Antigravity (app and `agy` CLI) | `~/.gemini/config/skills/compforge` symlink | `Use Compforge craft: …` (default); the same command names as Codex |
 
 The marketplace path is **experimental**: install, update, removal, and
 positive live probes passed, but a clean negative control is still pending
 ([marketplace-2026-11-19](../verification/marketplace-2026-11-19.md)). Use
 one Claude Code path, not both: the symlinks and the plugin register the same
 commands.
+
+The Antigravity path is **experimental**. The installed
+`~/.gemini/config/skills/compforge` link is covered by the isolated-HOME install
+test and static checks; no live probe of it is recorded. On `agy` 1.5.28 the
+activation probe answered for `craft`, `refactor`, and `consult` with the
+candidate linked into a workspace and did not answer without the link, which
+is inconclusive about skill loading. The Antigravity app, and `test`,
+`crucible`, `review`, and `jira` on Antigravity, have not run
+([antigravity-2026-12-11](../verification/antigravity-2026-12-11.md)).
 
 `/compforge:craft` is Claude Code's default installed slash command. Refactor,
 Consult, Test, Crucible, Review, and Jira are additional installed commands.
@@ -50,7 +60,12 @@ isolated negative control must report `COMPFORGE_NOT_LOADED`. Claude loads the
 candidate checkout with a session-only `--plugin-dir` and verifies the plugin
 root reported by a uniquely named temporary command, so an older installed
 command cannot satisfy the candidate check. It never rewrites installed Claude
-or Codex links. Codex uses an isolated temporary `CODEX_HOME`. No provider
+or Codex links. Codex uses an isolated temporary `CODEX_HOME`. Antigravity
+links the candidate into a temporary workspace and never writes
+`~/.gemini/config`. Its prompts carry the token alone and its control passes
+when an unlinked workspace does not print `COMPFORGE_LOADED`; the control is
+skipped when a Compforge skill is installed under `~/.gemini/config/skills` or
+`~/.agents/skills`, because `agy` loads those folders in every workspace. No provider
 credential is stored in the repository.
 
 ## Automated evidence

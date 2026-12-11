@@ -11,7 +11,7 @@ Compforge는 **TypeScript + React**(Vite 또는 Next.js) 프론트엔드에서 �
 놓일 자리(서버 / 클라이언트 / URL)를 먼저 정하게 하고, 결과를 측정 가능한
 하드 룰로 검사합니다.
 
-**Claude Code**와 **Codex CLI**에서 동작합니다.
+**Claude Code**와 **Codex CLI**에서 동작하고, **Antigravity**는 실험 단계입니다.
 
 [English](./README.md) · [한국어](./README.ko.md)
 
@@ -45,14 +45,14 @@ Compforge는 **TypeScript + React**(Vite 또는 Next.js) 프론트엔드에서 �
 플러그인 파일은 프로젝트 밖에 있으므로 한 번 읽기 허용이 필요합니다:
 [읽기 권한](docs/setup/claude-code.md#plugin-marketplace-experimental).
 
-**Codex CLI**, 또는 플러그인 없이 Claude Code를 쓸 때는 설치 스크립트로:
+**Codex CLI**나 **Antigravity**, 또는 플러그인 없이 Claude Code를 쓸 때는 설치 스크립트로:
 
 ```bash
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/scripts/setup/bootstrap.sh)"
 ```
 
-스크립트는 `~/.compforge`를 clone하고 Claude Code와 Codex에 연결합니다. 하니스마다
-한 가지 경로만 쓰고, 에이전트를 재시작하세요.
+스크립트는 `~/.compforge`를 clone하고 Claude Code, Codex, Antigravity에 연결합니다.
+하니스마다 한 가지 경로만 쓰고, 에이전트를 재시작하세요.
 릴리스 고정 설치, 업데이트, 제거: [설치 가이드](docs/setup/install.md).
 
 ## 사용
@@ -69,6 +69,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/s
 |---|---|
 | Claude Code | `/compforge:craft <요청>` |
 | Codex CLI | `/skills` → **compforge** 선택 후 `Use Compforge craft: <요청>` (앞에 `/` 없음) |
+| Antigravity (실험) | `Use Compforge craft: <요청>` — [Antigravity 설정](docs/setup/antigravity.md) 참고 |
 
 ## 명령
 
@@ -154,7 +155,7 @@ import 경계 린트와 PR 차단 체크를 설치합니다. 저장소만 clone�
 - [예제](examples/README.md): 같은 todo 앱을 세 스택으로
 - [장바구니 워크스루](docs/guides/cart/README.ko.md): 실제 화면 하나로 Discovery → Test
 - 설정: [Claude Code](docs/setup/claude-code.md) · [Codex](docs/setup/codex.md) ·
-  [설치·업데이트·제거](docs/setup/install.md)
+  [Antigravity](docs/setup/antigravity.md) · [설치·업데이트·제거](docs/setup/install.md)
 - [지원 범위](docs/reference/support-scope.md) ·
   [Proof 실행 결과](docs/proof/README.md) (불리한 결과 포함) ·
   [한국어 방법론 가이드](docs/reference/methodology.ko.md) · [전체 문서](docs/README.md)

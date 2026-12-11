@@ -11,7 +11,7 @@ frontends (Vite or Next.js). Before your agent writes UI, it decides component
 boundaries and where each piece of state lives (server / client / URL). Then it
 checks the result against measurable Hard Rules.
 
-Works with **Claude Code** and **Codex CLI**.
+Works with **Claude Code** and **Codex CLI**; **Antigravity** is experimental.
 
 [English](./README.md) · [한국어](./README.ko.md)
 
@@ -45,14 +45,14 @@ If `forge` is already added from another Forge repo, skip the first line.
 Plugin files sit outside your project, so allow reading them once:
 [read permission](docs/setup/claude-code.md#plugin-marketplace-experimental).
 
-**Codex CLI**, or Claude Code without plugins, with the install script:
+**Codex CLI**, **Antigravity**, or Claude Code without plugins, with the install script:
 
 ```bash
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/scripts/setup/bootstrap.sh)"
 ```
 
-The script clones `~/.compforge` and links it into Claude Code and Codex. Pick one
-path per harness, then restart your agent.
+The script clones `~/.compforge` and links it into Claude Code, Codex, and
+Antigravity. Pick one path per harness, then restart your agent.
 Pinned releases, updates, and removal: [install guide](docs/setup/install.md).
 
 ## Use
@@ -69,6 +69,7 @@ Start your agent from **your frontend project**, not from `~/.compforge`:
 |---|---|
 | Claude Code | `/compforge:craft <request>` |
 | Codex CLI | `/skills` → **compforge**, then `Use Compforge craft: <request>` (no leading `/`) |
+| Antigravity (experimental) | `Use Compforge craft: <request>` — see [Antigravity setup](docs/setup/antigravity.md) |
 
 ## Commands
 
@@ -156,7 +157,7 @@ Project switches, one line each in your project's `AGENTS.md`:
 - [Examples](examples/README.md): the same todo app on all three stacks
 - [Cart walkthrough](docs/guides/cart/README.md): Discovery → Test on one real screen
 - Setup: [Claude Code](docs/setup/claude-code.md) · [Codex](docs/setup/codex.md) ·
-  [Install, update, remove](docs/setup/install.md)
+  [Antigravity](docs/setup/antigravity.md) · [Install, update, remove](docs/setup/install.md)
 - [Support scope](docs/reference/support-scope.md) ·
   [Proof runs](docs/proof/README.md), unfavourable ones included ·
   [All docs](docs/README.md)

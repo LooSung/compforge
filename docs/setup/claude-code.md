@@ -14,7 +14,7 @@ Restart Claude Code. Verify:
 ~/.compforge/scripts/setup/doctor.sh
 ```
 
-`doctor.sh` checks the pack and Claude/Codex links. It does not execute Craft.
+`doctor.sh` checks the pack and Claude/Codex/Antigravity links. It does not execute Craft.
 Restart Claude Code, then use `/compforge:craft`. Refactor, Consult, Test, Review,
 and Jira are installed from the same `commands/` directory.
 
@@ -111,5 +111,5 @@ Both probes leave `~/.claude` and `~/.codex` links unchanged.
 Use examples/todo-react-feature as the structural reference for the filter in the URL.
 ```
 
-See [Codex](codex.md) for the other harness.
+See [Codex](codex.md) and [Antigravity](antigravity.md) for the other harnesses.
 Release evidence: [harness verification](../verification/harness-v1.0.0.md).

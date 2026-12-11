@@ -53,7 +53,7 @@ Discovery → Design → Delivery Plan → Skeleton → Implement → Test
 기본 진입점은 **Craft**다. Refactor, Consult, Test, Review, Jira는 인가 경계가 다를 때만 쓴다.
 
 Claude Code에서는 `/compforge:craft`, `/compforge:refactor`,
-`/compforge:consult`, `/compforge:test`, `/compforge:review`, `/compforge:jira`. Codex에서는 `Use Compforge craft: …`처럼
+`/compforge:consult`, `/compforge:test`, `/compforge:review`, `/compforge:jira`. Codex와 Antigravity에서는 `Use Compforge craft: …`처럼
 자연어로 호출한다 (`/` 없이).
 
 Craft는:
