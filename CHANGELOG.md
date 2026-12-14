@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.16.1] - 2026-12-14
+
 ### Changed
 
 - **자매 팩 안내** — 두 README의 자매 팩 표와 `forge` marketplace의 OOPforge 항목에 OOPforge v1.19.0이 추가하는 실험적 Rust Axum 백엔드 스택을 적었다. Compforge의 프론트엔드 지침은 그대로다.
