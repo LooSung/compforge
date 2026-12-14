@@ -5,6 +5,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+### Changed
+
+- **자매 팩 안내** — 두 README의 자매 팩 표와 `forge` marketplace의 OOPforge 항목에 OOPforge v1.19.0이 추가하는 실험적 Rust Axum 백엔드 스택을 적었다. Compforge의 프론트엔드 지침은 그대로다.
+
 ## [1.16.0] - 2026-12-11
 
 지원 하니스가 바뀌었다. Cursor Agent CLI가 빠지고 Antigravity가 들어왔다. Cursor 경로 제거는 1.x 호환 약속의 예외로, 메이저가 아니라 마이너로 낸다. Claude Code와 Codex CLI의 경로와 호출은 그대로다. FuseForge와 함께 쓰려면 FuseForge 0.14.0 이상이 필요하다.
