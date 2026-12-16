@@ -26,7 +26,7 @@ Sister packs: [OOPforge](https://github.com/LooSung/oopforge) (backend) and
 | `skills/react/`, `lang/`, `skeleton/`, `playbooks/`, `antipatterns/` | Topic skills that workflows load on demand |
 | `skills/ux/ui-patterns.md` | How workflows pick, record, and verify a UI pattern from the bundled catalog |
 | `skills/ux/pattern/` | **Generated** UI pattern catalog vendored from UI Pattern Atlas (MIT, upstream LICENSE and pinned commit inside) from `scripts/atlas/import-ui-pattern-atlas.py`; kept under `skills/` so every install reaches it from the skill root; data, not skills, so skill lint and stability skip it; do not hand-edit |
-| `skills/stability.json` | Skill maturity, explained in `docs/reference/skill-stability.md` |
+| `skills/stability.json` | Skill maturity, explained in `docs/reference/skill-stability.md`; every skill file is listed once with matching `stability:` frontmatter (`harness-smoke.sh static` checks) |
 | `commands/` | One prompt file per command, loaded by the Claude Code manifest. `craft`, `refactor`, `test`, and `crucible` inline a block **generated** from the skill sources by `scripts/ci/build-commands.py`; edit `skills/`, never that block |
 | `.claude-plugin/`, `.codex-plugin/` | Harness packaging only; `.claude-plugin/marketplace.json` is the `forge` catalog of all three packs, kept identical across the three repositories except for which entry is `./` |
 | `examples/` | Runnable todo app on the three shipped stacks |
@@ -43,7 +43,7 @@ before a change is done:
 
 ```bash
 git ls-files '*.sh' | xargs -n 1 bash -n          # shell syntax; CI lists each script by name
-./scripts/ci/lint-skills.sh                       # skills, links, AGENTS.md paths, command freshness
+./scripts/ci/lint-skills.sh                       # skills (frontmatter, ≤ 200 lines), links, AGENTS.md paths, command freshness
 python3 scripts/ci/check-maintained-file-sizes.py # tracked text ≤ 300 lines
 python3 scripts/ci/check-pattern-catalog.py       # bundled UI pattern catalog: counts, links, license
 python3 scripts/ci/test-doc-links.py
