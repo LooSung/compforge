@@ -43,7 +43,7 @@ before a change is done:
 
 ```bash
 git ls-files '*.sh' | xargs -n 1 bash -n          # shell syntax; CI lists each script by name
-./scripts/ci/lint-skills.sh                       # skills (frontmatter, ≤ 200 lines), links, AGENTS.md paths, command freshness
+./scripts/ci/lint-skills.sh                       # skills (frontmatter, ≤ 200 lines), plugin.json, links, AGENTS.md skills/docs .md paths, command freshness
 python3 scripts/ci/check-maintained-file-sizes.py # tracked text ≤ 300 lines
 python3 scripts/ci/check-pattern-catalog.py       # bundled UI pattern catalog: counts, links, license
 python3 scripts/ci/test-doc-links.py
