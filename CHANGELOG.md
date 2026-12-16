@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.17.0] - 2026-12-16
+
 ### Changed
 
 - **안쪽 경계는 쓰면서 확정** — Design은 hook과 내부 API client 호출을 부르는 쪽과 함께 후보로 적고(`## Hooks` → `## Candidates`), 승인된 외부 계약과 따로 둔다. Skeleton은 승인된 slice에 필요한 hook만, 호출하는 쪽에 필요한 가장 작은 시그니처로 만들고 나머지 후보는 문서에만 둔다. OOPforge Skeleton이 port 후보를 메서드 없는 빈 타입으로 모두 만드는 것과 다르다. hook은 시그니처 자체가 계약이라 빈 껍데기로 미리 만들지 않는다. Implement는 query나 mutation에 필요할 때 내부 API client 호출을 더하고, 컴포넌트 결과를 DOM에서 확인한다. 쓰이지 않은 hook 필드·intent 메서드·client 호출 후보는 Design의 뒤 기능이 쓸 수 있는 동안 남기고, 마지막 implement cycle에서 버린다. 장바구니 가이드 2단계도 `## Candidates` 형식으로 바꿨다. props·URL·상태 위치와 외부 계약은 그대로 Design에서 정하고, hook 먼저·컴포넌트 다음 순서도 그대로다.
