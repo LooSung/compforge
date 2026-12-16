@@ -12,9 +12,9 @@ After Skeleton is approved. One feature (or one screen slice) at a time.
 
 ## Checklist
 - [ ] Re-read the Design's state placement table for this feature
-- [ ] Implement hooks first (logic), with tests (`skills/react/hooks-discipline.md`)
-- [ ] Implement components second (rendering), against the working hooks
-- [ ] Wire server data through the query layer only (`skills/react/state-placement.md`)
+- [ ] Implement hooks first, with tests (`skills/react/hooks-discipline.md`). Mock at the network boundary when needed.
+- [ ] Wire server data through the query layer only (`skills/react/state-placement.md`). Add new internal API client calls as the query or mutation needs them.
+- [ ] Implement components second, against the working hooks. Check the result in the DOM (`skills/workflow/test.md`). Keep unused candidates for hook fields, intent methods, and client calls while a later feature in the Design may use them; drop the rest in the last implement cycle.
 - [ ] Cover the named UI states: loading / empty / error
 - [ ] Implement and test the conditions listed under the Design's UI Patterns (`skills/ux/ui-patterns.md`)
 - [ ] Type-check, lint, and tests pass locally

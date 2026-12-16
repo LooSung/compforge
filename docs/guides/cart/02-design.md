@@ -37,9 +37,10 @@ Save output to: `docs/design.md` (in your project)
 - `DELETE /cart/lines/:id`
 - Errors: 409 if quantity exceeds stock (Open Question from Discovery)
 
-## Hooks
-- `useCart()` — read lines, change quantity, remove. Wraps the query layer.
-- `lineTotal(line)`, `cartTotal(lines)` — pure.
+## Candidates
+- CartPage → `useCart()` to read lines, change quantity, and remove. Wraps the query layer.
+- `useCart` → query layer calls for `GET /cart`, `PATCH /cart/lines/:id`, `DELETE /cart/lines/:id`
+- CartPage → `lineTotal(line)`, `cartTotal(lines)` — pure.
 
 ## UI States
 - CartList: loading / lines / empty ("Your cart is empty") / error retry

@@ -15,7 +15,7 @@ After Discovery is approved. Before any folders or files are created.
 - [ ] State placement table: every piece of state → its home (derived / query / URL / store / local)
 - [ ] Props crossing boundaries (name, type, direction)
 - [ ] Query/mutation list with request/response types
-- [ ] Custom hook candidates (logic that exists independent of UI)
+- [ ] List candidate hooks for UI-independent logic and candidate internal API client calls. Name each caller. Keep approved external contracts separate.
 - [ ] Error/loading/empty states named per screen
 - [ ] UI pattern per interaction, chosen from user behavior with `skills/ux/ui-patterns.md`, with the guide conditions to verify
 
@@ -35,7 +35,7 @@ Save to `docs/design.md` in this format:
 ## State Placement
 | State | Home | Why |
 |---|---|---|
-| cart items | query layer (`useCartQuery`) | server-owned |
+| cart items | query layer | server-owned |
 | item count | derived | computable from items |
 | coupon input | local (`CartSummary`) | one owner |
 
@@ -43,8 +43,9 @@ Save to `docs/design.md` in this format:
 - `GET /cart` → `CartResponse { items: CartItem[] }`
 - `PATCH /cart/items/:id` → quantity change, optimistic
 
-## Hooks
-- `useCart()` — read + mutations, wraps query layer
+## Candidates
+- CartPage → `useCart()` for items and quantity changes
+- Query layer → `getCart` and `changeQuantity`
 
 ## UI States
 - CartList: loading skeleton / empty ("cart is empty") / error retry

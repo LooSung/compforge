@@ -15,7 +15,8 @@ Before implementing any behavior.
 - [ ] Choose/confirm the stack layout via `skills/lang/frontend-stack.md` — default to the thin rung; no FSD layers unless its second question is yes
 - [ ] Create feature folders per `skills/skeleton/frontend-skeleton.md`
 - [ ] Empty components: props typed, body renders a placeholder
-- [ ] Empty hooks: signature typed, body throws `NotImplemented` or returns fixtures
+- [ ] Scaffold only hooks the approved slice needs. Type the smallest signature its caller needs and throw `NotImplemented` or return typed fixtures.
+- [ ] Leave unused candidates on paper. Keep the Design's contract types intact.
 - [ ] Shared types from the Design contracts (`types.ts` or `model/`)
 - [ ] Import boundaries per stack: no cross-feature imports (`react-vite-feature`) or slice public APIs (`react-vite-fsd`) — see `skills/skeleton/frontend-skeleton.md`
 
