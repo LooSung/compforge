@@ -20,7 +20,7 @@ Works with **Claude Code**, **Codex CLI**, and **Antigravity**.
 | Pack | For | Stack |
 |---|---|---|
 | **Compforge** (this repo) | Frontend | TypeScript + React |
-| [OOPforge](https://github.com/LooSung/oopforge) | Backend | Java Spring · Python FastAPI · Kotlin Spring, TypeScript NestJS, and Rust Axum (experimental) |
+| [DomainForge](https://github.com/LooSung/domainforge) | Backend | Java Spring · Python FastAPI · Kotlin Spring, TypeScript NestJS, and Rust Axum (experimental) |
 | [FuseForge](https://github.com/LooSung/fuseforge) | Frontend, backend, or both | Start here: one set of commands that picks the right pack (experimental) |
 
 Each pack works on its own. In Claude Code, the `forge` marketplace offers all three.

@@ -69,7 +69,7 @@ Compforge is not intended for:
 - teams optimizing primarily for token or model cost;
 - projects that intentionally prefer god pages or fetch-in-`useEffect` as the model.
 
-Sister pack for backends: [OOPforge](https://github.com/LooSung/oopforge).
+Sister pack for backends: [DomainForge](https://github.com/LooSung/domainforge).
 
 ## How it differs
 

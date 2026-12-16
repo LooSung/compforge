@@ -21,7 +21,7 @@ Compforge는 **TypeScript + React 프론트엔드에 수직 특화된 방법론 
 
 용어 대응: skills = 문법, 하드룰 = 린트, `examples/` = 표준 구현, install·commands = 런타임.
 
-자매 팩: 백엔드는 [OOPforge](https://github.com/LooSung/oopforge).
+자매 팩: 백엔드는 [DomainForge](https://github.com/LooSung/domainforge).
 
 ---
 

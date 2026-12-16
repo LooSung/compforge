@@ -5,7 +5,7 @@
     "url": "https://github.com/LooSung"
   },
   "metadata": {
-    "description": "The Forge family: Compforge (frontend), OOPforge (backend), and FuseForge (full-stack coordinator)."
+    "description": "The Forge family: Compforge (frontend), DomainForge (backend), and FuseForge (full-stack coordinator)."
   },
   "plugins": [
     {
@@ -15,13 +15,13 @@
       "homepage": "https://github.com/LooSung/compforge"
     },
     {
-      "name": "oopforge",
+      "name": "domainforge",
       "source": {
         "source": "url",
-        "url": "https://github.com/LooSung/oopforge.git"
+        "url": "https://github.com/LooSung/domainforge.git"
       },
       "description": "Java Spring and Python FastAPI backends, plus experimental Kotlin Spring, TypeScript NestJS, and Rust Axum, with OOP/DDD modeling, layered or hexagonal architecture, and CQRS.",
-      "homepage": "https://github.com/LooSung/oopforge"
+      "homepage": "https://github.com/LooSung/domainforge"
     },
     {
       "name": "fuseforge",
@@ -29,11 +29,11 @@
         "source": "url",
         "url": "https://github.com/LooSung/fuseforge.git"
       },
-      "description": "Start here: sends each request to Compforge, OOPforge, or both (experimental).",
+      "description": "Start here: sends each request to Compforge, DomainForge, or both (experimental).",
       "homepage": "https://github.com/LooSung/fuseforge",
       "dependencies": [
         "compforge",
-        "oopforge"
+        "domainforge"
       ]
     }
   ]

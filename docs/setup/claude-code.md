@@ -44,7 +44,7 @@ Instead of the symlink install, add the `forge` catalog and install the plugin:
 /plugin install compforge@forge
 ```
 
-If `forge` is already added from OOPforge or FuseForge, skip the first line;
+If `forge` is already added from DomainForge or FuseForge, skip the first line;
 one catalog lists all three packs. `init.sh` and `doctor.sh` come with the
 script install, not the plugin.
 

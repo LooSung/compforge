@@ -45,5 +45,5 @@ Claude / Codex / Antigravity 실행 경로를 1.x 호환성 계약 안에서 유
 - 앱 보일러플레이트, UI 키트, 자동 코드 생성기를 배포하지 않는다.
 - 토큰·비용을 효과 지표로 삼지 않고 메가 스킬을 만들지 않는다.
 - React 프론트엔드 밖으로 범위를 넓히지 않는다. 백엔드는
-  [OOPforge](https://github.com/LooSung/oopforge)가 담당한다.
+  [DomainForge](https://github.com/LooSung/domainforge)가 담당한다.
 - 스모크하지 않은 하니스 경로나 불안정한 통합을 지원한다고 주장하지 않는다.

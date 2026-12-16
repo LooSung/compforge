@@ -13,7 +13,7 @@ A frontend methodology pack. Skills are the grammar, Hard Rules are the lint,
 are the runtime. Protect the core promise: small components, explicit state
 placement, clear boundaries, and human checkpoints.
 
-Sister packs: [OOPforge](https://github.com/LooSung/oopforge) (backend) and
+Sister packs: [DomainForge](https://github.com/LooSung/domainforge) (backend) and
 [FuseForge](https://github.com/LooSung/fuseforge) (full-stack coordinator).
 
 ## Layout
