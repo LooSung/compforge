@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.17.1] - 2026-12-16
+
 ### Changed
 
 - **자매 팩 이름** — 백엔드 팩 OOPforge가 DomainForge 2.0.0으로 이름을 바꿨다. README 두 개, `AGENTS.md`, 프로젝트·참조 문서, `jira-children`의 자매 팩 안내와 `forge` marketplace의 항목(`domainforge`, `LooSung/domainforge`)을 새 이름으로 고쳤다. Compforge의 프론트엔드 지침은 그대로다. 날짜가 붙은 기록은 당시 이름을 그대로 둔다.
