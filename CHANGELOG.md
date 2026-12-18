@@ -5,6 +5,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+### Added
+
+- **프로젝트 규칙 우선** — `principles/hard-rules.md`에 "Project rules come first" 절을 더했다. 대상 프로젝트의 `AGENTS.md`·`CLAUDE.md`와 lint 설정이 Compforge 기본값보다 앞선다. 같은 의도의 다른 도구는 충돌이 아니다. 진짜 충돌은 프로젝트마다 표 하나(`## Compforge rule conflicts`, 사용자가 동의한 뒤 `AGENTS.md`에)에만 적고, 다른 문서는 그 행을 인용만 한다. design 출력 틀에 `## Rule conflicts` 줄을 더했다. command에 통째로 들어가는 파일은 바꾸지 않았다.
+
 ## [1.17.1] - 2026-12-16
 
 ### Changed
