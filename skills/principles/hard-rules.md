@@ -64,6 +64,23 @@ is the mechanical subset a detector can read.
 - NEVER mix unrelated refactors into a feature or bug fix.
 - NEVER ship a defect your change makes newly reachable; fix it minimally.
 
+## Project rules come first
+
+The target project's own rules — its `AGENTS.md` or `CLAUDE.md`, and its lint
+configuration — outrank this list and every Compforge default.
+
+- Where they differ, follow the project rule and do not propose changing it.
+- A different tool for the same intent is not a conflict: the project's own
+  request hook, test runner, or lint-enforced folder layout. Do not record it.
+- A real conflict is recorded once per project, in one table: Compforge rule,
+  project rule, which applies, why. Its home is `## Compforge rule conflicts`
+  in the project's `AGENTS.md`; add the section only after the user agrees,
+  and until then keep the table in the current design document and say so in
+  the report.
+- Read that table before writing a row. A listed conflict is settled: cite the
+  row, and never copy the table into another document.
+- Where the project has no rule, the Compforge rule applies.
+
 ## Blocking versus review
 
 Import zones, FSD steiger, `any`, and `strict: true` are **blocking** where

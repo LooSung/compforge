@@ -53,6 +53,9 @@ Save to `docs/design.md` in this format:
 ## UI Patterns
 - UI Pattern: Number Stepper (guide: number-stepper; compared: number-stepper-slider) — quantity: people set an exact count, one step at a time
   - verify: value has role="spinbutton" with aria-valuenow/min/max; buttons are named "Decrease/Increase quantity"; at the maximum the button turns off and says why
+
+## Rule conflicts
+none | <link to the project's table> — never a second copy (principles/hard-rules.md)
 ```
 
 ## Prohibited
