@@ -43,8 +43,8 @@ before a change is done:
 
 ```bash
 git ls-files '*.sh' | xargs -n 1 bash -n          # shell syntax; CI lists each script by name
-./scripts/ci/lint-skills.sh                       # skills (frontmatter, ≤ 200 lines), plugin.json, links, AGENTS.md skills/docs .md paths, command freshness
-python3 scripts/ci/check-maintained-file-sizes.py # tracked text ≤ 300 lines
+./scripts/ci/lint-skills.sh                       # skills (frontmatter, ≤ 200 lines), plugin.json, links, AGENTS.md skills/docs .md paths, command freshness and byte budgets
+python3 scripts/ci/check-maintained-file-sizes.py # tracked text ≤ 300 lines; lock files, proof patches, generated commands exempt
 python3 scripts/ci/check-pattern-catalog.py       # bundled UI pattern catalog: counts, links, license
 python3 scripts/ci/test-doc-links.py
 python3 scripts/ci/test-run-with-timeout.py
@@ -60,10 +60,10 @@ bash scripts/setup/doctor.sh
 ./scripts/ci/init-smoke.sh                        # when touching init or templates/; needs npm ci in each example
 ```
 
-After editing a skill that a command inlines (a workflow skill or
-`skills/principles/component-discipline.md`; `COMMANDS` in
-`scripts/ci/build-commands.py` is the list), regenerate commands with
-`python3 scripts/ci/build-commands.py`.
+After editing a skill that a command inlines (some `skills/workflow/` files,
+including `gates.md`, and `skills/principles/component-discipline.md`;
+`COMMANDS` in `scripts/ci/build-commands.py` is the list), regenerate commands
+with `python3 scripts/ci/build-commands.py`.
 
 When touching an example, run `npm ci` and `npm run check` in its folder.
 
