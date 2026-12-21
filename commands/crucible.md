@@ -91,8 +91,8 @@ After context compaction, read this file and the current stage's file again.
   (a bug fix starts with a failing test). Commit.
 - **Independent review**, once: start one fresh agent, without edit tools when
   the harness has such an agent. Give it the plan path, the Build commit range,
-  and this pack's `workflow/review.md` to follow, and none of your own
-  reasoning. It reads and reports; it changes nothing.
+  and this pack's `workflow/review.md` to follow in single mode, and none of
+  your own reasoning. It reads and reports; it changes nothing.
 - Act on each P1 or P2 finding by its `Next` line, and do not review again:
   - `craft` — fix it on the bug-fix path, in its own commit, only when a
     failing test reproduces it. Otherwise report it as unconfirmed.

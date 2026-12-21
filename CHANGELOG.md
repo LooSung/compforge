@@ -5,6 +5,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+### Added
+
+- **Review: 두 번 따로 찾고 한 번 더 확인** — 새 스킬 `workflow/review-passes.md`. Review가 새 에이전트 둘에게 서로의 결과를 보여주지 않고 문제를 찾게 한다. 찾기 A는 diff 순서로, 찾기 B는 테스트부터 읽고 나머지는 diff 역순으로 읽는다. 그다음 새 에이전트 하나가 찾은 지적마다 기준 커밋의 코드를 다시 열어 확인하고, 확인된 지적만 P1–P3에 올린다. 떨어진 수는 보고서의 `Passes` 줄(`Dropped after verify`)에 적는다. 하네스가 에이전트마다 모델을 고를 수 있으면 찾기 A와 확인은 가장 강한 모델, 찾기 B는 한 단계 낮은 모델로 돈다(Claude Code 예: Fable과 Opus, Opus와 Sonnet). 기본으로 켜져 있다. 대상 프로젝트 `AGENTS.md`에 `Compforge review passes: single`이 있거나, diff가 1,000줄(추가+삭제, lock·생성 파일 제외)을 넘거나, 에이전트를 띄울 수 없으면 한 번 찾고 같은 세션에서 확인하며, 그 이유를 Not checked에 `Second pass: not run`으로 적는다. 기본 review는 에이전트를 최대 셋 띄운다.
+
+### Changed
+
+- Crucible의 독립 리뷰는 review를 single mode로 돌린다(띄워진 에이전트는 다시 에이전트를 띄우지 못할 수 있다).
+
 ## [1.18.0] - 2026-12-18
 
 ### Added

@@ -13,7 +13,9 @@ Contents: Purpose · Target · Read before judging · Checks · Severity · Find
 
 Judge a frontend change after it exists. Consult advises before or around
 work; Review reads one finished change and reports what must change before it
-merges. Review reports findings. It never applies them.
+merges. Review reports findings. It never applies them. It reads the change in
+the passes `workflow/review-passes.md` sets: two blind find passes, then one
+verify pass.
 
 ## Target
 
@@ -126,6 +128,7 @@ Write the report in the user's language.
 ## Review — <target> @ <base commit>
 
 Before merge: <N> (P1 <a> · P2 <b>). Optional: <c> (P3).
+Passes: <dual (A · B · verify models) | single — reason> · Dropped after verify: <n>
 
 ### P1
 ### P2
@@ -172,6 +175,6 @@ diff only.
 
 ## Completion
 
-Report the target and base commit, the counts per level, what was not checked,
-and the `Next` commands when fixes are needed (`/compforge:craft`,
+Report the target and base commit, the passes run, the counts per level, what
+was not checked, and the `Next` commands when fixes are needed (`/compforge:craft`,
 `/compforge:test`, then `/compforge:refactor`).
