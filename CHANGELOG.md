@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.20.0] - 2026-12-22
+
 ### Added
 
 - **변경 범위 확인(Change reach)** — `workflow/gates.md`에 게이트 하나를 더했다. Craft와 Refactor가 이미 쓰이는 것의 이름·형태·의미를 바꾸기 전에 컴파일러가 못 잡는 연결(문자열로 적은 mock·import 경로, 쿼리·저장소 키, API·IPC 필드, 설정)을 찾고, 이 저장소 밖에서 그것을 쓰는 곳(API, 데스크톱 앱, 형제 앱)을 적는다. 완료 보고에 `Reach: <쓰는 곳> — changed | unaffected | not checked (<이유>)` 줄이 생긴다. 읽지 않은 코드는 `unaffected`로 적지 않는다. 새 코드와 비공개 변경은 건너뛴다. 저장소 밖의 코드는 요청 없이 고치지 않는다.
