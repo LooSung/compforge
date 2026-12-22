@@ -49,6 +49,22 @@ document from Consult — or the work doc links one, read it before the code:
 
 A draft or unapproved plan is evidence, not a decision.
 
+## Change reach
+
+Craft and Refactor, before changing the name, shape, or meaning of something
+already in use (hook, prop, shared type, field, route, query key, event).
+Skip it for new or private code.
+
+- Search what a compiler does not flag: mock and import paths in
+  strings, query and storage keys, API and IPC fields, config.
+- Name who uses it outside this repository: the API, a desktop shell,
+  sibling apps.
+  Read them if you can; never edit them unasked.
+
+Completion report, on either path, one line per group:
+`Reach: <consumer> — changed | unaffected | not checked (<why>)`. Write
+`unaffected` only for code you read.
+
 ## Verification
 
 - Complete the chosen workflow's checklist (each step should have a `verify:`).

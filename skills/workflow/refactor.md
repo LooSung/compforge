@@ -42,8 +42,8 @@ A new screen is designed state-first. An **existing** UI is refactored
 them first breaks everything at once, and you can no longer tell a mistake
 from a ripple.
 
-1. **Surface** — pages, routes, presentational components. Callers are explicit
-   here, and the contract you must preserve becomes visible before you move anything.
+1. **Surface** — pages, routes, presentational components. Callers in this
+   repository are explicit here, and the contract you must preserve becomes visible before you move anything.
 2. **Feature / hooks** — extract logic and split components, following the surface you fixed.
 3. **Shared and query layer** — last, once the callers above are stable.
 
@@ -81,6 +81,7 @@ the residue — otherwise the next session inherits a half-real repository.
 - [ ] Name the one decision this branch carries
 - [ ] Confirm test coverage exists; add characterization tests if not
 - [ ] Work surface -> feature/hooks -> shared/query (existing code)
+- [ ] Run the `gates.md` **Change reach** gate
 - [ ] Plan the smallest sequence of safe moves (one smell per pass)
 - [ ] Execute move by move; type-check and tests green after each
 - [ ] Diff review: behavior identical, structure improved, nothing else touched

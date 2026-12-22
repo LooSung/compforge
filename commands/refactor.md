@@ -72,8 +72,8 @@ A new screen is designed state-first. An **existing** UI is refactored
 them first breaks everything at once, and you can no longer tell a mistake
 from a ripple.
 
-1. **Surface** — pages, routes, presentational components. Callers are explicit
-   here, and the contract you must preserve becomes visible before you move anything.
+1. **Surface** — pages, routes, presentational components. Callers in this
+   repository are explicit here, and the contract you must preserve becomes visible before you move anything.
 2. **Feature / hooks** — extract logic and split components, following the surface you fixed.
 3. **Shared and query layer** — last, once the callers above are stable.
 
@@ -111,6 +111,7 @@ the residue — otherwise the next session inherits a half-real repository.
 - [ ] Name the one decision this branch carries
 - [ ] Confirm test coverage exists; add characterization tests if not
 - [ ] Work surface -> feature/hooks -> shared/query (existing code)
+- [ ] Run the `gates.md` **Change reach** gate
 - [ ] Plan the smallest sequence of safe moves (one smell per pass)
 - [ ] Execute move by move; type-check and tests green after each
 - [ ] Diff review: behavior identical, structure improved, nothing else touched
@@ -203,6 +204,22 @@ document from Consult — or the work doc links one, read it before the code:
 - A conflict between the plan and the code is a stop: report it and ask.
 
 A draft or unapproved plan is evidence, not a decision.
+
+## Change reach
+
+Craft and Refactor, before changing the name, shape, or meaning of something
+already in use (hook, prop, shared type, field, route, query key, event).
+Skip it for new or private code.
+
+- Search what a compiler does not flag: mock and import paths in
+  strings, query and storage keys, API and IPC fields, config.
+- Name who uses it outside this repository: the API, a desktop shell,
+  sibling apps.
+  Read them if you can; never edit them unasked.
+
+Completion report, on either path, one line per group:
+`Reach: <consumer> — changed | unaffected | not checked (<why>)`. Write
+`unaffected` only for code you read.
 
 ## Verification
 

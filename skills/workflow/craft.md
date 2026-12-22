@@ -26,7 +26,7 @@ requires it. Components render; hooks decide; every piece of state has one home.
 6. For an execution request, copy the checklist of the chosen skill, playbook, or workflow into your task list.
 7. Write the **Assumptions** block (below), then the Component Contract, before implementing UI logic. On the small path (**Size gate**), each is one line.
    When the change alters what a person sees or does, choose the pattern with `skills/ux/ui-patterns.md` first.
-8. Implement and test along the chosen path. Keep changes surgical (`component-discipline` #11).
+8. Run the `gates.md` **Change reach** gate, then implement and test along the chosen path. Keep changes surgical (`component-discipline` #11).
 9. Verify and report with the `gates.md` **Verification** and **Completion report** gates, plus the Craft checks below.
 
 ## Execution-path selection
