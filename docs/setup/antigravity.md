@@ -12,9 +12,8 @@ not: [Antigravity verification](../verification/antigravity-2026-12-11.md).
 
 ## Install
 
-```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/scripts/setup/bootstrap.sh)"
-```
+Run the one-line bootstrap in [install.md](install.md#latest-main); updating and
+removing are there too.
 
 The installer links the pack when `~/.gemini/config` exists. To link it before
 Antigravity has created that folder, run
@@ -58,12 +57,6 @@ Headless, one prompt at a time:
 
 ```bash
 agy -p "Use Compforge consult: Review the cart state placement" --print-timeout 120s
-```
-
-## Update after pull
-
-```bash
-cd ~/.compforge && git pull && ./scripts/setup/install.sh update
 ```
 
 See [Claude Code](claude-code.md) and [Codex](codex.md) for the other harnesses.

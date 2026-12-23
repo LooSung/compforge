@@ -4,9 +4,8 @@ Compforge is **fully supported** on Claude Code via symlink install.
 
 ## Install
 
-```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/scripts/setup/bootstrap.sh)"
-```
+Run the one-line bootstrap in [install.md](install.md#latest-main); updating and
+removing are there too.
 
 Restart Claude Code. Verify:
 
@@ -77,14 +76,6 @@ Evidence and limits:
 /compforge:review Review PR 42
 /compforge:jira Write one work card for the cart quantity stepper. Do not edit files.
 ```
-
-## Update after pull
-
-```bash
-cd ~/.compforge && git pull && ./scripts/setup/install.sh update
-```
-
-Skill content updates immediately via symlinks; re-run `scripts/setup/install.sh update` when new link targets are added.
 
 ## Verify a candidate checkout
 

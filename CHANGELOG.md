@@ -5,6 +5,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+### Changed
+
+- **반복 문구 정리** — `craft`, `refactor`, `crucible`, `continuity`, `SKILL.md`에서 같은 규칙을 두 번 말하던 문장을 한 곳으로 모았다. 규칙은 빼지 않았다. 설치 안내도 `docs/setup/install.md` 한 곳에 모았다.
+- **`compforge init` 자체 점검** — 프로젝트에 설치된 ESLint·steiger를 `npx` 없이 바로 실행한다. 없으면 전처럼 `npx`를 쓴다.
+
+### Removed
+
+- **비교 실험 도구와 기록** — `docs/proof/`, `scripts/proof/`, `docs/project/direction.md`. 지원을 끝낸 하니스에서만 돌던 실험과 옛 방향 문서다. 옛 릴리스 기록은 v1.20.1 태그 링크로 바꿨다.
+
 ## [1.20.1] - 2026-12-23
 
 ### Added

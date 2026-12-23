@@ -6,9 +6,8 @@ Codex installs **skills only** — not Claude Code `commands/`. The string `/com
 
 ## Install
 
-```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/LooSung/compforge/main/scripts/setup/bootstrap.sh)"
-```
+Run the one-line bootstrap in [install.md](install.md#latest-main); updating and
+removing are there too.
 
 Restart Codex. Verify:
 
@@ -62,12 +61,6 @@ Use Compforge Discovery for the checkout flow. No code yet.
 Optional: `~/.compforge/scripts/setup/init.sh` leaves an `AGENTS.md` pointer and
 `compforge-lock.json` in the project and delivers ESLint zones or steiger.
 `--verify` re-runs the negative self-test later.
-
-## Update after pull
-
-```bash
-cd ~/.compforge && git pull && ./scripts/setup/install.sh update
-```
 
 See [Claude Code](claude-code.md) and [Antigravity](antigravity.md) for the other harnesses.
 Release evidence: [harness verification](../verification/harness-v1.0.0.md).
