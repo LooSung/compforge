@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.20.1] - 2026-12-23
+
 ### Added
 
 - **나눈 뒤 중복 확인** — Refactor 체크리스트에 한 줄을 더했다. 파일을 나눈 뒤 같은 상수·타입·함수가 두 곳에 정의된 채 남지 않았는지 확인하고, 남았으면 하나만 두고 가져다 쓴다. 원래 있던 비슷한 구현을 합치는 일은 지금처럼 별도 작업이다.
