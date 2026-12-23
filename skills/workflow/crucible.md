@@ -127,10 +127,6 @@ under Remaining Risks with its `Next` line.
 
 ## Prohibited
 
-- Never start stage 2 before the plan is approved.
-- Never put refactor moves in the build commit, or feature changes in the
-  refactor commit.
-- Never change production code in stage 4.
 - Never push, open a pull request, or release; that stays with the user.
 - Never run stages in parallel or hand them to other agents. The stage 2
   reviewer is the one other agent, and it only reads.

@@ -27,7 +27,7 @@ them again. Read any other file they name only when the task needs it.
 <!-- skills/workflow/craft.md -->
 # Workflow — Craft
 
-Contents: Purpose · Startup procedure · Execution-path selection · Size gate · Ambiguity resolution (before implementation) · Assumptions (before Contract) · Component Contract · Craft checks · Stage boundaries
+Contents: Purpose · Startup procedure · Execution-path selection · Size gate · Ambiguity resolution (before implementation) · Assumptions (before Contract) · Component Contract · Craft checks
 
 ## Purpose
 
@@ -62,7 +62,7 @@ requires it. Components render; hooks decide; every piece of state has one home.
 | Move logic duplicated across apps into a shared library without changing results | `skills/playbooks/extract-to-shared-core.md` |
 | Derived state in useEffect, fetch chains in effects | `skills/antipatterns/useeffect-abuse.md` |
 | Props passed through 3+ levels | `skills/antipatterns/prop-drilling.md` |
-| New feature area or large screen | the full workflow starting at `skills/workflow/discovery.md` |
+| New feature area or large screen | every stage from `skills/workflow/discovery.md` to Test, with its human approvals |
 | Not a frontend change (environment, tooling, docs, ops, investigation) | say so in one line; skip Assumptions and Component Contract; keep Verification and Scope drift |
 | Advisory request that wants a recommendation only | recommend the smallest path and do not implement |
 | Execution request but a decision is missing ("make a todo app") | fill the decision via **Ambiguity resolution** below, then select a path |
@@ -139,14 +139,9 @@ In addition to the `gates.md` Verification gate:
 - Spot-check relevant `skills/antipatterns/` symptoms on the diff (god component, useEffect abuse, prop drilling).
 - For each structure you added (feature folder, hook, query, context), name the invariant it protects and the user's word for it, or put it back on the ladder (`component-discipline` #7).
 - Confirm anything a person was asked to approve was written in their words, not Contract jargon (`component-discipline` #14).
-- Check comment discipline (`component-discipline` #13): no narration; each new comment is a why with an existing anchor; no code changed only to match a comment.
+- Check comments on the diff against `component-discipline` #13.
 - If broader review is needed, run the per-layer checks in
   `{pack}/docs/reference/reviewer-checklist.md`.
-
-## Stage boundaries
-
-A new feature area or large screen keeps the existing Discovery -> Test stages and human approvals.
-Craft does not erase these boundaries. It performs focused work on an existing codebase more strictly.
 
 <!-- skills/workflow/gates.md -->
 # Workflow — Gates

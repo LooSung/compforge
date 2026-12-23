@@ -28,7 +28,7 @@ One thing to remember before any frontend change: **decide what not to write, th
 
 ## Command Routing
 
-Treat **`/compforge:craft`** as the default Compforge entry point on **Claude Code**. Use **`/compforge:refactor`** for explicit behavior-preserving cleanup, **`/compforge:consult`** for advice, proposals, review, or explicit planning documents without implementation changes, **`/compforge:test`** to verify, write, or strengthen hook and component tests without changing production behavior, **`/compforge:crucible`** to run plan → build → refactor → test in one request, **`/compforge:review`** for prioritized findings on one finished diff, branch, or pull request without changing code, and **`/compforge:jira`** to write one Jira work card, or the child tasks of one existing epic or story, without touching code.
+The table below routes each intent; an explicit intent is never reclassified. On **Claude Code** the prompts are commands.
 
 On **Codex CLI**, do not type Compforge `/` commands at the composer — Codex reserves `/` for built-in commands. Use `/skills` → **compforge**, then `craft: …`, `refactor: …`, `consult: …`, `test: …`, `crucible: …`, `review: …`, or `jira: …` (no leading `/`).
 
@@ -70,16 +70,14 @@ Natural language also works, for example: "Use Compforge Discovery for the check
    catalog, record why in the existing artifact, verify the guide's conditions,
    and end the completion report with its two `UI Pattern:` lines. Skip it, and
    write no such line, when the experience stays the same.
-3. For `/compforge:craft`, follow `workflow/craft.md`; it owns classification, the Component Contract, and the execution path. `workflow/gates.md` owns startup, plan input, verification, and the completion report for Craft, Refactor, Test, and Crucible.
-4. For an explicit Refactor request, use the `workflow/gates.md` gates, select `workflow/refactor.md` without reclassification, and preserve behavior.
-5. For Consult, follow `workflow/consult.md`; default to read-only and write one planning document only after explicit document wording.
-6. For an explicit Test request, use the `workflow/gates.md` gates, select `workflow/test.md` without reclassification, and do not change production behavior.
-7. For Crucible, follow `workflow/crucible.md`; it runs the existing workflows in order and stops for plan approval.
-8. For Review, follow `workflow/review.md`; report findings on one change and change nothing.
-9. For Jira, follow `workflow/jira-card.md` for one issue. When the request creates the children of an existing epic or story, follow `workflow/jira-children.md` instead. Change nothing else.
-10. Keep the normal order for new work: Discovery -> Design -> Delivery Plan -> Skeleton -> Implement -> Test.
-11. Ask for human approval before moving from one workflow stage to the next.
-12. Do not merge planning, implementation, and verification in a single step unless the user explicitly asks.
+3. Follow the file the table names. `workflow/gates.md` owns startup, plan
+   input, verification, and the completion report for Craft, Refactor, Test,
+   and Crucible.
+4. Consult, Review, and Jira change no code; Test changes no production
+   behavior and never infers E2E.
+5. Keep the stage order below for new work.
+6. Ask for human approval before moving from one workflow stage to the next.
+7. Do not merge planning, implementation, and verification in a single step unless the user explicitly asks.
 
 ## Supporting Skills
 
@@ -110,8 +108,5 @@ Anti-patterns:
 - useEffect abuse: `antipatterns/useeffect-abuse.md`
 - Prop drilling: `antipatterns/prop-drilling.md`
 
-Consultation (experimental): `workflow/consult.md`
-Review (experimental): `workflow/review.md` + `workflow/review-passes.md`
-Jira card (experimental): `workflow/jira-card.md`
-Jira children (experimental): `workflow/jira-children.md`
+Review passes (experimental): `workflow/review-passes.md`
 Standing order and parallel sessions (experimental): `workflow/long-run.md`

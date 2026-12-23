@@ -184,13 +184,8 @@ that into the task doc and leave a link. The job line uses product language.
 
 ## Prohibited
 
-- **No `.craft/` for advisory/tiny tasks** — auto-create only for execution.
-- **No creation when `Compforge continuity: off`**.
 - **No code on resume before the Resume block** is emitted and answered.
 - **No inheriting a prompt as scope** — re-scope to one decision first (or its bundle: `long-run.md`).
-- **No second copy of "what's next"** — one prompt file.
 - **No design treatise in the prompt** — link, do not copy.
-- **No asking the user to write the prompt** — the agent writes it.
-- **No overwriting the decision log** — append only.
 - **No secrets** in the work dir.
 - **Do not force committing the work dir** — gitignored by default.

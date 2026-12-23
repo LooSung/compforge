@@ -37,7 +37,7 @@ them again. Read any other file they name only when the task needs it.
 <!-- skills/workflow/refactor.md -->
 # Workflow — Refactor
 
-Contents: When to use · Job contract (before code) · Core principles · Brownfield order · One branch, one decision · Abandoning a branch · Checklist · Common moves · Prohibited · Verification · Cleanup pass (opt-in) · Next step
+Contents: When to use · Job contract (before code) · Core principles · Brownfield order · One branch, one decision · Abandoning a branch · Checklist · Common moves · Verification · Cleanup pass (opt-in) · Next step
 
 ## When to use
 Existing or imported code needs structural cleanup **without behavior changes**:
@@ -128,14 +128,6 @@ the residue — otherwise the next session inherits a half-real repository.
 | Props drilled 3+ levels | Recompose with `children`, or context if truly shared |
 | App-wide type folders | Regroup by feature; restore import boundaries per stack |
 
-## Prohibited
-- **No second decision in one branch** — widen only on an explicit instruction
-- **No merging two implementations during a move** — relocate, then merge separately
-- **No building on an undecided policy** — stop and ask
-- **No behavior changes** — visible output and interactions stay identical
-- **No new features** smuggled in
-- **No "while I'm here" edits** outside the named smell (`component-discipline` #11)
-
 ## Verification
 - Tests green before and after; no assertions weakened.
 - When Live run is on (`skills/workflow/test.md`), drive the changed surface before
@@ -154,7 +146,7 @@ made; it does not choose the boundary decision and does not replace this workflo
 - Scope it to this branch's diff. Files the refactor did not touch stay untouched.
 - It applies edits itself. Re-run type-check and tests afterwards.
 - Revert any edit that changes behavior, merges two implementations, or carries
-  a second decision — the rules in **Prohibited** still apply to its output.
+  a second decision.
 - List what it changed under **Scope drift** in the completion report.
 - On but no such skill in this harness: say so in one line.
 
