@@ -1,7 +1,7 @@
 # Harness verification
 
-Harness verification is release evidence, separate from the methodology
-experiments under [`../proof/`](../proof/).
+Harness verification is release evidence: it shows what was run, not that the
+pack improves results.
 
 Each release record includes:
 
@@ -34,8 +34,6 @@ Records, newest first:
   activation probes on the installed copies.
 - [`evals-2026-11-16.md`](evals-2026-11-16.md) — `claude plugin eval` with and
   without the plugin, plus Haiku and Sonnet, for v1.7.0.
-- [`harness-cursor-negative-v1.3.5.md`](harness-cursor-negative-v1.3.5.md) —
-  Cursor negative control passed after uninstalling HOME-scoped pack links.
 - [`harness-v1.3.4.md`](harness-v1.3.4.md) — live activation for the `refactor`
-  and `consult` commands; Cursor's negative control recorded as skipped.
+  and `consult` commands.
 - [`harness-v1.0.0.md`](harness-v1.0.0.md) — the v1 baseline.

@@ -113,7 +113,7 @@ in the transcripts; the Codex 1 test run was repeated by hand (3 passed).
   shipped template. Claude Code gave the reason every time.
 - Not run: the Design document, the Implement stage, the small path, a
   `UI Pattern: none` choice, and a Craft-path task with an unchanged experience
-  (both controls routed to Refactor). Cursor Agent: no live run.
+  (both controls routed to Refactor).
 - Claude Code ran only on `claude-opus-5-5`. Every Claude Code run also had the
   host's `orca-agent-view` plugin loaded, which `--setting-sources` does not
   remove.

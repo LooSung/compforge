@@ -115,5 +115,3 @@ Review (experimental): `workflow/review.md` + `workflow/review-passes.md`
 Jira card (experimental): `workflow/jira-card.md`
 Jira children (experimental): `workflow/jira-children.md`
 Standing order and parallel sessions (experimental): `workflow/long-run.md`
-
-1.x direction and non-goals: `{pack}/docs/project/direction.md`

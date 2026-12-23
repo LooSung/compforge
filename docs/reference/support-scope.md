@@ -106,11 +106,6 @@ For the pack version:
 - **patch** corrects guidance, packaging, tests, or documentation without
   changing the contract.
 
-One exception: 1.16.0 removed the Cursor Agent CLI load paths in a minor
-release. The Claude Code and Codex CLI paths and invocations did not change.
-FuseForge before 0.14.0 requires this pack's Cursor manifest and reports
-1.16.0 as incompatible.
-
 `stable` is a maturity signal, not a promise that every sentence is frozen.
 Stable guidance may improve within 1.x when the core contract remains
 compatible and user-visible changes are documented. Experimental skills are
@@ -127,11 +122,7 @@ directory, a standalone
 Compforge CLI, and a claim that Compforge universally improves agent output are
 outside this 1.0 scope.
 
-Cursor Agent CLI is no longer a supported harness: its packaging, setup guide,
-and live probe were removed. The records of its earlier verification stay under
-[`../verification/`](../verification/README.md).
-
 Accessibility enforcement stops at the three detector rules above. Focus order,
 live regions, colour contrast, and screen-reader flow stay Craft/discipline
 requirements — the ladder does not drop them to save lines — and are reviewed by
-a human, not gated. Widening that gate is 1.x work.
+a human, not gated.

@@ -58,11 +58,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [1.16.0] - 2026-12-11
 
-지원 하니스가 바뀌었다. Cursor Agent CLI가 빠지고 Antigravity가 들어왔다. Cursor 경로 제거는 1.x 호환 약속의 예외로, 메이저가 아니라 마이너로 낸다. Claude Code와 Codex CLI의 경로와 호출은 그대로다. FuseForge와 함께 쓰려면 FuseForge 0.14.0 이상이 필요하다.
-
-### Removed
-
-- **Cursor Agent CLI 지원** — `.cursor-plugin/`, `docs/setup/cursor.md`, `harness-smoke.sh live cursor`와 그 self-test, doctor·lint·static packaging의 Cursor 검사, README·지원 범위·스킬 라우팅의 Cursor 호출 안내를 지웠다. 지원 하니스는 Claude Code와 Codex CLI다. 과거 Cursor 검증·proof·릴리스 기록은 그대로 두었고, proof 실행기(`scripts/proof/run-comparison.sh`)는 공개된 결과를 만든 도구라 바꾸지 않았다. `.cursor-plugin/plugin.json`이 없어지므로 이 파일을 요구하던 이전 FuseForge의 전문 팩 검사는 이 버전을 호환되지 않는 팩으로 본다. FuseForge를 함께 올려야 한다.
+지원 하니스가 바뀌었다. Antigravity가 들어왔다. Claude Code와 Codex CLI의 경로와 호출은 그대로다. FuseForge와 함께 쓰려면 FuseForge 0.14.0 이상이 필요하다.
 
 ### Added
 
@@ -77,7 +73,7 @@ Crucible이 Build 뒤에 새 에이전트의 리뷰를 한 번 받는다. 계획
 - **Crucible의 독립 리뷰** — Build가 commit한 뒤, 이 세션의 맥락이 없는 새 에이전트 하나가 `workflow/review.md`로 그 commit 범위를 한 번 리뷰한다. 리뷰어는 계획 경로와 commit 범위만 받고, 읽기만 한다. P1·P2 지적은 Review가 붙이는 `Next` 줄로 나눈다. `craft`는 실패하는 테스트로 재현될 때만 bug-fix 경로로 따로 commit해 고치고, 재현되지 않으면 미확인으로 보고한다. `refactor`는 Refactor 단계가, `test`는 Test 단계가 받는다. 고친 뒤 다시 리뷰하지 않는다. 고치지 않은 지적은 완료 보고의 Remaining Risks에 `Next` 줄과 함께 남고, `Next` 줄이 없는 P1·P2 지적은 사용자에게 묻는 멈춤이다. 에이전트를 띄울 수 없는 하네스에서는 `Review: not run — <이유>`를 적고 새 세션에서 돌릴 Review 명령을 알려 준다. 프로젝트 `AGENTS.md`에 `Compforge independent review: off`를 적으면 띄우지 않는다. Crucible 한 번에 에이전트 하나가 더 돌고 수정 commit이 생길 수 있다.
 - **Delivery Plan의 Review Focus** — 계약이 암시하지만 테스트 전략에 없는 입력(빈 값이나 아주 긴 값, 응답 전에 한 번 더 누른 클릭, 실패하거나 느린 요청, 키보드만으로 도달한 화면)을 적고, 입력마다 기대 결과와 그것을 지킬 테스트를 붙인다. 결과가 정해지지 않은 입력은 Open Questions로 간다. Crucible의 Test 단계가 빠진 테스트를 채우고, Review는 테스트 없는 입력을 P2로 본다.
 - **bug-fix의 세 번 실패 규칙** — 재현 테스트가 여전히 실패하거나, 통과했지만 다른 테스트가 깨지면 실패한 수정이다. 실패한 수정은 다음 시도 전에 걷어 낸다. 세 번 실패하면 네 번째를 시도하지 않고 멈춘다. 구조를 다시 보고(상태가 엉뚱한 곳에 있는지, 같은 상태를 두 곳이 쓰는지, 고칠 때마다 실패가 자리를 옮기는지), 세 번의 시도와 각각이 보여 준 것을 보고한 뒤 새 원인으로 계속할지 별도의 Refactor·Design 작업을 열지 묻는다. Crucible의 멈춤 조건에도 넣었다.
-- **`docs/verification/crucible-review-2026-12-11.md`** — Claude Code에서 돌린 실측 1회의 기록이다. 계획의 Review Focus 입력 4개가 테스트 4개로 구현됐고, 리뷰어가 한 번 떠서 아무것도 바꾸지 않았으며, P3 3건은 고치지 않고 보고에 남았다. P1·P2 지적, 끄는 줄, 세 번 실패 멈춤, 에이전트를 띄울 수 없는 하네스, Codex와 Cursor는 실행해 보지 않았다.
+- **`docs/verification/crucible-review-2026-12-11.md`** — Claude Code에서 돌린 실측 1회의 기록이다. 계획의 Review Focus 입력 4개가 테스트 4개로 구현됐고, 리뷰어가 한 번 떠서 아무것도 바꾸지 않았으며, P3 3건은 고치지 않고 보고에 남았다. P1·P2 지적, 끄는 줄, 세 번 실패 멈춤, 에이전트를 띄울 수 없는 하네스, Codex는 실행해 보지 않았다.
 
 ### Changed
 
@@ -270,12 +266,4 @@ Public `test` command, public-versus-internal names, and environment facts.
 
 ## Older releases
 
-- [1.7.0–1.7.3](docs/releases/changelog-1.7.md)
-- [1.6.0–1.6.1](docs/releases/changelog-1.6.md)
-- [1.4.0–1.5.0](docs/releases/changelog-1.4-1.5.md)
-- [1.3.0–1.3.6](docs/releases/changelog-1.3.md)
-- [1.2.0–1.2.2](docs/releases/changelog-1.2.md)
-- [1.0.0–1.1.0](docs/releases/changelog-1.0-1.1.md)
-- [0.9.0](docs/releases/changelog-0.9.md)
-- [0.5.0–0.8.0](docs/releases/changelog-0.5-0.8.md)
-- [0.1.0–0.4.1](docs/releases/changelog-0.1-0.4.md)
+1.7.3 and older: [`docs/releases/` at v1.20.1](https://github.com/LooSung/compforge/tree/v1.20.1/docs/releases).

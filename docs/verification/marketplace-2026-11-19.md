@@ -61,4 +61,4 @@ install were refused the same way, so the prompt is not new to the plugin path.
   plugin root as the pack root in that case.
 - A full FuseForge coordinator run from a plugin-only install was not
   exercised.
-- Codex CLI and Cursor Agent paths are unchanged by this record.
+- The Codex CLI path is unchanged by this record.

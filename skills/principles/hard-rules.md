@@ -8,8 +8,7 @@ stability: stable
 # Hard Rules (v1.0)
 
 One list. Detector IDs in backticks. Limits come from review focus and agent
-context size. Validated at todo scale against `examples/` and published proof
-runs. Larger examples may re-baseline.
+context size. Validated at todo scale against `examples/`. Larger examples may re-baseline.
 
 The ladder in `component-discipline.md` decides what not to write. This file
 is the mechanical subset a detector can read.

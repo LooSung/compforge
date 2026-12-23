@@ -2,9 +2,8 @@
 
 Use this index to find the smallest document for the job.
 
-Active documents describe current behavior. Release archives, published proof
-results, verification records, and research notes preserve historical facts;
-do not rewrite them to match the current pack.
+Active documents describe current behavior. Verification records preserve what
+was observed on their date; do not rewrite them to match the current pack.
 
 ## Setup
 
@@ -16,7 +15,6 @@ do not rewrite them to match the current pack.
 ## Project and compatibility
 
 - [Positioning and evidence standard](project/positioning.md)
-- [1.x direction and non-goals](project/direction.md)
 - [Support scope and compatibility](reference/support-scope.md)
 - [Current changelog](../CHANGELOG.md)
 
@@ -35,16 +33,13 @@ do not rewrite them to match the current pack.
 
 ## Evidence
 
-- [Methodology proof](proof/README.md)
 - [Harness verification](verification/README.md)
 
-Proof compares outcomes with and without Compforge. Harness verification proves
-that documented agent load paths worked for a release. They are not the same
-claim.
+Harness verification proves that documented agent load paths worked for a
+release. It does not claim that the pack improves results.
 
-## Archives and governance
+## Governance
 
-- [Release archive](releases/)
 - [Contributing](../.github/CONTRIBUTING.md)
 - [Security policy](../.github/SECURITY.md)
 

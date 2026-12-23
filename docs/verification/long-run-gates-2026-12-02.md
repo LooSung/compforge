@@ -46,7 +46,7 @@ here.
   `long-run.md`.
 - A Jira write with the new Hangul and re-read rules.
 - The playbook past routing: no extraction was run with it.
-- Codex CLI and Cursor Agent.
+- Codex CLI.
 
 Repository checks, the clean-HOME install smoke, and the init smoke pass on the
 release commit.

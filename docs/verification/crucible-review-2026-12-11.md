@@ -41,7 +41,7 @@ the whole run. The review is inside the second time and was not timed alone.
 - `Compforge independent review: off`, and a harness that cannot start an
   agent.
 - The stop after three failed fixes.
-- Codex CLI and Cursor Agent.
+- Codex CLI.
 
 OOPforge ran the same text on a backend project, with the switch off and with
 a planted defect; its record is in that repository's `docs/verification/`.

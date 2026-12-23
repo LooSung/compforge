@@ -28,7 +28,6 @@ jobs:
           bash -n scripts/ci/init-smoke.sh
           bash -n scripts/ci/harness-smoke.sh
           bash -n scripts/ci/harness/probes.sh
-          bash -n scripts/proof/run-comparison.sh
       - name: Lint skills and repository
         run: |
           chmod +x scripts/ci/lint-skills.sh
@@ -44,11 +43,6 @@ jobs:
         run: ./scripts/ci/harness-smoke.sh static
       - name: Self-test harness activation isolation
         run: python3 scripts/ci/test-harness-smoke.py
-      - name: Self-test proof tooling
-        run: |
-          python3 scripts/proof/test-evaluate-run.py
-          python3 scripts/proof/test-proof-runner.py
-          python3 scripts/proof/test-rescore-published.py
       - name: Self-test architecture review
         run: |
           python3 scripts/ci/test-review.py

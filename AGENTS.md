@@ -31,7 +31,7 @@ Sister packs: [DomainForge](https://github.com/LooSung/domainforge) (backend) an
 | `.claude-plugin/`, `.codex-plugin/` | Harness packaging only; `.claude-plugin/marketplace.json` is the `forge` catalog of all three packs, kept identical across the three repositories except for which entry is `./` |
 | `examples/` | Runnable todo app on the three shipped stacks |
 | `templates/` | What `scripts/setup/init.sh` copies into a target project |
-| `scripts/setup/`, `scripts/ci/`, `scripts/proof/` | Install lifecycle, CI checks, and proof tooling |
+| `scripts/setup/`, `scripts/ci/` | Install lifecycle and CI checks |
 | `evals/` | `claude plugin eval` cases, one folder each with `prompt.md` and `graders/` |
 | `docs/` | Human docs, indexed by `docs/README.md` |
 
@@ -44,15 +44,12 @@ before a change is done:
 ```bash
 git ls-files '*.sh' | xargs -n 1 bash -n          # shell syntax; CI lists each script by name
 ./scripts/ci/lint-skills.sh                       # skills (frontmatter, ≤ 200 lines), plugin.json, links, AGENTS.md skills/docs .md paths, command freshness and byte budgets
-python3 scripts/ci/check-maintained-file-sizes.py # tracked text ≤ 300 lines; lock files, proof patches, generated commands exempt
+python3 scripts/ci/check-maintained-file-sizes.py # tracked text ≤ 300 lines; lock files, generated commands exempt
 python3 scripts/ci/check-pattern-catalog.py       # bundled UI pattern catalog: counts, links, license
 python3 scripts/ci/test-doc-links.py
 python3 scripts/ci/test-run-with-timeout.py
 ./scripts/ci/harness-smoke.sh static
 python3 scripts/ci/test-harness-smoke.py
-python3 scripts/proof/test-evaluate-run.py
-python3 scripts/proof/test-proof-runner.py
-python3 scripts/proof/test-rescore-published.py
 python3 scripts/ci/test-review.py
 python3 scripts/ci/test-review-a11y.py
 bash scripts/setup/doctor.sh
@@ -82,8 +79,8 @@ When touching an example, run `npm ci` and `npm run check` in its folder.
   clean-session smoke prove it. `docs/reference/support-scope.md` says what each
   `scripts/ci/harness-smoke.sh live` probe proves; the Antigravity one does not
   cover the installed link.
-- Effect claims need a published pair in `docs/proof/results/`. Publish
-  unfavourable runs too, and say so when a measure changed after seeing data.
+- Effect claims need a recorded comparison in `docs/verification/`, unfavourable
+  runs included. Say so when a measure changed after seeing data.
 - When changing install behavior, verify with a clean temporary `HOME`. Add no
   runtime dependencies to installer scripts when shell will do.
 - Do not mix refactoring with feature changes. Do not create mega-prompts,

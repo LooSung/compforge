@@ -157,7 +157,6 @@ import 경계 린트와 PR 차단 체크를 설치합니다. 저장소만 clone�
 - 설정: [Claude Code](docs/setup/claude-code.md) · [Codex](docs/setup/codex.md) ·
   [Antigravity](docs/setup/antigravity.md) · [설치·업데이트·제거](docs/setup/install.md)
 - [지원 범위](docs/reference/support-scope.md) ·
-  [Proof 실행 결과](docs/proof/README.md) (불리한 결과 포함) ·
   [한국어 방법론 가이드](docs/reference/methodology.ko.md) · [전체 문서](docs/README.md)
 - [변경 이력](CHANGELOG.md) · [기여 가이드](.github/CONTRIBUTING.md) ·
   [메인테이너용 에이전트 노트](AGENTS.md)

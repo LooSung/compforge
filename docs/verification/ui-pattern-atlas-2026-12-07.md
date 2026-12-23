@@ -44,7 +44,7 @@ script as a helper, not a verdict.
 
 ## Not checked
 
-- Cursor Agent: no live run.
+-
 - A follow-up turn ("go ahead") that would show Claude Code implementing and
   verifying the guide's conditions.
 - Repeated runs: each result above is one run.

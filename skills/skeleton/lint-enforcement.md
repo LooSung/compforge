@@ -123,7 +123,7 @@ Say which gate fails the build. Do not leave it implied.
 
 `compforge init` also copies `templates/github/compforge-architecture-review.yml`.
 That workflow comments on the PR and always exits 0. Do not turn those
-heuristic findings into a required check without a published proof that the
+heuristic findings into a required check without recorded evidence that the
 false-positive rate is acceptable.
 
 The accessibility rules are a **text scan of JSX**, so they prove those three
