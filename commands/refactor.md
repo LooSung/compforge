@@ -114,6 +114,7 @@ the residue — otherwise the next session inherits a half-real repository.
 - [ ] Run the `gates.md` **Change reach** gate
 - [ ] Plan the smallest sequence of safe moves (one smell per pass)
 - [ ] Execute move by move; type-check and tests green after each
+- [ ] After a split, confirm it left no constant, type, or function defined twice; keep one and import it
 - [ ] Diff review: behavior identical, structure improved, nothing else touched
 
 ## Common moves
@@ -158,7 +159,7 @@ made; it does not choose the boundary decision and does not replace this workflo
 - On but no such skill in this harness: say so in one line.
 
 ## Next step
-After verification -> review, commit, push. If a functional change is needed, split it into a separate Craft job.
+After verification -> review, commit, push.
 
 <!-- skills/workflow/gates.md -->
 # Workflow — Gates
