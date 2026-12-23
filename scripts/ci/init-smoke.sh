@@ -128,13 +128,26 @@ PY
   green "ok: $name"
 }
 
+copy_pack() {
+  mkdir -p "$1"
+  tar -C "$PACK_DIR" --exclude examples --exclude .git --exclude node_modules -cf - . | tar -C "$1" -xf -
+}
+
+# expect_refused <init> <target> <log> <expected reason> <what was broken> <reason name>
+expect_refused() {
+  if "$1" "$2" >"$3" 2>&1; then
+    cat "$3"
+    fail "init reported success $5"
+  fi
+  grep -q "$4" "$3" || { cat "$3"; fail "init failed for some reason other than $6"; }
+}
+
 # 6. A pack whose Next template lost the server zones must be refused. This is
 # the negative test on the negative test: without it a dropped boundary would
 # still print "self-test passed".
 smoke_broken_pack() {
   local broken="$WORK/broken-pack" target
-  mkdir -p "$broken"
-  tar -C "$PACK_DIR" --exclude examples --exclude .git --exclude node_modules -cf - . | tar -C "$broken" -xf -
+  copy_pack "$broken"
 
   python3 - "$broken/templates/react-next-app/eslint.compforge.config.js" <<'PY'
 import sys
@@ -148,12 +161,8 @@ PY
 
   cyan "==> broken pack (server zones removed) must be refused"
   target="$(stage_example todo-react-next)"
-  if "$broken/scripts/setup/init.sh" "$target" >"$WORK/broken.log" 2>&1; then
-    cat "$WORK/broken.log"
-    fail "init reported success with the src/server boundary removed"
-  fi
-  grep -q 'SELF-TEST FAILED' "$WORK/broken.log" \
-    || { cat "$WORK/broken.log"; fail "init failed for some reason other than the self-test"; }
+  expect_refused "$broken/scripts/setup/init.sh" "$target" "$WORK/broken.log" 'SELF-TEST FAILED' \
+    "with the src/server boundary removed" "the self-test"
   green "ok: a dropped boundary is caught, not reported green"
 }
 
@@ -170,20 +179,15 @@ data = json.loads(p.read_text(encoding="utf-8"))
 data["compilerOptions"]["strict"] = False
 p.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 PY
-  if "$INIT" "$target" >"$WORK/strict.log" 2>&1; then
-    cat "$WORK/strict.log"
-    fail "init reported success with compilerOptions.strict set to false"
-  fi
-  grep -q 'REFUSED: TypeScript strict' "$WORK/strict.log" \
-    || { cat "$WORK/strict.log"; fail "init failed for some reason other than strict: true"; }
+  expect_refused "$INIT" "$target" "$WORK/strict.log" 'REFUSED: TypeScript strict' \
+    "with compilerOptions.strict set to false" "strict: true"
   green "ok: a missing strict flag is caught, not reported green"
 }
 
 # 8. A pack whose FSD template lost no-explicit-any must be refused.
 smoke_broken_fsd_any() {
   local broken="$WORK/broken-fsd-any" target
-  mkdir -p "$broken"
-  tar -C "$PACK_DIR" --exclude examples --exclude .git --exclude node_modules -cf - . | tar -C "$broken" -xf -
+  copy_pack "$broken"
 
   python3 - "$broken/templates/react-vite-fsd/eslint.compforge.config.js" <<'PY'
 import sys
@@ -197,12 +201,8 @@ PY
 
   cyan "==> broken pack (FSD no-explicit-any removed) must be refused"
   target="$(stage_example todo-react-fsd)"
-  if "$broken/scripts/setup/init.sh" "$target" >"$WORK/broken-fsd-any.log" 2>&1; then
-    cat "$WORK/broken-fsd-any.log"
-    fail "init reported success with no-explicit-any removed from the FSD template"
-  fi
-  grep -q 'SELF-TEST FAILED' "$WORK/broken-fsd-any.log" \
-    || { cat "$WORK/broken-fsd-any.log"; fail "init failed for some reason other than the any self-test"; }
+  expect_refused "$broken/scripts/setup/init.sh" "$target" "$WORK/broken-fsd-any.log" 'SELF-TEST FAILED' \
+    "with no-explicit-any removed from the FSD template" "the any self-test"
   green "ok: a dropped any rule is caught, not reported green"
 }
 
@@ -211,20 +211,26 @@ if [ "${#examples[@]}" -eq 0 ]; then
   examples=(todo-react-feature todo-react-fsd todo-react-next)
 fi
 
-for example in "${examples[@]}"; do
-  smoke_one "$example"
-done
+smoke_example() {
+  smoke_one "$1"
+  case "$1" in
+    todo-react-next) smoke_broken_pack ;;
+    todo-react-fsd) smoke_broken_fsd_any ;;
+    todo-react-feature) smoke_strict_refused ;;
+  esac
+}
 
+# The examples share nothing, so run them together and print each log in order.
+pids=()
 for example in "${examples[@]}"; do
-  if [ "$example" = "todo-react-next" ]; then
-    smoke_broken_pack
-  fi
-  if [ "$example" = "todo-react-fsd" ]; then
-    smoke_broken_fsd_any
-  fi
-  if [ "$example" = "todo-react-feature" ]; then
-    smoke_strict_refused
-  fi
+  (smoke_example "$example") >"$WORK/$example.out" 2>&1 &
+  pids+=("$!")
 done
+failed=0
+for i in "${!examples[@]}"; do
+  wait "${pids[$i]}" || failed=1
+  cat "$WORK/${examples[$i]}.out"
+done
+[ "$failed" -eq 0 ] || exit 1
 
 green "==> init smoke passed"

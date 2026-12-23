@@ -1,12 +1,7 @@
 # Stack-specific delivery and TypeScript gates for compforge init.
 
-init_feature() {
-  generate_zones "$TEMPLATES/react-vite-feature/eslint.compforge.config.js" "$TARGET/eslint.compforge.config.js"
-  install_eslint_entry
-}
-
-init_next() {
-  generate_zones "$TEMPLATES/react-next-app/eslint.compforge.config.js" "$TARGET/eslint.compforge.config.js"
+init_generated_zones() {
+  generate_zones "$TEMPLATES/$STACK/eslint.compforge.config.js" "$TARGET/eslint.compforge.config.js"
   install_eslint_entry
 }
 
@@ -28,9 +23,8 @@ init_fsd() {
 
 run_stack_init() {
   case "$STACK" in
-    react-vite-feature) init_feature ;;
+    react-vite-feature | react-next-app) init_generated_zones ;;
     react-vite-fsd) init_fsd ;;
-    react-next-app) init_next ;;
   esac
 }
 

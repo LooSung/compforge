@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Enforce review-sized tracked text while exempting generated evidence."""
+"""Enforce review-sized tracked text while exempting lock files and generated commands."""
 
 from __future__ import annotations
 

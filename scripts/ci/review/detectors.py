@@ -59,10 +59,6 @@ def _line_count(content: str) -> int:
     return len(content.splitlines())
 
 
-def _offset_to_line(content: str, offset: int) -> int:
-    return content.count("\n", 0, offset) + 1
-
-
 def _matching_paren(content: str, open_index: int) -> int | None:
     depth = 0
     quote = ""
@@ -94,8 +90,8 @@ def _effect_spans(content: str) -> List[Tuple[int, int, str]]:
         close = _matching_paren(content, match.end() - 1)
         if close is None:
             continue
-        start_line = _offset_to_line(content, match.start())
-        end_line = _offset_to_line(content, close)
+        start_line = a11y.offset_to_line(content, match.start())
+        end_line = a11y.offset_to_line(content, close)
         spans.append((start_line, end_line, content[match.start() : close + 1]))
     return spans
 
@@ -138,7 +134,7 @@ def _detect_multiple_exports(path: str, content: str) -> List[Violation]:
 def _detect_any_type(path: str, content: str) -> List[Violation]:
     out: List[Violation] = []
     for match in ANY_TYPE_RE.finditer(content):
-        line = _offset_to_line(content, match.start())
+        line = a11y.offset_to_line(content, match.start())
         out.append(
             Violation(
                 ANY_TYPE,
@@ -156,7 +152,7 @@ def _detect_server_state(path: str, content: str) -> List[Violation]:
         name, _setter = match.group(1), match.group(2)
         if not SERVER_NAME.match(name):
             continue
-        line = _offset_to_line(content, match.start())
+        line = a11y.offset_to_line(content, match.start())
         out.append(
             Violation(
                 SERVER_DATA_IN_USESTATE,

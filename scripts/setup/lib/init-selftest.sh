@@ -1,5 +1,42 @@
 # Negative self-tests and verify mode for compforge init.
 
+# Run an installed tool directly; npx only when it is not in this package.
+selftest_tool() {
+  local tool="$1" bin="$TARGET/node_modules/.bin/$1"
+  shift
+  if [ -x "$bin" ]; then "$bin" "$@"; else npx "$tool" "$@"; fi
+}
+
+selftest_failed() {
+  local st="$1" out="$2" line
+  shift 2
+  for line in "$@"; do red "$line"; done
+  printf '%s\n' "$out"
+  rm -rf "$st"
+  exit 3
+}
+
+# expect_violation <dir> <rule> <what did not trip> <tool> <args…>
+expect_violation() {
+  local st="$1" rule="$2" what="$3" out rc=0
+  shift 3
+  out="$(cd "$st" && selftest_tool "$@" 2>&1)" || rc=$?
+  if [ "$rc" -eq 0 ] || ! printf '%s' "$out" | grep -q "$rule"; then
+    selftest_failed "$st" "$out" "SELF-TEST FAILED: $what" \
+      "The enforcement would be a silent no-op. Raw output:"
+  fi
+}
+
+# expect_clean <dir> <what did not pass> <tool> <args…>
+expect_clean() {
+  local st="$1" what="$2" out rc=0
+  shift 2
+  out="$(cd "$st" && selftest_tool "$@" 2>&1)" || rc=$?
+  if [ "$rc" -ne 0 ]; then
+    selftest_failed "$st" "$out" "SELF-TEST FAILED: $what did not pass (config error, not a violation):"
+  fi
+}
+
 selftest_pointer() {
   python3 - "$TARGET/AGENTS.md" "$AGENTS_BEGIN" "$AGENTS_END" <<'PY'
 import sys
@@ -51,25 +88,9 @@ _, tail = rest.split(END, 1)
 out.write_text(head + BEGIN + "\n" + (zone + "\n" if zone else "") + indent + END + tail, encoding="utf-8")
 PY
 
-  local out rc=0
-  out="$(cd "$st" && npx eslint --no-config-lookup --config eslint.selftest.config.js src 2>&1)" || rc=$?
-  if [ "$rc" -eq 0 ] || ! printf '%s' "$out" | grep -q 'no-restricted-paths'; then
-    red "SELF-TEST FAILED: a deliberate violation did not trip the zone rule."
-    red "The enforcement would be a silent no-op. Raw output:"
-    printf '%s\n' "$out"
-    rm -rf "$st"
-    exit 3
-  fi
-
-  rc=0
-  out="$(cd "$st" && npx eslint --no-config-lookup --config eslint.selftest.config.js src/shared 2>&1)" || rc=$?
-  if [ "$rc" -ne 0 ]; then
-    red "SELF-TEST FAILED: a compliant file did not pass (config error, not a violation):"
-    printf '%s\n' "$out"
-    rm -rf "$st"
-    exit 3
-  fi
-
+  expect_violation "$st" no-restricted-paths "a deliberate violation did not trip the zone rule." \
+    eslint --no-config-lookup --config eslint.selftest.config.js src
+  expect_clean "$st" "a compliant file" eslint --no-config-lookup --config eslint.selftest.config.js src/shared
   rm -rf "$st"
 }
 
@@ -96,25 +117,9 @@ selftest_no_explicit_any() {
   printf 'export const ok: number = 1;\n' >"$st/src/ok.ts"
   cp "$template" "$st/eslint.selftest.config.js"
 
-  local out rc=0
-  out="$(cd "$st" && npx eslint --no-config-lookup --config eslint.selftest.config.js src/bad.ts 2>&1)" || rc=$?
-  if [ "$rc" -eq 0 ] || ! printf '%s' "$out" | grep -q 'no-explicit-any'; then
-    red "SELF-TEST FAILED: a deliberate \`any\` did not trip no-explicit-any."
-    red "The enforcement would be a silent no-op. Raw output:"
-    printf '%s\n' "$out"
-    rm -rf "$st"
-    exit 3
-  fi
-
-  rc=0
-  out="$(cd "$st" && npx eslint --no-config-lookup --config eslint.selftest.config.js src/ok.ts 2>&1)" || rc=$?
-  if [ "$rc" -ne 0 ]; then
-    red "SELF-TEST FAILED: a file without \`any\` did not pass (config error, not a violation):"
-    printf '%s\n' "$out"
-    rm -rf "$st"
-    exit 3
-  fi
-
+  expect_violation "$st" no-explicit-any "a deliberate \`any\` did not trip no-explicit-any." \
+    eslint --no-config-lookup --config eslint.selftest.config.js src/bad.ts
+  expect_clean "$st" "a file without \`any\`" eslint --no-config-lookup --config eslint.selftest.config.js src/ok.ts
   rm -rf "$st"
 }
 
@@ -142,16 +147,8 @@ selftest_fsd() {
   printf 'export {};\n' >"$st/src/features/cf-b/index.ts"
   cp "$TEMPLATES/react-vite-fsd/steiger.config.ts" "$st/steiger.config.ts"
 
-  local out rc=0
-  out="$(cd "$st" && npx steiger src 2>&1)" || rc=$?
-  if [ "$rc" -eq 0 ] || ! printf '%s' "$out" | grep -q 'forbidden-imports'; then
-    red "SELF-TEST FAILED: a deliberate cross-feature import did not trip fsd/forbidden-imports."
-    red "The enforcement would be a silent no-op (or steiger crashed). Raw output:"
-    printf '%s\n' "$out"
-    rm -rf "$st"
-    exit 3
-  fi
-
+  expect_violation "$st" forbidden-imports \
+    "a deliberate cross-feature import did not trip fsd/forbidden-imports." steiger src
   rm -rf "$st"
   selftest_no_explicit_any "$TEMPLATES/react-vite-fsd/eslint.compforge.config.js"
   green "self-test passed: steiger fails on a cross-feature import, \`any\` fails."
@@ -175,10 +172,10 @@ run_verify() {
     exit 2
   fi
 
-  STACK="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["stack"])' "$lock")"
-  CHECK_CMD="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["checkCommand"])' "$lock")"
   local locked_version detected
-  locked_version="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["compforge"]["version"])' "$lock")"
+  IFS='|' read -r STACK CHECK_CMD locked_version <<EOF
+$(python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); print(d["stack"], d["checkCommand"], d["compforge"]["version"], sep="|")' "$lock")
+EOF
 
   cyan "locked: compforge $locked_version, stack $STACK"
 

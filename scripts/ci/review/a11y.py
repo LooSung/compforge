@@ -50,7 +50,7 @@ class OpenTag:
     self_closing: bool
 
 
-def _offset_to_line(content: str, offset: int) -> int:
+def offset_to_line(content: str, offset: int) -> int:
     return content.count("\n", 0, offset) + 1
 
 
@@ -187,7 +187,7 @@ def _labelled_by_id(content: str, identifier: str) -> bool:
 
 
 def _violation(rule_id: str, path: str, content: str, tag: OpenTag, message: str) -> Violation:
-    line = _offset_to_line(content, tag.start)
+    line = offset_to_line(content, tag.start)
     return Violation(
         rule_id,
         CodeLocation(path, LineRange(line, line)),

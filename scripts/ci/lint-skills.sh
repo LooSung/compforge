@@ -102,46 +102,12 @@ check_public_commands() {
   done
 }
 
-check_manifest_component_paths() {
-  if python3 - "$PACK_DIR" <<'PY'
-import json
-from pathlib import Path
-import sys
-
-root = Path(sys.argv[1])
-claude = json.loads((root / ".claude-plugin/plugin.json").read_text())
-codex = json.loads((root / ".codex-plugin/plugin.json").read_text())
-
-components = [
-    ("Claude skills", claude["skills"], ["./skills/"], root),
-    ("Claude commands", claude["commands"], ["./commands/"], root),
-    ("Codex skills", [codex["skills"]], ["./skills/"], root),
-]
-if not isinstance(claude.get("repository"), str):
-    raise SystemExit("Claude repository must be a string")
-for label, actual, expected, base in components:
-    if actual != expected:
-        raise SystemExit(f"{label}: expected {expected!r}, got {actual!r}")
-    for relative in actual:
-        if not (base / relative).is_dir():
-            raise SystemExit(f"{label}: missing directory {(base / relative).resolve()}")
-PY
-  then
-    ok "plugin manifest component paths"
+check_manifests() {
+  if PYTHONPATH="$PACK_DIR/scripts/ci/harness" python3 -c \
+    'import pathlib,sys; from static_packaging import check_manifests; check_manifests(pathlib.Path(sys.argv[1]))' "$PACK_DIR"; then
+    ok "plugin manifest versions and component paths"
   else
-    fail "plugin manifest component paths"
-  fi
-}
-
-check_manifest_versions() {
-  local versions
-  versions="$(for file in .claude-plugin/plugin.json .codex-plugin/plugin.json; do
-    python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["version"])' "$PACK_DIR/$file"
-  done)"
-  if [ "$(printf '%s\n' "$versions" | sort -u | wc -l | tr -d ' ')" = "1" ]; then
-    ok "plugin manifest versions match"
-  else
-    fail "plugin manifest versions do not match"
+    fail "plugin manifest versions or component paths"
   fi
 }
 
@@ -185,11 +151,10 @@ done < <(find "$PACK_DIR/skills" -path "$PACK_DIR/skills/ux/pattern" -prune -o -
 cyan "--- Plugin manifests"
 check_json_file "$PACK_DIR/.claude-plugin/plugin.json"
 check_json_file "$PACK_DIR/.codex-plugin/plugin.json"
-check_manifest_versions
+check_manifests
 
 cyan "--- Harness packaging"
 check_public_commands
-check_manifest_component_paths
 if python3 "$PACK_DIR/scripts/ci/build-commands.py" --check >/dev/null; then
   ok "commands match skills (inlined workflows)"
 else
