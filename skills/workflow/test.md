@@ -114,10 +114,6 @@ write permission; otherwise report the evidence and stop.
 - **No snapshot-only coverage** — a snapshot asserts nothing about behavior.
 - **No testing implementation details** — internal state names, call counts of private functions.
 - **No skipped failing tests** without a written reason and risk.
-- **No E2E by default** — do not install Playwright, start a browser suite, or
-  create E2E infrastructure unless the user explicitly asks for it.
-- **Do not change production behavior** to make tests pass without a separate
-  Craft or Refactor approval.
 
 ## Bug fixes
 Write the reproducing failing test first (`component-discipline` #6), then the smallest fix.
