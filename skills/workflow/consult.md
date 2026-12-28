@@ -73,8 +73,8 @@ For one finished diff, branch, or pull request, recommend `/compforge:review`
 
 Read the target project's rules first. Load only relevant Hard Rules,
 anti-patterns, and `{pack}/docs/reference/reviewer-checklist.md` sections. `{pack}`
-is `$COMPFORGE_HOME`, else `~/.compforge`; when neither exists, the parent of the real
-`skills/` folder this pack was loaded from.
+is the plugin root in a plugin install, else `$COMPFORGE_HOME`, else `~/.compforge`;
+when none exists, the parent of the real `skills/` folder.
 
 Output:
 

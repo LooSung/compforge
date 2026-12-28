@@ -32,10 +32,11 @@ connects. The parent body stays as it is.
    report whose done-when is that document. A note or link that supports
    another track stays on that track's card. One slice with no track is one
    question, asked once, before any child is written.
-5. One named slice is one child. When the request names only tracks, write one
-   child for each of those and no other. When it names neither, write one child
-   per track the parent needs, including a track another repository implements
-   when the parent connects to it. Skip a child that already matches the same
+5. One named slice is one child. When the request names the tracks its children
+   should have, write one child for each of those and no other; naming the home
+   track selects none. When it names neither, write one child per track the parent
+   needs, including a track another repository implements when the parent
+   connects to it. Skip a child that already matches the same
    parent, track, and slice. Cap is 6; if the split needs more, ask which six
    before writing any.
 6. Begin with

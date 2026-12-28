@@ -29,8 +29,8 @@ the card. Writes that one issue, plus its children only when the request asks.
    mix uses the type assigned to this issue, or asks which single type to write.
    Words for its children, such as `하위 작업`, do not choose its type.
 4. Children of an existing epic or story belong to `workflow/jira-children.md`.
-   If this request asks for an epic or story and its children, read that file
-   too and settle its questions, the cap included, before any write. Write this
+   If this request also asks for this card's children, read that file too and
+   settle its questions, the cap included, before any write. Write this
    issue first, then the children under it, in the same turn.
 5. Begin with `Mode: new | rewrite | Type: task | story | bug | epic | backlog | Target: <key or paste>`
    and nothing before it.

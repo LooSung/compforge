@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow 
 
 ## [Unreleased]
 
+## [1.21.0] - 2026-12-28
+
 ### Changed
 
 - **Jira 부모와 하위를 한 번에** — 한 요청에서 에픽이나 스토리와 그 하위 작업을 함께 말하면, 물어볼 것을 먼저 묻고 부모를 쓴 뒤 같은 차례에 하위 작업까지 쓴다. 전에는 부모만 쓰고 하위는 다음 차례로 미뤘다. 요청하지 않은 이슈는 만들지 않고, 하위는 최대 6개다. 트랙만 말하면 그 트랙의 하위만 쓴다.
