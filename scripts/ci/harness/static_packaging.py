@@ -152,7 +152,7 @@ def check_required_paths(root: Path) -> None:
         "## 작업 내용",
         "## 현상",
         "## 결과",
-        "Never create a second issue",
+        "Never create a second issue, except children this request asks for",
     ):
         if marker not in jira_skill:
             raise SystemExit(f"Jira skill missing {marker}")

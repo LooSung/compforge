@@ -121,4 +121,5 @@ In addition to the `gates.md` Verification gate:
 - Confirm anything a person was asked to approve was written in their words, not Contract jargon (`component-discipline` #14).
 - Check comments on the diff against `component-discipline` #13.
 - If broader review is needed, run the per-layer checks in
-  `{pack}/docs/reference/reviewer-checklist.md`.
+  `{pack}/docs/reference/reviewer-checklist.md` (`{pack}` is `$COMPFORGE_HOME`, else
+  `~/.compforge`, or the plugin root in a plugin install).

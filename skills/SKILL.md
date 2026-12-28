@@ -53,7 +53,7 @@ On **Antigravity**, Compforge `/` commands do not exist either. Start the prompt
 | `/compforge:test …` (Claude) or `Use Compforge test: …` (Codex, Antigravity) | `workflow/test.md` + `workflow/gates.md` | verify, write, or strengthen hook and component tests; production behavior unchanged |
 | `/compforge:crucible …` (Claude) or `Use Compforge crucible: …` (Codex, Antigravity) | `workflow/crucible.md` + `workflow/gates.md`; each stage's file read on entry | Consult plan → stop for approval → Craft → one independent review → Refactor when earned → Test gap pass; one report |
 | `/compforge:review …` (Claude) or `Use Compforge review: …` (Codex, Antigravity) | `workflow/review.md` | P1/P2/P3 findings on one diff, branch, or pull request at a recorded base commit; posts only on explicit request |
-| `/compforge:jira …` (Claude) or `Use Compforge jira: …` (Codex, Antigravity) | `workflow/jira-card.md`; `workflow/jira-children.md` for the children of one existing epic or story | one card, or that parent's `[F.E]` `[B.E]` `[AI]` `[DOC]` tasks; writes to Jira only on explicit request |
+| `/compforge:jira …` (Claude) or `Use Compforge jira: …` (Codex, Antigravity) | `workflow/jira-card.md`; `workflow/jira-children.md` for the children of one epic or story; both when one request asks for both | one card, that parent's `[F.E]` `[B.E]` `[AI]` `[DOC]` tasks, or both; writes to Jira only on explicit request |
 
 Use Craft as the default when the user does not know which path fits. Existing Craft refactor and advisory requests remain valid; the explicit commands narrow authorization. Do not force the full Discovery→Test pipeline for small, focused tasks.
 

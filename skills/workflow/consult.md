@@ -72,7 +72,8 @@ For one finished diff, branch, or pull request, recommend `/compforge:review`
 (`workflow/review.md`) instead and stop.
 
 Read the target project's rules first. Load only relevant Hard Rules,
-anti-patterns, and `docs/reference/reviewer-checklist.md` sections.
+anti-patterns, and `{pack}/docs/reference/reviewer-checklist.md` sections. `{pack}`
+is `$COMPFORGE_HOME`, else `~/.compforge`, or the plugin root in a plugin install.
 
 Output:
 

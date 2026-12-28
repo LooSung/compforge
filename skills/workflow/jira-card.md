@@ -13,7 +13,7 @@ Contents: Purpose · Startup · Task and story · Bug · Epic · Backlog · Shar
 
 Turn a discussed change into one Jira issue a teammate can read in two minutes.
 The type chooses the template. Wording is plain Korean. Reasoning stays out of
-the card. Writes nothing but that one issue.
+the card. Writes that one issue, plus its children only when the request asks.
 
 ## Startup
 
@@ -28,8 +28,9 @@ the card. Writes nothing but that one issue.
    keeps this template and uses that word as the Jira issue type. Any other
    mix uses the type assigned to this issue, or asks which single type to write.
 4. Children of an existing epic or story belong to `workflow/jira-children.md`.
-   If this request also asks for those children, write only the one issue this
-   file owns and say that the children are the next turn.
+   If this request asks for an epic or story and its children, read that file
+   too and settle its questions before any write. Write this issue first, then
+   the children under it, in the same turn.
 5. Begin with `Mode: new | rewrite | Type: task | story | bug | epic | backlog | Target: <key or paste>`
    and nothing before it.
 
@@ -69,7 +70,6 @@ changes and why now.
 - `테스트 확인` lists observable outcomes (`…한다`, `…이 나온다`). Put the
   project's standard check command last when sibling issues do.
 - `영향 범위` names repositories and modules in words, not trees.
-- Children of this story are another turn: `workflow/jira-children.md`.
 
 ## Bug
 
@@ -128,7 +128,6 @@ Set the Jira issue type to Epic. No implementation checklist.
 - The first `자식` bullet is fixed. Keep it when rewriting. Further bullets are
   only starting issues that already exist at first write. Omit them when there
   are none. Do not append keys to this list later.
-- Children of this epic are another turn: `workflow/jira-children.md`.
 
 ## Backlog
 
@@ -192,7 +191,7 @@ Bug when the request names one. Otherwise set Story.
 - Never change code, tests, configuration, or documents other than the card.
 - Never invent scope, dates, owners, estimates, reproduction steps, or child
   issues that were not discussed.
-- Never create a second issue in the same turn.
+- Never create a second issue, except children this request asks for.
 
 ## Completion
 

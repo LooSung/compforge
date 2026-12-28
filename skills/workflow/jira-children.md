@@ -18,8 +18,9 @@ connects. The parent body stays as it is.
 
 ## Startup
 
-1. Parent: an epic or story key or URL is required. Read its title, body, and
-   existing children first. A bug or task is not a parent here; say so and stop.
+1. Parent: an epic or story key or URL is required, or the one `jira-card.md`
+   writes earlier in this turn. Read its title, body, and existing children
+   first. A bug or task is not a parent here; say so and stop.
 2. Read only what a child must point to: the parent, one sibling child for
    voice, and the few code files a child names.
 3. Home is the track this repository implements. Use the track the request
@@ -38,7 +39,8 @@ connects. The parent body stays as it is.
    before writing any.
 6. Begin with
    `Mode: children | Parent: <key> (epic|story) | Home: F.E|B.E|AI|DOC | Tracks: F.E, B.E | Count: <n>`
-   and nothing before it.
+   and nothing before it. After a parent written in this turn, the line opens the
+   children part; for a parent that is only text to paste, use its title as the key.
 
 ## Child
 
@@ -126,7 +128,7 @@ body.
 ## Prohibited
 
 - Never change code, tests, configuration, or documents other than the children.
-- Never edit the parent.
+- Never edit the parent after it is written.
 - Never put this repository's implementation steps on a foreign child, or the
   other repository's steps on the home child.
 - Never invent a track, slice, owner, date, estimate, or scope that the parent
