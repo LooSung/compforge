@@ -122,4 +122,4 @@ In addition to the `gates.md` Verification gate:
 - Check comments on the diff against `component-discipline` #13.
 - If broader review is needed, run the per-layer checks in
   `{pack}/docs/reference/reviewer-checklist.md` (`{pack}` is `$COMPFORGE_HOME`, else
-  `~/.compforge`, or the plugin root in a plugin install).
+  `~/.compforge`; when neither exists, the parent of the real `skills/` folder).

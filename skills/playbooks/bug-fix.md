@@ -30,8 +30,8 @@ Follow `skills/workflow/craft.md` for the Component Contract format and `skills/
 ## Three failed fixes
 
 A fix has failed when the reproducing test is still red, another test turned
-red, or a review shows a wrong result on other input that the old code got
-right. After the third failed fix, stop. Do not try a fourth.
+red, or a review, Crucible's included, shows a wrong result on other input that
+the old code got right. After the third failed fix, stop. Do not try a fourth.
 
 Three wrong causes point at the structure, not at one more line. Look at it
 again: does the state live in the wrong home, do two owners write the same

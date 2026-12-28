@@ -32,15 +32,17 @@ connects. The parent body stays as it is.
    report whose done-when is that document. A note or link that supports
    another track stays on that track's card. One slice with no track is one
    question, asked once, before any child is written.
-5. One named slice is one child. When no slices are named, write one child per
-   track the parent needs, including a track another repository implements
+5. One named slice is one child. When the request names only tracks, write one
+   child for each of those and no other. When it names neither, write one child
+   per track the parent needs, including a track another repository implements
    when the parent connects to it. Skip a child that already matches the same
    parent, track, and slice. Cap is 6; if the split needs more, ask which six
    before writing any.
 6. Begin with
    `Mode: children | Parent: <key> (epic|story) | Home: F.E|B.E|AI|DOC | Tracks: F.E, B.E | Count: <n>`
    and nothing before it. After a parent written in this turn, the line opens the
-   children part; for a parent that is only text to paste, use its title as the key.
+   children part. A parent that is only text to paste has no key: use its plain
+   title here and in the body, without a link.
 
 ## Child
 
